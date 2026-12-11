@@ -1,0 +1,18 @@
+# Default deny private research files
+private/
+*.zip
+*.gguf
+*.safetensors
+*.pt
+*.bin
+*.jsonl
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.venv/
+logs/
+artifacts/
+source/cases/
+source/static/assets/
