@@ -19,6 +19,15 @@ LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트
 
 2026-12-11 작업 환경에서 기본 API HTTP 200 확인. 관련 테스트 11개 중 8개 통과, 원본 사건 파일이 필요한 3개는 실패했다. 최신 런타임·모델·전체 실행 재현은 미완료다. 원본 학습 데이터 및 가중치는 미포함이다.
 
+## 데이터·모델 및 재현성
+
+- [Data Card](datasets/DATA_CARD.md) · [데이터 접근 안내](datasets/README.md) · [Model Card](models/MODEL_CARD.md)
+- [V1 초기 합성 후보 데이터](datasets/v1_initial_candidate) — 생성기 재실행으로 학습/검증/시험 96/24/24개, 3개 원래 파일 SHA-256 일치 확인. **실제 학습에 사용한 최종 검수본과 구분한다.**
+- [원본 전처리 코드 8개](training/preprocessing/README.md) · [학습 패키지 버전 기록](training/requirements.txt)
+- [재현 가이드 및 자동 데이터·환경 검증](reproducibility/README.md) · [실제 검증 결과](reproducibility/validation.json)
+
+V1 초기 후보 재생성과 V2 초기 후보 생성기 실행은 검증했으나 최종 검수·토큰화 데이터, V3 전처리 전체 코드 및 어댑터 원본은 미확보 상태다. 전체 GPU 재학습은 수행하지 않았다. AI Hub 원문·가공본은 재배포하지 않는다.
+
 ## 실제 게임 화면
 
 다음 이미지는 실제 게임을 다시 생성한 것이 아니라 기존 발표 PPT에 삽입된 화면을 추출한 것이다. 일부는 증거·정답 노출을 피하도록 잘랐다. Ultimate 화면이며 V4-R4의 신규 시연으로 해석하지 않는다. 비공개 검토용이며 자산 공개 권한 미확인.

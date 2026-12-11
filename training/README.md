@@ -22,3 +22,8 @@ V1, V2 R1, V3 fast 학습에 사용한 실제 스크립트의 검토 사본이�
 ## 학습 데이터 공식 출처
 
 [AI Hub 페르소나 대화 (71302)](https://aihub.or.kr/aihubdata/data/view.do?aihubDataSe=&currMenu=115&dataSetSn=71302&topMenu=100) — V3 학습 데이터 출처. C.R.I.M.E.는 V2 합성 데이터 설계 참고 자료이며 원문 직접 학습은 하지 않았다. 자료별 공식 링크, 신청 조건, 사용 범위 및 manifest는 [데이터 구성과 이용 범위](../docs/DATASET.md#공식-데이터-출처-및-접근-방법)를 확인한다.
+
+
+## 추가 재현 자료
+
+[전처리 코드](preprocessing/README.md), [데이터 해시 검증 및 환경 가이드](../reproducibility/README.md), [모델 카드](../models/MODEL_CARD.md). 초기 후보 생성 성공과 실제 최종 학습 재현은 구분한다. V1/V2 승인 기록은 사본의 코드 해시와 일치하는 신규 승인 없이는 재사용할 수 없다.

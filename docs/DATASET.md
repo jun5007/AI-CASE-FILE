@@ -28,3 +28,7 @@
 Coats, S. & Roemling, D. (2025). CRIME: The Corpus of Recorded Investigative, Media, and Evidence-based proceedings. Harvard Dataverse. DOI: 10.7910/DVN/MLMB6E. 대학 공식 레코드에서 DOI를 확인했다. DOI 대상 파일 다운로드는 이번에 검증하지 않았다. 연구에서 직접 학습하지 않은 자료이며, 이용권한이나 재배포 허가를 의미하지 않는다.
 
 공식 출처 링크는 원본 확보 경로를 안내할 뿐이다. 실제 가공 데이터의 재배포 권리, 개인정보 검사 및 완전한 학습 재현은 별도 검증이 필요하다. 원문, 비공개 사건 데이터 및 모델 가중치는 추가하지 않았다.
+
+## 2026-12-11 재현 보완
+
+[Data Card](../datasets/DATA_CARD.md)와 [초기 V1 합성 후보 144개](../datasets/v1_initial_candidate)를 추가했다. 생성기 재실행 결과 당시 후보 해시와 3/3 일치했으나 최종 검수 학습 데이터는 미확보다. V2 초기 후보 생성기 일부를 실행 검증했으며 전체 V2/V3 재현은 미완료다. [검증 도구와 기대 해시](../reproducibility/README.md). AI Hub 원문 및 가공본의 외부 공유 제한은 [공식 FAQ](https://aihub.or.kr/aihubnews/faq/list.do) 참고.

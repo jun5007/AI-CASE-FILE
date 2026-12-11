@@ -1,0 +1,93 @@
+{
+  "source": "historical training_result.json summaries, not new GPU runs",
+  "runs": {
+    "v1": {
+      "config": {
+        "model": "Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218",
+        "quantization": "nf4",
+        "double_quantization": true,
+        "compute_dtype": "bfloat16",
+        "lora_rank": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.05,
+        "batch_size": 1,
+        "gradient_accumulation_steps": 4,
+        "epochs": 2,
+        "learning_rate": 0.0001,
+        "max_sequence_length": 512,
+        "optimizer": "paged_adamw_8bit",
+        "gradient_checkpointing": true,
+        "seed": 42
+      },
+      "training_completed": true,
+      "training_examples": 96,
+      "optimizer_steps": 48,
+      "training_loss": 1.1415394122401874,
+      "trainable_parameters": 21823488,
+      "peak_allocated_mib": 10448.203125,
+      "peak_reserved_mib": 10892.0,
+      "adapter_sha256": "76a8332d0e9be618bd66857f110b5f4abfb76a24e688301bfd8cf6b29e5e2d1c",
+      "adapter_bytes": 87360584,
+      "evaluation_completed": false
+    },
+    "v2": {
+      "config": {
+        "model": "Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218",
+        "quantization": "nf4",
+        "double_quantization": true,
+        "compute_dtype": "bfloat16",
+        "lora_rank": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.05,
+        "batch_size": 1,
+        "gradient_accumulation_steps": 4,
+        "epochs": 2,
+        "learning_rate": 0.0001,
+        "max_sequence_length": 640,
+        "optimizer": "paged_adamw_8bit",
+        "gradient_checkpointing": true,
+        "seed": 42
+      },
+      "training_completed": true,
+      "training_examples": 159,
+      "optimizer_steps": 80,
+      "training_loss": 1.3138305857777595,
+      "trainable_parameters": 21823488,
+      "peak_allocated_mib": 11060.04736328125,
+      "peak_reserved_mib": 11620.0,
+      "adapter_sha256": "493634d7767006eeed3d4e1b3299580e03d5315a1e474c13f354663bd947ad96",
+      "adapter_bytes": 87360584,
+      "evaluation_completed": false
+    },
+    "v3": {
+      "config": {
+        "model": "Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218",
+        "quantization": "nf4",
+        "double_quantization": true,
+        "compute_dtype": "bfloat16",
+        "lora_rank": 8,
+        "lora_alpha": 16,
+        "lora_dropout": 0.05,
+        "batch_size": 1,
+        "gradient_accumulation_steps": 4,
+        "epochs": 1,
+        "learning_rate": 0.0001,
+        "max_sequence_length": 384,
+        "optimizer": "paged_adamw_8bit",
+        "gradient_checkpointing": true,
+        "seed": 42
+      },
+      "training_completed": true,
+      "training_examples": 1000,
+      "optimizer_steps": 250,
+      "training_loss": 2.0363439679145814,
+      "trainable_parameters": 21823488,
+      "peak_allocated_mib": 10468.9609375,
+      "peak_reserved_mib": 10788.0,
+      "adapter_sha256": "a8b545560d0c21ffdae5f7d569be1bd1c7b52a4b8efac242183fc7c1d291f19e",
+      "adapter_bytes": 87360584,
+      "evaluation_completed": false
+    }
+  },
+  "comparison": "Compare recorded settings and metric differences; never interpret training losses across distinct datasets as a ranking or require bitwise GPU parity."
+}
