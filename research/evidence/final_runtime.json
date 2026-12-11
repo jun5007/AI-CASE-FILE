@@ -1,0 +1,24 @@
+{
+  "source_artifact": "final_runtime_recovery_manifest.json",
+  "source_sha256": "fc954007d76d721730f0a6c05931f5892d2e85542891862d67e29b2917015476",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "revision": "V4-R4-Final-Recovery-V1",
+    "original_test_result": {
+      "passed": 26,
+      "total": 27,
+      "failed_test": "actual_detective_service_connected",
+      "failure_explanation": "Inherited override calls patched base via super"
+    },
+    "functional_tests_passed": 24,
+    "functional_tests_total": 24,
+    "effective_tests_passed": 50,
+    "effective_tests_total": 50,
+    "superseded_identity_test": true,
+    "minimum_vlm_free_mib": 6000,
+    "vlm_memory_fraction": 0.42,
+    "v2_scale": 0.7,
+    "v3_scale": 0.3,
+    "full_integration_verified": false
+  }
+}

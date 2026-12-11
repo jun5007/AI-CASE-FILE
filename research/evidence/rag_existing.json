@@ -1,0 +1,45 @@
+{
+  "source_artifact": "benchmark_result.json",
+  "source_sha256": "8815be6af6dc8eebef97283b35e0c2558c0246483c92e5082de7a3c21e7be484",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "model": "Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "dimension": 1024,
+    "questions": 24,
+    "top_k": 3,
+    "dense_threshold": 0.35,
+    "rrf_k": 10,
+    "summary": {
+      "sparse": {
+        "hit_at_1": 0.95,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.8916666666666666,
+        "mrr_at_3": 0.975,
+        "all_expected_found": 1,
+        "unrelated_rejection_rate": 1,
+        "mean_latency_seconds": 0.0008083150411645571,
+        "evidence_leakage": 0
+      },
+      "dense": {
+        "hit_at_1": 0.65,
+        "recall_at_3": 0.75,
+        "precision_at_3": 0.41666666666666663,
+        "mrr_at_3": 0.8,
+        "all_expected_found": 0.55,
+        "unrelated_rejection_rate": 1,
+        "mean_latency_seconds": 0.24337425540822247,
+        "evidence_leakage": 0
+      },
+      "hybrid": {
+        "hit_at_1": 0.9,
+        "recall_at_3": 1.0,
+        "precision_at_3": 0.5666666666666667,
+        "mrr_at_3": 0.95,
+        "all_expected_found": 1,
+        "unrelated_rejection_rate": 1,
+        "mean_latency_seconds": 0.24418820929713547,
+        "evidence_leakage": 0
+      }
+    }
+  }
+}

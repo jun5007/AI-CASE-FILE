@@ -1,0 +1,24 @@
+{
+  "source_artifact": "integration_summary.json",
+  "source_sha256": "24f263c769a1a043455c8bf8ba97517ecc900cd42b306b597ba071c5093e677a",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "revision": "V4-R4-Final-Recovery-V1",
+    "scene_actual_model": true,
+    "scene_elapsed_seconds": 9.541,
+    "evidence_vlm_total": 5,
+    "evidence_actual_vlm_count": 5,
+    "suspect_responses": 6,
+    "suspect_unified_generation": 5,
+    "mentor_responses": 7,
+    "mentor_mode_counts": {
+      "fallback": 1,
+      "generative": 5,
+      "rules": 1
+    },
+    "automatic_checks_passed": 31,
+    "automatic_checks_total": 31,
+    "semantic_review_pending": true,
+    "full_integration_verified": false
+  }
+}

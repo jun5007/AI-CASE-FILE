@@ -1,0 +1,168 @@
+{
+  "source_artifact": "review_summary.json",
+  "source_sha256": "c6f7aec049219e93f9bd9786be5168d44ce9f0503cce1fde64d796d30cd33d5f",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "evaluation_type": "user_reported_persona_review",
+    "independent_blind_review": false,
+    "total_samples": 45,
+    "overall": {
+      "total": 45,
+      "correct": 15,
+      "incorrect": 9,
+      "undetermined": 21,
+      "accuracy_percent": 33.33,
+      "classification_coverage_percent": 53.33,
+      "classified_only_accuracy_percent": 62.5
+    },
+    "models": {
+      "base": {
+        "all_questions": {
+          "total": 15,
+          "correct": 5,
+          "incorrect": 3,
+          "undetermined": 7,
+          "accuracy_percent": 33.33,
+          "classification_coverage_percent": 53.33,
+          "classified_only_accuracy_percent": 62.5
+        },
+        "excluding_simple_memory_questions": {
+          "total": 12,
+          "correct": 5,
+          "incorrect": 3,
+          "undetermined": 4,
+          "accuracy_percent": 41.67,
+          "classification_coverage_percent": 66.67,
+          "classified_only_accuracy_percent": 62.5
+        },
+        "per_persona": {
+          "analytical": {
+            "total": 5,
+            "correct": 4,
+            "incorrect": 0,
+            "undetermined": 1,
+            "accuracy_percent": 80.0,
+            "classification_coverage_percent": 80.0,
+            "classified_only_accuracy_percent": 100.0
+          },
+          "practical": {
+            "total": 5,
+            "correct": 1,
+            "incorrect": 1,
+            "undetermined": 3,
+            "accuracy_percent": 20.0,
+            "classification_coverage_percent": 40.0,
+            "classified_only_accuracy_percent": 50.0
+          },
+          "observant": {
+            "total": 5,
+            "correct": 0,
+            "incorrect": 2,
+            "undetermined": 3,
+            "accuracy_percent": 0.0,
+            "classification_coverage_percent": 40.0,
+            "classified_only_accuracy_percent": 0.0
+          }
+        }
+      },
+      "v1": {
+        "all_questions": {
+          "total": 15,
+          "correct": 4,
+          "incorrect": 3,
+          "undetermined": 8,
+          "accuracy_percent": 26.67,
+          "classification_coverage_percent": 46.67,
+          "classified_only_accuracy_percent": 57.14
+        },
+        "excluding_simple_memory_questions": {
+          "total": 12,
+          "correct": 4,
+          "incorrect": 3,
+          "undetermined": 5,
+          "accuracy_percent": 33.33,
+          "classification_coverage_percent": 58.33,
+          "classified_only_accuracy_percent": 57.14
+        },
+        "per_persona": {
+          "analytical": {
+            "total": 5,
+            "correct": 0,
+            "incorrect": 2,
+            "undetermined": 3,
+            "accuracy_percent": 0.0,
+            "classification_coverage_percent": 40.0,
+            "classified_only_accuracy_percent": 0.0
+          },
+          "practical": {
+            "total": 5,
+            "correct": 1,
+            "incorrect": 1,
+            "undetermined": 3,
+            "accuracy_percent": 20.0,
+            "classification_coverage_percent": 40.0,
+            "classified_only_accuracy_percent": 50.0
+          },
+          "observant": {
+            "total": 5,
+            "correct": 3,
+            "incorrect": 0,
+            "undetermined": 2,
+            "accuracy_percent": 60.0,
+            "classification_coverage_percent": 60.0,
+            "classified_only_accuracy_percent": 100.0
+          }
+        }
+      },
+      "v2": {
+        "all_questions": {
+          "total": 15,
+          "correct": 6,
+          "incorrect": 3,
+          "undetermined": 6,
+          "accuracy_percent": 40.0,
+          "classification_coverage_percent": 60.0,
+          "classified_only_accuracy_percent": 66.67
+        },
+        "excluding_simple_memory_questions": {
+          "total": 12,
+          "correct": 6,
+          "incorrect": 3,
+          "undetermined": 3,
+          "accuracy_percent": 50.0,
+          "classification_coverage_percent": 75.0,
+          "classified_only_accuracy_percent": 66.67
+        },
+        "per_persona": {
+          "analytical": {
+            "total": 5,
+            "correct": 2,
+            "incorrect": 2,
+            "undetermined": 1,
+            "accuracy_percent": 40.0,
+            "classification_coverage_percent": 80.0,
+            "classified_only_accuracy_percent": 50.0
+          },
+          "practical": {
+            "total": 5,
+            "correct": 1,
+            "incorrect": 0,
+            "undetermined": 4,
+            "accuracy_percent": 20.0,
+            "classification_coverage_percent": 20.0,
+            "classified_only_accuracy_percent": 100.0
+          },
+          "observant": {
+            "total": 5,
+            "correct": 3,
+            "incorrect": 1,
+            "undetermined": 1,
+            "accuracy_percent": 60.0,
+            "classification_coverage_percent": 80.0,
+            "classified_only_accuracy_percent": 75.0
+          }
+        }
+      }
+    }
+  }
+}

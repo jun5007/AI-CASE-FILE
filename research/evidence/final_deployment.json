@@ -1,0 +1,12 @@
+{
+  "source_artifact": "deployment_result.json",
+  "source_sha256": "04190214378fb17a65e61edb542c099651820dfa21521fc3cffe3678079f38ec",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "revision": "V4-R4-Final-Recovery-V1",
+    "deployment_passed": true,
+    "checks_passed": 14,
+    "checks_total": 14,
+    "full_integration_verified": false
+  }
+}

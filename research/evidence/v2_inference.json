@@ -1,0 +1,60 @@
+{
+  "source_artifact": "full_evaluation_result.json",
+  "source_sha256": "2e4936048842741c48c93555ca08d086948769de62f73308f0c368323b9a990b",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "actual_inference_calls": 135,
+    "models": [
+      "base",
+      "v1",
+      "v2"
+    ],
+    "examples_per_model": 45,
+    "previously_unobserved_examples_per_model": 42,
+    "same_frozen_prompts": true,
+    "temperature": 0.0,
+    "seed": 42,
+    "max_tokens": 128,
+    "summary": {
+      "base": {
+        "actual_calls": 45,
+        "previously_unobserved_examples": 42,
+        "finish_reasons": {
+          "stop": 37,
+          "length": 8
+        },
+        "mean_latency_seconds": 33.048244,
+        "median_latency_seconds": 31.83,
+        "mean_completion_tokens": 72.622222,
+        "semantic_accuracy": null,
+        "persona_accuracy": null
+      },
+      "v1": {
+        "actual_calls": 45,
+        "previously_unobserved_examples": 42,
+        "finish_reasons": {
+          "stop": 45
+        },
+        "mean_latency_seconds": 27.6588,
+        "median_latency_seconds": 26.762,
+        "mean_completion_tokens": 30.222222,
+        "semantic_accuracy": null,
+        "persona_accuracy": null
+      },
+      "v2": {
+        "actual_calls": 45,
+        "previously_unobserved_examples": 42,
+        "finish_reasons": {
+          "stop": 45
+        },
+        "mean_latency_seconds": 27.276778,
+        "median_latency_seconds": 27.152,
+        "mean_completion_tokens": 27.955556,
+        "semantic_accuracy": null,
+        "persona_accuracy": null
+      }
+    },
+    "semantic_evaluation_completed": false,
+    "blind_persona_evaluation_completed": false
+  }
+}

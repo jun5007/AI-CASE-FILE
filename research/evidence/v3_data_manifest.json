@@ -1,0 +1,44 @@
+{
+  "source_artifact": "manifest.json",
+  "source_sha256": "4a53fe8bd328ae0f3db536f2018e00c5b8b42f9a980c016516fd7c159622c18d",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "source": "AIHUB_PERSONA_044",
+    "seed": 42,
+    "stats": {
+      "train_dialogues": 25451,
+      "train_full_sequences": 50902,
+      "train_assistant_turns": 434059,
+      "dev_dialogues": 3195,
+      "dev_full_sequences": 6390,
+      "dev_assistant_turns": 54220,
+      "train_fast_sequences": 1000,
+      "dev_fast_sequences": 200
+    },
+    "files": {
+      "full_train.jsonl": {
+        "records": 50902,
+        "bytes": 177873800,
+        "sha256": "446dd3439402fcf9e2dc8629bc53e335a254dc3def78d92207e861a3792deb94"
+      },
+      "full_dev.jsonl": {
+        "records": 6390,
+        "bytes": 22037618,
+        "sha256": "b1d2d9c672039d776f21a6ce428bc45819e6ed8bc2f72fa8536a4810b22c03ee"
+      },
+      "fast_train.jsonl": {
+        "records": 1000,
+        "bytes": 1150030,
+        "sha256": "63c322d3008890ff12899b1683e1ce72592d9378c680d7d97b4b9bf7f0f24816"
+      },
+      "fast_dev.jsonl": {
+        "records": 200,
+        "bytes": 234270,
+        "sha256": "8d6f51f2dd72ed325019080f272595bb84328a7659f89b3489fa577f10064c54"
+      }
+    },
+    "privacy_check": "BASIC_REGEX_ONLY",
+    "license_scope": "USER_APPROVAL_REQUIRED",
+    "training_status": "NOT_STARTED"
+  }
+}

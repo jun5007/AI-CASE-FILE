@@ -1,0 +1,37 @@
+{
+  "source_artifact": "final_training_comparison.json",
+  "source_sha256": "8f7b1ed52f48edf46a082372d51146d6cad98b73e5a322a466cead2184dcbae9",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "actual_training_completed": true,
+    "comparison": {
+      "assistant_nll": {
+        "before": 3.170989876064316,
+        "after": 0.6585113300081918,
+        "difference": -2.512478546056124
+      },
+      "assistant_perplexity": {
+        "before": 23.831062483131042,
+        "after": 1.9319142099337179,
+        "difference": -21.899148273197323
+      },
+      "mean_rouge_l_f1": {
+        "before": 0.10386966890053188,
+        "after": 0.2642392332071293,
+        "difference": 0.16036956430659738
+      },
+      "mean_generation_seconds": {
+        "before": 1.4441873628335695,
+        "after": 0.9424696799833328,
+        "difference": -0.5017176828502368
+      },
+      "mean_generated_tokens": {
+        "before": 69.125,
+        "after": 22.166666666666668,
+        "difference": -46.95833333333333
+      }
+    },
+    "semantic_review": "pending",
+    "deployed_to_game": false
+  }
+}
