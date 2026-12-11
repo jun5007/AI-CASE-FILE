@@ -18,3 +18,7 @@ V1, V2 R1, V3 fast 학습에 사용한 실제 스크립트의 검토 사본이�
 - 원본 학습 데이터·어댑터 가중치 미포함. 배포 및 학습 이용권한 별도 확인 필요.
 
 사본 3개는 AST 문법 검사 통과. 학습 재실행 및 동일 결과 재현은 미검증. 원본의 step별 로그는 [V1](../research/evidence/training_v1.json), [V2](../research/evidence/training_v2.json), [V3](../research/evidence/training_v3.json)에 보존된 필드를 확인할 수 있다.
+
+## 학습 데이터 공식 출처
+
+[AI Hub 페르소나 대화 (71302)](https://aihub.or.kr/aihubdata/data/view.do?aihubDataSe=&currMenu=115&dataSetSn=71302&topMenu=100) — V3 학습 데이터 출처. C.R.I.M.E.는 V2 합성 데이터 설계 참고 자료이며 원문 직접 학습은 하지 않았다. 자료별 공식 링크, 신청 조건, 사용 범위 및 manifest는 [데이터 구성과 이용 범위](../docs/DATASET.md#공식-데이터-출처-및-접근-방법)를 확인한다.
