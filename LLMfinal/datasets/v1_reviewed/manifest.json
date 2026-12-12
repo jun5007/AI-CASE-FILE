@@ -1,0 +1,48 @@
+{
+  "model": "Qwen3-1.7B",
+  "purpose": "fictional_persona_qlora_pilot",
+  "status": "quality_checked_candidate",
+  "training_approved": false,
+  "gpu_training_authorized": false,
+  "source_dataset": "persona_sft_v2",
+  "actual_case_solution_used": false,
+  "splits": {
+    "train": {
+      "rows": 96,
+      "sha256": "0eca962ebeb15f131346246033fd3631ee0801cd11da2680b1e620008f7c120c",
+      "original_sha256": "8a8a9b4d9e9b779f6e8ab3293a83e02941df03c008d0e1447b5abb23bd7f2fe4",
+      "changed_messages": 16,
+      "scenarios": [
+        "T01",
+        "T02",
+        "T03",
+        "T04"
+      ]
+    },
+    "dev": {
+      "rows": 24,
+      "sha256": "542a4a9f3bfbf8228bdcbb2977fcb8bfd38c6b7a1c42c169cdcbf11a5b6522d7",
+      "original_sha256": "e0c4e58b388e624f094928b0babdfbd196d9130a7de2c53c5b55dfb48c7a937f",
+      "changed_messages": 7,
+      "scenarios": [
+        "D01"
+      ]
+    },
+    "test": {
+      "rows": 24,
+      "sha256": "117edca0bcb0f8602c083e3b365d1d8de1cb6092ba97a4ceeb3c0a7abd2efd12",
+      "original_sha256": "e25411d710d99b1ea8ffa98986f97cf755b1ac660b73dc8f824a01bdafdf8643",
+      "changed_messages": 7,
+      "scenarios": [
+        "E01"
+      ]
+    }
+  },
+  "corrections": {
+    "파란 상자이": 6,
+    "실제 반출량을 의미하지는 않습니다.": 6,
+    "종이 문서이": 6,
+    "검은 케이스이": 6,
+    "노란 봉투이": 6
+  }
+}

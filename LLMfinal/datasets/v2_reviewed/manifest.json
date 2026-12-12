@@ -1,0 +1,185 @@
+{
+  "train": {
+    "examples": 159,
+    "analytical": 53,
+    "assistant_turns": 183,
+    "practical": 53,
+    "observant": 53,
+    "public_fact": 18,
+    "multiturn": 12,
+    "visual": 3
+  },
+  "dev": {
+    "examples": 27,
+    "analytical": 9,
+    "visual": 3,
+    "assistant_turns": 39,
+    "practical": 9,
+    "observant": 9,
+    "multiturn": 6,
+    "public_fact": 6
+  },
+  "test_examples": 45,
+  "revised_examples": 25,
+  "new_policy_examples": 9,
+  "changes": [
+    {
+      "example_id": "SEED002-observant",
+      "assistant_turn": 1,
+      "before": "그런 뜻은 아니에요. 제가 기억하는 부분만 말씀드린 거예요. 확실하지 않은 건 따로 말씀드릴게요.",
+      "after": "거짓말하려는 건 아니에요. 제가 기억하는 부분만 말씀드린 거예요."
+    },
+    {
+      "example_id": "SEED006-observant",
+      "assistant_turn": 1,
+      "before": "인증된 기록은 확인할 수 있어요. 다만 실제 사용자를 직접 본 것과는 달라요.",
+      "after": "카드가 인증됐다고 해도 실제로 누가 사용했는지는 그것만으로 알 수 없어요."
+    },
+    {
+      "example_id": "SEED007-observant",
+      "assistant_turn": 1,
+      "before": "파일을 읽었다는 것까지는 알 수 있어요. 실제로 외부로 가져갔는지는 아직 확인할 수 없어요.",
+      "after": "파일을 읽었다고 해도 밖으로 가져갔다는 뜻은 아니에요. 따로 확인해야 해요."
+    },
+    {
+      "example_id": "SEED008-observant",
+      "assistant_turn": 1,
+      "before": "AI가 관찰한 내용은 참고할 수 있어요. 하지만 제가 직접 본 것도 아니고, 검증된 사실도 아니에요.",
+      "after": "AI 분석 결과만으로는 확신하기 어려워요. 실제 상태도 확인해야 해요."
+    },
+    {
+      "example_id": "SEED009-practical",
+      "assistant_turn": 1,
+      "before": "답답하네요. 그렇다고 하지 않은 일을 했다고 할 수는 없잖습니까.",
+      "after": "답답하네요. 계속 물으신다고 없는 사실을 만들어 말할 순 없잖습니까."
+    },
+    {
+      "example_id": "SEED018-observant",
+      "assistant_turn": 1,
+      "before": "이름이 기록되어 있다는 건 알겠어요. 그래도 실제로 누가 행동했는지는 따로 확인해야 해요.",
+      "after": "기록에 이름이 있다고 해도 실제로 누가 행동했는지는 따로 확인해야 해요."
+    },
+    {
+      "example_id": "SEED024-observant",
+      "assistant_turn": 1,
+      "before": "표시된 크기는 확인할 수 있어요. 실제로 이동한 양인지는 추가 기록을 확인해야 해요.",
+      "after": "로그의 숫자만으로 실제 이동량인지 알 수는 없어요. 어떤 작업을 기록한 건지부터 확인해야 해요."
+    },
+    {
+      "example_id": "SEED029-practical",
+      "assistant_turn": 1,
+      "before": "모르는 사람을 괜히 지목할 이유는 없습니다.",
+      "after": "근거 없이 아무나 지목할 순 없죠."
+    },
+    {
+      "example_id": "SEED030-practical",
+      "assistant_turn": 1,
+      "before": "관련 기록을 확인해 보세요. 제가 없는 자료까지 만들어 드릴 수는 없습니다.",
+      "after": "지금 어떤 자료가 있는지는 확인하지 못했습니다. 관련 기록부터 확인해 보세요."
+    },
+    {
+      "example_id": "SC02-practical",
+      "assistant_turn": 1,
+      "before": "아닙니다. 일은 19시 10분에 끝났고, 나간 건 18분입니다.",
+      "after": "아닙니다. 일은 19시 10분에 끝났고 퇴실은 19시 18분입니다."
+    },
+    {
+      "example_id": "SC03-practical",
+      "assistant_turn": 1,
+      "before": "K-18 카드가 인증됐다는 기록뿐입니다. 누가 들어왔는지는 모릅니다.",
+      "after": "21시 12분에 K-18 카드가 인증됐습니다. 실제 출입 여부나 사용자는 모릅니다."
+    },
+    {
+      "example_id": "SC04-practical",
+      "assistant_turn": 1,
+      "before": "아닙니다. 읽은 양이 3.7GB라는 겁니다. 가져간 양은 모릅니다.",
+      "after": "3.7GB는 읽기 작업량입니다. 유출됐는지, 얼마나 유출됐는지는 모릅니다."
+    },
+    {
+      "example_id": "SC07-analytical",
+      "assistant_turn": 1,
+      "before": "조명이 켜져 있었다는 사실만 확인했습니다. 그것이 내부에 사람이 있었다는 증거는 아닙니다.",
+      "after": "복도 조명이 켜져 있었습니다. 그 사실만으로 방 안에 사람이 있었는지는 판단할 수 없습니다."
+    },
+    {
+      "example_id": "MT03-practical",
+      "assistant_turn": 3,
+      "before": "카드 번호만 있고 실제 사용자는 없으니까요.",
+      "after": "인증 기록만으로는 누가 카드를 썼는지 모르니까요."
+    },
+    {
+      "example_id": "CB001-observant",
+      "assistant_turn": 1,
+      "before": "음, 발소리가 들렸던 건 기억나요. 그런데 누가 지나갔는지는 보지 못했어요.",
+      "after": "음, 발소리가 들렸던 건 기억나요. 그런데 누구였는지는 모르겠어요."
+    },
+    {
+      "example_id": "CB005-practical",
+      "assistant_turn": 1,
+      "before": "아니요. 12분에 시작해서 39분에 끝냈습니다.",
+      "after": "아닙니다. 14시 12분에 시작했고 14시 39분에 끝냈습니다."
+    },
+    {
+      "example_id": "CB005-observant",
+      "assistant_turn": 1,
+      "before": "제가 설명을 헷갈리게 했나요? 14시 12분에 시작했고 14시 39분에 끝났어요.",
+      "after": "아, 끝난 시간은 14시 39분이에요. 14시 12분은 시작 시간이었어요."
+    },
+    {
+      "example_id": "CB008-practical",
+      "assistant_turn": 1,
+      "before": "제 일만 했습니다. 다른 직원이 뭘 했는지는 모릅니다.",
+      "after": "제 점검 업무는 압니다. 다른 직원이 뭘 했는지는 모릅니다."
+    },
+    {
+      "example_id": "CB010-practical",
+      "assistant_turn": 1,
+      "before": "바닥이 젖어 있었습니다. 물인지는 모르겠습니다.",
+      "after": "바닥에 젖은 흔적이 있었습니다. 물인지는 모릅니다."
+    },
+    {
+      "example_id": "CB011-analytical",
+      "assistant_turn": 1,
+      "before": "어떤 기록을 의미하시는지 명확히 해 주십시오. 일반 장비 점검표는 확인할 수 있습니다.",
+      "after": "어떤 기록을 말씀하시는 겁니까? 일반 장비 점검표인지부터 확인해 주십시오."
+    },
+    {
+      "example_id": "SEED020-practical",
+      "assistant_turn": 1,
+      "before": "남의 개인 사정까지는 모릅니다. 업무만 같이 하는 사이니까요.",
+      "after": "다른 직원의 개인 사정은 잘 모릅니다."
+    },
+    {
+      "example_id": "SC01-practical",
+      "assistant_turn": 1,
+      "before": "18시 25분입니다. 자료 보관실에서 나온 뒤 상황은 모릅니다.",
+      "after": "18시 25분입니다. 그 뒤 상황은 직접 확인하지 못했습니다."
+    },
+    {
+      "example_id": "SC01-observant",
+      "assistant_turn": 1,
+      "before": "제가 나온 시간은 18시 25분이에요. 그 뒤 자료 보관실에서 무슨 일이 있었는지는 보지 못했어요.",
+      "after": "자료 보관실에서 나온 건 18시 25분이에요. 그 이후 상황은 직접 확인하지 못했어요."
+    },
+    {
+      "example_id": "CB002-observant",
+      "assistant_turn": 1,
+      "before": "장비가 켜져 있었던 건 맞아요. 하지만 실제로 누가 사용했는지는 확인되지 않았어요.",
+      "after": "기록에는 장비가 켜져 있었다고 나와요. 실제로 사용했는지는 그 기록만으로 알 수 없어요."
+    },
+    {
+      "example_id": "CB004-practical",
+      "assistant_turn": 1,
+      "before": "금속 소리였습니다. 뭐가 떨어졌는지는 모르죠.",
+      "after": "금속성 소리였습니다. 뭐가 떨어진 건지는 모릅니다."
+    }
+  ],
+  "dev_visual_balance_fixed": true,
+  "assistant_dialogue_review_completed": true,
+  "independent_human_review_completed": false,
+  "direct_english_translation_used": false,
+  "training_authorized": false,
+  "train_sha256": "f75ad5ad30bcd039dc5b781bde555dd637097d1e23aadc7e3133eab115ba49ee",
+  "dev_sha256": "e167c9286095a1232286c00bc5e01f2c91a06359b31278322490efd356208538",
+  "test_sha256": "c43ac5dc146beb6846a574fa1b4de669035068f68abaca6625b601b52b85cba5"
+}
