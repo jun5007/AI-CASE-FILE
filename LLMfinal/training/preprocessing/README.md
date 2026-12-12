@@ -18,3 +18,7 @@ python reproducibility/verify_dataset.py v1_initial_candidate --directory /tmp/a
 
 ## V3
 원본 AI Hub 가공 및 R1 토큰화 구현 전체는 현재 검토한 백업에 없다. [토큰화 기록](../../datasets/manifests/v3_tokenization_summary.json), [학습 코드](../v3/train_v3_fast.py), [공식 데이터 출처](../../docs/DATASET.md)를 보존했다. 새로 작성한 추정 전처리로 원본을 대체하지 않는다.
+
+## 최종 검수본 회수 (2026-12-12)
+
+[V1 검수본](../../datasets/v1_reviewed)과 [V2 검수본](../../datasets/v2_reviewed)을 등록했다. 원격 JSONL 5개 해시 및 행 수 5/5 일치. V1은 SFT_DIR/reviewed_v1 경로로 별도 복사하여 토큰화 입력을 준비할 수 있다. V2 최종 중간 자료 및 토큰화 구현 전체, V3 전체 전처리는 추가 확인이 필요하다. 새 토큰화 실행은 미검증이다.
