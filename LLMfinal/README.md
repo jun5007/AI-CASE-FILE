@@ -1,4 +1,6 @@
-# AI CASE FILE
+# AI CASE FILE — LLMfinal
+
+> 기말 채점용 폴더. [제출 점검·전체 소스 및 사건 데이터 복원 안내](submission/README.md) · [전체 원본 소스 ZIP](submission/AI_CASE_FILE_source_and_fictional_case.zip). 2026-12-12 복원 테스트 394/429 통과, 35개 누락 데이터로 실패; 전체 재현 미완료. 비공개 채점 검토용.
 
 LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트
 

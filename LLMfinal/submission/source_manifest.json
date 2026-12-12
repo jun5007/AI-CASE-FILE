@@ -1,0 +1,1344 @@
+{
+  "scope": "Private grading source snapshot: original authored source bytes plus fictional case resources; not a complete deployable or training dataset package.",
+  "source_archive_sha256": "0388b8d87d14a9e42030cb7f4b2bdc8a2aa01c0699c7a5c90eb4729f14e4512d",
+  "files": [
+    {
+      "path": "private/ai-lab-secret.evaluation.json",
+      "sha256": "970963c5015e02559532f9d98b788b26ef614371e8f654af4275118fb3a888a2",
+      "bytes": 3638
+    },
+    {
+      "path": "private/ai-lab-secret.solution.json",
+      "sha256": "25a638187f8cff8a400b47f6b0a8d57aeafb13032a73718930e898b53866e96a",
+      "bytes": 483
+    },
+    {
+      "path": "private/ai-lab-secret.truth.json",
+      "sha256": "f81c63604cf8ffbdc301d9a078a60a17040b8944f65fca2fbd49c29b250ea001",
+      "bytes": 5858
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/compact_actor_v4_r4.py",
+      "sha256": "24fe567fe6d54880683b0f1d881a77582d61e2dd2b31414187c553da31e5291a",
+      "bytes": 12742
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/compact_actor_v4_r4_manifest.json",
+      "sha256": "e3625e246877cdefb3a328a14b8773a1f2f453f52288023ca3a0b7311ad0ae92",
+      "bytes": 392
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/exact_memory_v3.py",
+      "sha256": "c47fb54eb0d38c78471a00132525163a2a068734229f1ad32749a28cef0945f5",
+      "bytes": 7294
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/final_runtime_recovery_manifest.json",
+      "sha256": "fc954007d76d721730f0a6c05931f5892d2e85542891862d67e29b2917015476",
+      "bytes": 1754
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/final_runtime_recovery_v1.py",
+      "sha256": "a458de6b8d52dde399b8178d5bf3c5a8c2f1142b720782c9c707e0d529775b1a",
+      "bytes": 4550
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_actor_v3.py",
+      "sha256": "6ecc553d152af6b94bcb2cadd3b449efa63b43e38c7e571e24f1b86ddfa33940",
+      "bytes": 9819
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_quality_v3_r3.py",
+      "sha256": "5400309c317bdc7ced477542761ff27b58db54f9bcf4f96281c29384f78fdd58",
+      "bytes": 6596
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_style_v3_r4.py",
+      "sha256": "440d9c34a233c073bbb35a45b945c528eca1c8a1573e052dd98f857470e19805",
+      "bytes": 13854
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_v5_game_app.py",
+      "sha256": "086fbc2e4388324beaa36e2ca36e5fd8748afbf2140f5c6d776661882f9d7f6b",
+      "bytes": 3033
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/social_router_v3.py",
+      "sha256": "c30c2a232bf6a1f090f97ed06413fd896b98af288c661c3287c22e966de1b5ce",
+      "bytes": 3277
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4.py",
+      "sha256": "c6496cda7e54ec4d75a2ac05f3c6f4e7725b72005774ae354e76c60a16fe9940",
+      "bytes": 20672
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4_r3.py",
+      "sha256": "c8d5bcf49c1a4342250a304253f81c29eebbc2d6f3177b7d2811b3c7577e7caa",
+      "bytes": 9419
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_app.py",
+      "sha256": "ac9c8b55ba96196565567c976dcc2a1c165ec7e21fa2eff70d9cdf3dfbd801f7",
+      "bytes": 2700
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r2_app.py",
+      "sha256": "331a9093a7cfab2fda1dcb5c5ed205258c9c163668a825dfbfcc49950ac94e7c",
+      "bytes": 3117
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r3_app.py",
+      "sha256": "e9f5eef9250e2d2166d404862b7a676e6d1e5b1b2492bf4e401392ab756ae6cc",
+      "bytes": 3785
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r3_memory_app.py",
+      "sha256": "c83c61632b0aab713d3fa4a0377b94c84cd2b496b8b14eff5b4ad1bd269c767c",
+      "bytes": 4414
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r4_app.py",
+      "sha256": "6db3f925a315ad8403e91880d8e0ff4c1f602b5d80c7e93b216975aa264f559f",
+      "bytes": 5147
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_compact_actor_game_app.py",
+      "sha256": "648a35dfa2118224db0c11d660f944993fdeb37ee46c90c0e3b6fb7c1a23cb23",
+      "bytes": 750
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_final_recovery_game_app.py",
+      "sha256": "1be0888e0f63469719d400736d3c22ce6d02f8ea38405aa8e69d1c07e4eaf877",
+      "bytes": 797
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_unified_game_app.py",
+      "sha256": "032458dadd02483979c9da55bb2a8b9890026c7ba40ff5454b3aadc5401d813c",
+      "bytes": 1096
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_unified_r3_game_app.py",
+      "sha256": "85f3691532cda064308e0e0ef58f0846c979ae65f51b56d5dee435af914b2c6f",
+      "bytes": 803
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/train_v3_fast.py",
+      "sha256": "f5e69fc18f11037063d6c03653b89093e02ea9a644a85f4087415d0a0c0b680f",
+      "bytes": 11895
+    },
+    {
+      "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/training_runs/qwen3_8b_persona_v3_fast/adapter/adapter_config.json",
+      "sha256": "78490699109e98deaab1196d74136d13cf427ecc64e57d50a7de9b5d4fb0684f",
+      "bytes": 1271
+    },
+    {
+      "path": "private/persona_sft_v2/build_dataset.py",
+      "sha256": "92d3384e652c25b1e733ffeca6367017e5161ce5af86b1c935fcd5b277f91f39",
+      "bytes": 12279
+    },
+    {
+      "path": "private/persona_sft_v2/evaluate_qwen3_8b_persona.py",
+      "sha256": "be61e2abf0c1118dd915daeda449b68ebaeea6071858bf7ddebbac4ef7665254",
+      "bytes": 10539
+    },
+    {
+      "path": "private/persona_sft_v2/prepare_tokens.py",
+      "sha256": "e324cea5edb9542f1a57eb115080d7a9fb4c464082776a5626dcd93c1e16dd32",
+      "bytes": 8217
+    },
+    {
+      "path": "private/persona_sft_v2/prepare_tokens_8b.py",
+      "sha256": "8991f09719d2676d9d2b6a968dd352794dff12861a1e6eb51da29f2024b1d208",
+      "bytes": 8218
+    },
+    {
+      "path": "private/persona_sft_v2/train_qwen3_8b_persona.py",
+      "sha256": "9ad483a80b9e05a6afd069dbced0aa404f1566ccdf8ef1480ef04f381fe09c04",
+      "bytes": 13502
+    },
+    {
+      "path": "private/persona_sft_v2/training_runs/qwen3_8b_persona_v1/adapter/adapter_config.json",
+      "sha256": "7936953c0b28ba67f2ff63445305ef390b47f9f90102abd78b740092caf46151",
+      "bytes": 1271
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/audit_candidates.py",
+      "sha256": "89a9a11865ee869335eed788a1346633fe57eb9d4352be0e8a0d09a12480efc0",
+      "bytes": 5212
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/build_corpus_plan.py",
+      "sha256": "ad3180e76096938ea33be209c65c2ec0c634926bbc38a0ab96db1c7fdaff5585",
+      "bytes": 3322
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/build_training_messages.py",
+      "sha256": "41e7a91c9fa5eebf346446df03498ef8fa5166cd2c9dcf0f66fb0e0f74b9de8d",
+      "bytes": 7553
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/corpus_dialogues_batch01.py",
+      "sha256": "9429acc57d1877b1d57498017b68f147e334b322810fe36df75e926142d791eb",
+      "bytes": 9987
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/generate_pilot.py",
+      "sha256": "65e43b1c196ebebce49ae074c4d6cf2ca60cea090cb571b7d7e7ca58ee1ac626",
+      "bytes": 8521
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/multiturn_candidates.py",
+      "sha256": "598a8638532eba42d0d56fb5d21de3a6adf7fa10b0f93b9c40fe96678fb3b6ec",
+      "bytes": 10985
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/persona_seed.py",
+      "sha256": "ccdb032841bb9ead35a504c3da80065a93f22221e2ed970194c687fd657ae54b",
+      "bytes": 6852
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/persona_seed_extended.py",
+      "sha256": "709b0e0a7336da6ccc2e39273a7dd5b956f1332d9440509c74a24cdcc4ceba89",
+      "bytes": 10134
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/prepare_split_v1.py",
+      "sha256": "31dd80f11ed14a56c55880b7a8f855f8b5babcc237187393fb3d1fa416688150",
+      "bytes": 6475
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/review_dialogues_v2.py",
+      "sha256": "23bb95ada62ec404faeb1566565a26eac44da14e0eada845a9cfc64156502b2a",
+      "bytes": 6009
+    },
+    {
+      "path": "private/persona_sft_v3/dataset/scenario_candidates.py",
+      "sha256": "53be6196ae82c351c5e93ee8589a038a0d87ed4005857160597932d30e165bc2",
+      "bytes": 9450
+    },
+    {
+      "path": "private/persona_sft_v3/dynamic_persona_v8/evaluate_scale_r1.py",
+      "sha256": "2b1991602454cd767837e6af0974dfa940f3e2f7bdad33aa21a7d52058a439c6",
+      "bytes": 9808
+    },
+    {
+      "path": "private/persona_sft_v3/dynamic_persona_v8/evaluate_v8.py",
+      "sha256": "39e5cdc0b39e22f5ad9ca02d4205f116a07c9003ef5e3328ac24a1f06b87ab08",
+      "bytes": 7007
+    },
+    {
+      "path": "private/persona_sft_v3/train_qwen3_8b_persona_v2.py",
+      "sha256": "1103469e70c287f6a6b4551423e9418cddbffc989748fdb0cd1345835e5767aa",
+      "bytes": 14247
+    },
+    {
+      "path": "private/persona_sft_v3/train_qwen3_8b_persona_v2_r1.py",
+      "sha256": "6dce7a85131999ace3587fa51edc95b218f22086762c4dce1ae78a444e99f812",
+      "bytes": 16151
+    },
+    {
+      "path": "private/persona_sft_v3/training_runs/qwen3_8b_persona_v2_r1/adapter/adapter_config.json",
+      "sha256": "a89971e1f3a1f7545bb92e3d705f5f77a8052855dc00e929c69be699738b1fc5",
+      "bytes": 1271
+    },
+    {
+      "path": "private/persona_sft_v3/two_stage_persona/evaluate_cctv_final.py",
+      "sha256": "41130a9e3b00039246d4778b862617927cdd75d1427035d204a26692113cf6d3",
+      "bytes": 11494
+    },
+    {
+      "path": "private/persona_sft_v3/two_stage_persona/evaluate_hybrid_final.py",
+      "sha256": "d9fe273cd1f5b37e3ea02b226b0f0aa7d666af73c5ba01fc41b203a247a136b4",
+      "bytes": 10903
+    },
+    {
+      "path": "private/persona_sft_v3/two_stage_persona/evaluate_hybrid_v1.py",
+      "sha256": "6b2b35f17c2592262be81390426144c05638c9a7db1b1bfb70050a3615c76fff",
+      "bytes": 9398
+    },
+    {
+      "path": "private/persona_sft_v3/two_stage_persona/evaluate_two_stage.py",
+      "sha256": "02378c74766e777730d1ef8749848c422c51095833daf0cc2388bb2dac0040d5",
+      "bytes": 16484
+    },
+    {
+      "path": "private/persona_sft_v3/two_stage_persona/evaluate_two_stage_r1.py",
+      "sha256": "e3458278d38f6406050e39add9915a8960321f40f357aa61111981cb1ea69818",
+      "bytes": 21545
+    },
+    {
+      "path": "private/vlm_integration/adaptive_rag.py",
+      "sha256": "ba4a65fa7c2a49a5262e5b69417de29598de744bf9140095f0372cae737a672b",
+      "bytes": 3448
+    },
+    {
+      "path": "private/vlm_integration/alibi_grounding.py",
+      "sha256": "27eebda58a1477bbfd8c6e24a5e50472ddc6662a0d72a1416eed44b62e3ca10d",
+      "bytes": 6123
+    },
+    {
+      "path": "private/vlm_integration/augmented_suspect_prompt.py",
+      "sha256": "a11e1cf1e6d2c102a796c5cec0c8310b4fb86b964348912eb43ace5fa096b79d",
+      "bytes": 3915
+    },
+    {
+      "path": "private/vlm_integration/case_explanation_v3_mddc94pd/ai-lab-secret.evaluation.json",
+      "sha256": "f1efb46c445b64d9ab06f075bf80a41f47027c1e145bbaf93532e197dfec7f21",
+      "bytes": 4126
+    },
+    {
+      "path": "private/vlm_integration/case_explanation_v3_mddc94pd/ai-lab-secret.solution.json",
+      "sha256": "447b788529e7a781512e7ac12dc8dd4ceb01b3c4f268abd109d3e64bd1f12738",
+      "bytes": 1085
+    },
+    {
+      "path": "private/vlm_integration/case_explanation_v3_mddc94pd/ai-lab-secret.truth.json",
+      "sha256": "f68f5f09740560a0e3ac3e118031a241cd9113f08849923e14849b4ff1aa76a6",
+      "bytes": 6239
+    },
+    {
+      "path": "private/vlm_integration/case_explanation_v3_mddc94pd/summary.json",
+      "sha256": "6edd33bc0310c7279b924d58828a83e5f9e864652018016b83b3f74b5c106e57",
+      "bytes": 978
+    },
+    {
+      "path": "private/vlm_integration/case_explanation_v3_run.txt",
+      "sha256": "5f83e4191b9c50b21c395e4b086832149b4ad38c77c6ccc0e15bdc4463f389fa",
+      "bytes": 81
+    },
+    {
+      "path": "private/vlm_integration/case_story_v2_l27p1hkz/ai-lab-secret.candidate.json",
+      "sha256": "5d452cf4eadd3cc8e255ea01141f28960010fe24ed97c4a78d1cff6832761cab",
+      "bytes": 6012
+    },
+    {
+      "path": "private/vlm_integration/case_story_v2_l27p1hkz/manifest.json",
+      "sha256": "29e58aa46871878351bbf0416b141c1dd26f6b9e2d609aca46d62d5e348b4061",
+      "bytes": 251
+    },
+    {
+      "path": "private/vlm_integration/case_story_v2_l27p1hkz/suspect_relationships.json",
+      "sha256": "f05bf43482abb0680dcc130b04370855e7d7388f8dbed0d6d9d909538f68a70d",
+      "bytes": 1485
+    },
+    {
+      "path": "private/vlm_integration/case_story_v2_run.txt",
+      "sha256": "52c88d4fae20cc423487a42ea023bb1608dbe179658b58014dbc2ed7e433b6c3",
+      "bytes": 75
+    },
+    {
+      "path": "private/vlm_integration/dense_retriever.py",
+      "sha256": "61b98b3f35b79178d6e6d3a26052cb9b72838146e5d91c8e5e7a53cdb80543cd",
+      "bytes": 5689
+    },
+    {
+      "path": "private/vlm_integration/deployment_ultimate_9zsjq97z/backup/final_release_game_app.py",
+      "sha256": "4c516bf358394e3aed7015824b9bd0671175e37115e49efa05ad5a976777b148",
+      "bytes": 3951
+    },
+    {
+      "path": "private/vlm_integration/detective_visual_reply.py",
+      "sha256": "2918da948bab17ae7fc789ccbe5e12c5d9a1aeaa613ec54090efb83bccdec7e9",
+      "bytes": 3073
+    },
+    {
+      "path": "private/vlm_integration/distinct_suspect_personas.py",
+      "sha256": "f734e9eef123795312c30b026eb861d3efcaba0fdc6bc8033f9783ea804e2f79",
+      "bytes": 9263
+    },
+    {
+      "path": "private/vlm_integration/dynamic_persona_v8.py",
+      "sha256": "edccd592b26c6d42ae182c34bc15298a1e895a4076441c5217a067425a474030",
+      "bytes": 13578
+    },
+    {
+      "path": "private/vlm_integration/enhanced_detective_game_app.py",
+      "sha256": "e08143ad8e88c14aa1311f799d3c7c5aee4001bd096e76f636f14eec45192cb3",
+      "bytes": 862
+    },
+    {
+      "path": "private/vlm_integration/enhanced_detective_v2.py",
+      "sha256": "dafb898a59174267696ca855cbaff23627de275334d5b56cd5fc5dbbe1a173d0",
+      "bytes": 5287
+    },
+    {
+      "path": "private/vlm_integration/evidence_grounded_game_app.py",
+      "sha256": "c562417be3d294afd1f437440e10c645f0284f410126e72dfe7bcfab81b5f7e2",
+      "bytes": 1042
+    },
+    {
+      "path": "private/vlm_integration/evidence_grounded_transport.py",
+      "sha256": "479e7676da8dd866ae28772b29631056e1320c4f4e8383b3a3f28c6d4dab6ddb",
+      "bytes": 6344
+    },
+    {
+      "path": "private/vlm_integration/evidence_grounding_v2.py",
+      "sha256": "b410024bfe9e7d2f0bb1a4ddcce4a0eead14eb472f28115190d2e8c0306b2bf7",
+      "bytes": 10609
+    },
+    {
+      "path": "private/vlm_integration/evidence_observation_validator.py",
+      "sha256": "e971d95ea5a27c3e25d224b389e0d4dfecea6a8789bf86b952b5ba6b19e0030d",
+      "bytes": 2095
+    },
+    {
+      "path": "private/vlm_integration/evidence_ocr_transport.py",
+      "sha256": "0068d848bf8b8996d060470a7b0c7c783e9b4c199788559977e3090af1e10dd1",
+      "bytes": 3543
+    },
+    {
+      "path": "private/vlm_integration/evidence_ocr_transport_v3.py",
+      "sha256": "28b5597266b9f7b919b17051f6e2d13fe4ede21197f3aaa1355cac1f9668880b",
+      "bytes": 3549
+    },
+    {
+      "path": "private/vlm_integration/evidence_safe_fallback.py",
+      "sha256": "6074608198f57cad51a4391a8b2e2b3f650a810b3fb36d7e6f61b7a176b0c9b0",
+      "bytes": 5281
+    },
+    {
+      "path": "private/vlm_integration/final_browser_game_app.py",
+      "sha256": "1243016c3a67deaef732ab1b1a3e253bd05ccd27ad8e5c1096992f6b29163af3",
+      "bytes": 1500
+    },
+    {
+      "path": "private/vlm_integration/final_explanation_game_app.py",
+      "sha256": "b8e18f133f977d4bd5c04a6a4ca16f70ccf062c5b42282f33def478023bcb3c0",
+      "bytes": 5202
+    },
+    {
+      "path": "private/vlm_integration/final_integrated_game_app.py",
+      "sha256": "17d3d9b4a21bbe6b3ce34c2e5817b90707210b352a75a533bdb50048d81e20a9",
+      "bytes": 3009
+    },
+    {
+      "path": "private/vlm_integration/final_judge_quality_v4.py",
+      "sha256": "2e80787cf4ec65c5cf1e7f70b6addac8a32f9be917c3a00f086d7a9620e58623",
+      "bytes": 1479
+    },
+    {
+      "path": "private/vlm_integration/final_persona_v7.py",
+      "sha256": "3f7d56725a075682e3788bd0ad3b9ad9f5ab80e146d1645c076ee2f7eb20f8ac",
+      "bytes": 1323
+    },
+    {
+      "path": "private/vlm_integration/final_release_game_app.py",
+      "sha256": "4c516bf358394e3aed7015824b9bd0671175e37115e49efa05ad5a976777b148",
+      "bytes": 3951
+    },
+    {
+      "path": "private/vlm_integration/final_roles_game_app.py",
+      "sha256": "0738db8121ead7787626e0adf9c2e76fcfdb9812f6b9d3a10a1e236c21dd3811",
+      "bytes": 13349
+    },
+    {
+      "path": "private/vlm_integration/final_submission_game_app.py",
+      "sha256": "1154be1bb3a7a516d086eb3977605c2fc1062ad3a5be6f9601cb6e617b1590df",
+      "bytes": 301
+    },
+    {
+      "path": "private/vlm_integration/final_submission_policy.py",
+      "sha256": "805f594511f99e9a67eef6dfffd3ebd605d3c4ae1e4f678c43ea511402efa9bc",
+      "bytes": 4249
+    },
+    {
+      "path": "private/vlm_integration/final_suspect_game_app.py",
+      "sha256": "b1683f480aaa181f9f4992d03e6ebea4371e99ab5d31768006fda801672c81a1",
+      "bytes": 636
+    },
+    {
+      "path": "private/vlm_integration/final_vlm_game_app.py",
+      "sha256": "4b8992fea2db2ff52be57557cb7c07c1a8d2aaa36b990cbcaa20ee1179581531",
+      "bytes": 1148
+    },
+    {
+      "path": "private/vlm_integration/finetuned_suspect_transport.py",
+      "sha256": "a3559fedc5d06d2a711948254d39f288455afc715647e8925c863d0baffb4d0a",
+      "bytes": 6482
+    },
+    {
+      "path": "private/vlm_integration/frontend/app.js",
+      "sha256": "58d8ad63021bc9308dd4b62430066b0b2b123b7f2618adf15b2a3656ca347028",
+      "bytes": 33705
+    },
+    {
+      "path": "private/vlm_integration/frontend/index.html",
+      "sha256": "36af9788669c1ebe6bb440dc7a5e2af54ef87113b4f560eda3e1253fac811f1a",
+      "bytes": 9986
+    },
+    {
+      "path": "private/vlm_integration/frontend/styles.css",
+      "sha256": "84887be6555029a0249fcf9a63e0f6a3ce2518ce4a39473f42e6861f3891adb5",
+      "bytes": 18901
+    },
+    {
+      "path": "private/vlm_integration/frontend_release/app.js",
+      "sha256": "547d4a0cee6caea51fcc03971c6c52fce0f6fddd46d9d9049e4a66c0469b75ae",
+      "bytes": 43723
+    },
+    {
+      "path": "private/vlm_integration/frontend_release/index.html",
+      "sha256": "8c01566321d6e9f8002e45b6937bcb358a13abd7c5a678dd2ac0fd1d0415435c",
+      "bytes": 11086
+    },
+    {
+      "path": "private/vlm_integration/frontend_release/styles.css",
+      "sha256": "207d753e8182a21d8e70779af0fd24f4a3507c005e92e592721712ff8da28672",
+      "bytes": 21800
+    },
+    {
+      "path": "private/vlm_integration/grounded_judge_game_app.py",
+      "sha256": "f2940175c9fa6b43989c58ef64e37f41c926f6593f6c2a929911b36a87657eec",
+      "bytes": 942
+    },
+    {
+      "path": "private/vlm_integration/grounded_judge_v2.py",
+      "sha256": "e8b742c7280e93271c12e238449013f6d9e32257c5a9683da8da841181e1d28f",
+      "bytes": 6526
+    },
+    {
+      "path": "private/vlm_integration/hanbyeol_final_game_app.py",
+      "sha256": "1a17d67590eb188813a2e2d08fdafa825ebf5dc5515b3cf4e3a22313822d6846",
+      "bytes": 695
+    },
+    {
+      "path": "private/vlm_integration/hanbyeol_policy_v3.py",
+      "sha256": "3518f9205dd21434735b22fe05c63b4be8568d93da1838c34e7a503c1402689b",
+      "bytes": 1796
+    },
+    {
+      "path": "private/vlm_integration/hanbyeol_quality_v5.py",
+      "sha256": "7ae0fd299b932a0504f0d53de00203ae36f2f9062a2c3233994d75a372c933eb",
+      "bytes": 9209
+    },
+    {
+      "path": "private/vlm_integration/hanbyeol_safe_game_app.py",
+      "sha256": "592b7d7a5d7ec330f47486229c0802331a6d65e74b48206c95018991e8967de2",
+      "bytes": 1987
+    },
+    {
+      "path": "private/vlm_integration/hanbyeol_safety_v4.py",
+      "sha256": "937f051a9300661737de976fb626cf2b0ebd99157f317c4a020decbb12fb79ec",
+      "bytes": 2591
+    },
+    {
+      "path": "private/vlm_integration/hanbyeol_support_v3.py",
+      "sha256": "aa52d5548257a2d91a72c9d2257b457fa8e9b6d10de8474612101812b9d92960",
+      "bytes": 7689
+    },
+    {
+      "path": "private/vlm_integration/hanbyeol_v3_game_app.py",
+      "sha256": "fc27268480b37a0a1fb7c57b9e66f47f9a0ac9cd8c5b186cd68d0bfc58b6276d",
+      "bytes": 5828
+    },
+    {
+      "path": "private/vlm_integration/hybrid_persona_final.py",
+      "sha256": "5aaa28116ce55085861717c045b42985ae555f833e469133869616ece6893596",
+      "bytes": 10264
+    },
+    {
+      "path": "private/vlm_integration/hybrid_persona_v1.py",
+      "sha256": "f982c5aa0f8acfb5cac5755c630ea4e580d10c923cc447cf4bfb56223449b684",
+      "bytes": 12016
+    },
+    {
+      "path": "private/vlm_integration/hybrid_persona_v2.py",
+      "sha256": "0b17701b5d2a25fa8aaa5916ae951f5e2105f099b7335be878ed963b8e872edd",
+      "bytes": 16893
+    },
+    {
+      "path": "private/vlm_integration/integrated_game_app.py",
+      "sha256": "b144e74cd6851caee543b3d7c46db2b62a3a99719136cd1f6457163857816e6f",
+      "bytes": 2057
+    },
+    {
+      "path": "private/vlm_integration/investigation_memory.py",
+      "sha256": "0394fdddb596ff4d2ce94fb42d37f176ba60a8c66b0ff42307dcc5b372fd32ff",
+      "bytes": 5985
+    },
+    {
+      "path": "private/vlm_integration/investigation_memory_api.py",
+      "sha256": "100deeb5627e302ebb92f80d91fb3a186951260c84a63855787452247634f46c",
+      "bytes": 4631
+    },
+    {
+      "path": "private/vlm_integration/judge_prompt_budget_v1.py",
+      "sha256": "3fa220df4185281e48ad6de9b9710c8dc84081e04faa6c86a5db0e7ed4479db4",
+      "bytes": 6249
+    },
+    {
+      "path": "private/vlm_integration/judge_quality_v3.py",
+      "sha256": "884328f4bab5a7aebe24a90497b50d4fcc246f9f6a0e69da88b432e03a0e3613",
+      "bytes": 7974
+    },
+    {
+      "path": "private/vlm_integration/memory_roles_game_app.py",
+      "sha256": "8980356276c85d8f142d9cf1c48c25b57cafefc2e0037fafca182977094df7af",
+      "bytes": 931
+    },
+    {
+      "path": "private/vlm_integration/observation_validator.py",
+      "sha256": "dd2c7d382cd715bfe2367dc20aadfbf19c6cc84fb85797c567c5c04671396664",
+      "bytes": 2764
+    },
+    {
+      "path": "private/vlm_integration/optimized_persona_game_app.py",
+      "sha256": "cb5ef964e8b350a5c963fd3e58cbad7305dbe2db4f4bae17f24f6c2c01bb2344",
+      "bytes": 882
+    },
+    {
+      "path": "private/vlm_integration/optimized_suspect_personas.py",
+      "sha256": "c562b52e18297c97f3147a43ea5c1e0afeeac7e35867b8320019bef2a28d549b",
+      "bytes": 7629
+    },
+    {
+      "path": "private/vlm_integration/persona_actor_r1.py",
+      "sha256": "6a9c9a82d2ab642ddb52c1bfa815dd804441840190ddb19dba5b825cbd82acab",
+      "bytes": 13844
+    },
+    {
+      "path": "private/vlm_integration/persona_quality_v6.py",
+      "sha256": "1d0611fc0df0d1043ce41943f1d2cc866f485d8b8f63a4af29427d54e4e1fb98",
+      "bytes": 7828
+    },
+    {
+      "path": "private/vlm_integration/persona_roles_game_app.py",
+      "sha256": "f4fb52320e50b9c9b2dd3b5325cbfd366a489eaf498bcbb746f7651c8ad005f7",
+      "bytes": 888
+    },
+    {
+      "path": "private/vlm_integration/persona_v2_transport.py",
+      "sha256": "65c80eed83e9c0c1ead6a0661a1471ae7d1b220a4ea770f718c624c9f2f4c671",
+      "bytes": 6866
+    },
+    {
+      "path": "private/vlm_integration/persona_v4.py",
+      "sha256": "1d4737a90f0aa06cc75e1404de00989095e7602ee8d2489c0a4003d6c24407c6",
+      "bytes": 5030
+    },
+    {
+      "path": "private/vlm_integration/persona_v5.py",
+      "sha256": "46763fab5e342a1c98b5e759bec68362919fe267184a6bf98131a6d9e0eaffa0",
+      "bytes": 10243
+    },
+    {
+      "path": "private/vlm_integration/persona_v5_game_app.py",
+      "sha256": "fab228e3d5bc77febbecb0a190ba62b0626f3e2370e577807e38c2f6b41f53a3",
+      "bytes": 2746
+    },
+    {
+      "path": "private/vlm_integration/persona_v5_improved_game_app.py",
+      "sha256": "61897fd9feb7c00b0dbeb2d36f0e2db6247e219a3bbafae7144ff2f299aeb6d0",
+      "bytes": 807
+    },
+    {
+      "path": "private/vlm_integration/persona_validation_v2.py",
+      "sha256": "c69318ca624a75e88a75ec7e1e769f5194f1e9c7fb012cc221fa1b668fb1bbdb",
+      "bytes": 11561
+    },
+    {
+      "path": "private/vlm_integration/prompt_budget_v1.py",
+      "sha256": "08abc676635785fc1c41f62769bbb40babd9e61453610e08999bb253399d08ff",
+      "bytes": 9321
+    },
+    {
+      "path": "private/vlm_integration/prompt_budget_v2.py",
+      "sha256": "277db539ef880e6755e8119f7be1f54febb83ef458188405e423cce61b220d09",
+      "bytes": 4640
+    },
+    {
+      "path": "private/vlm_integration/public_judge_feedback.py",
+      "sha256": "8008d141d036cd546640a06f0a6ed343e0733503b74e71acaa49ba3ac759dcc6",
+      "bytes": 5952
+    },
+    {
+      "path": "private/vlm_integration/public_judge_game_app.py",
+      "sha256": "7724c4c184abbcb4321d257c13827468c077d2702e9b6a1f16c2f59ef3f228cc",
+      "bytes": 594
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_transport.py",
+      "sha256": "e1af4b825257d026329e6cdd5d0bf88ec675995654584c198af2f5e18bc7ce4c",
+      "bytes": 6359
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_transport_recovery_v1.py",
+      "sha256": "fd7951a61f9bf992b31e0f9d71c7f3bc35aa12b3cb9840299d10aecea383d25f",
+      "bytes": 6406
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_transport_v3.py",
+      "sha256": "c765f14dbb9e194694cdc2c319013876884af2c7a221ada69eecacc53eb93299",
+      "bytes": 6362
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_worker.py",
+      "sha256": "7c47f2d66c51d849dbd40fd604dea16afd166aadf8c364c0f36f871ee49bc5c0",
+      "bytes": 5946
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_worker_ocr_v2.py",
+      "sha256": "985692f96fc4f62201bb95444be3fe5cfb3bece15e2ccc679997ec000cdda5a3",
+      "bytes": 5949
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_worker_ocr_v2_headroom6000_zzwn66v_.py",
+      "sha256": "a490e3ab369f022696b5218cee7ec22f8fda4f694329609913af6921b0510102",
+      "bytes": 5949
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_worker_v3.py",
+      "sha256": "c9147b23785b517bfc619f26b2981bc8255e06f0c0a32f6178bb4e784990e75f",
+      "bytes": 6011
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_worker_v3_headroom6000_mkyhg369.py",
+      "sha256": "878d185cbba9fb27049bc013a5889ad2139f22ef24e457c18aafec6baf8e93ce",
+      "bytes": 6011
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_worker_v4.py",
+      "sha256": "eea89ceed72b824d38fbe1c45ab109e0d270c87306b07d3ef964866d9e2d952f",
+      "bytes": 6391
+    },
+    {
+      "path": "private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py",
+      "sha256": "d491f8feb409c0cc455af390018722dc963066f0d92c622ee49e124d3c834e39",
+      "bytes": 6391
+    },
+    {
+      "path": "private/vlm_integration/rag_benchmark_ut974MBF/benchmark.py",
+      "sha256": "f0641ce6e5e678445f456baf4ea301fe6a6aa7af61cd0391b0c35b7c215f9fff",
+      "bytes": 10233
+    },
+    {
+      "path": "private/vlm_integration/rag_new_eval_b84FtGz5/evaluate.py",
+      "sha256": "3c7bca98ec6b6c8bcd9e01f49329b82fae8c6b167812b32ab5b9e33b2b1bd74b",
+      "bytes": 10076
+    },
+    {
+      "path": "private/vlm_integration/release_game_app.py",
+      "sha256": "03cd0755944b4b330db18953bf3820d3098f2903412a16255894672c9131d4cf",
+      "bytes": 2408
+    },
+    {
+      "path": "private/vlm_integration/report_security_v2.py",
+      "sha256": "851d140f0ee5d87013e67a1034d2af67f9163d7939138de237525e08e072fb08",
+      "bytes": 6690
+    },
+    {
+      "path": "private/vlm_integration/scene_final_game_app.py",
+      "sha256": "1c8df8d5a1a4cb4d100af2714996a8dba0e85a0291b4a8a3b7af39fa75225734",
+      "bytes": 1221
+    },
+    {
+      "path": "private/vlm_integration/scene_observation_api.py",
+      "sha256": "caf791db95454501273789b31ad831c82458b348f7199b5d76c87926c45d6a37",
+      "bytes": 3613
+    },
+    {
+      "path": "private/vlm_integration/scene_quality_validator_v4.py",
+      "sha256": "0949bcd6a431e5671036a16cc4408d696ec8ba346c4811c93072b0f79428cf80",
+      "bytes": 3207
+    },
+    {
+      "path": "private/vlm_integration/scene_v4_transport.py",
+      "sha256": "e8b24b29c84c2b70d15202449aea5557ba12ab7240aa760a1757a0821f45a34f",
+      "bytes": 4303
+    },
+    {
+      "path": "private/vlm_integration/secure_report_game_app.py",
+      "sha256": "c07d9bb1c694beecd2e12f19693e2f66877c70f8f72a312923bb405ad8f0b4b2",
+      "bytes": 463
+    },
+    {
+      "path": "private/vlm_integration/secured_roles_game_app.py",
+      "sha256": "10f0452f6cf554a60bcc3db015b616fdfc8121948219e10305e333f723ced120",
+      "bytes": 278
+    },
+    {
+      "path": "private/vlm_integration/story_v2_game_app.py",
+      "sha256": "8ea4c913e156f44a5d946325bcda21898d3d39bb94c6f151ef9469f79b83ca1a",
+      "bytes": 5726
+    },
+    {
+      "path": "private/vlm_integration/suspect_knowledge_boundary.py",
+      "sha256": "ddfad987cdffcddeca23e342698106af5775ba784b5311f07eea64bb32dfab81",
+      "bytes": 7062
+    },
+    {
+      "path": "private/vlm_integration/suspect_memory_improvement.py",
+      "sha256": "0dd1dacbdf31bafaa4a458cee960bf4d9fe912d72b591a3199ed3f830dbb4dfc",
+      "bytes": 5312
+    },
+    {
+      "path": "private/vlm_integration/ultimate_release_game_app.py",
+      "sha256": "0b249b553a8fd4ad87b968458ee367204c808036255f2ebadb20dd4d5de92e27",
+      "bytes": 1280
+    },
+    {
+      "path": "private/vlm_integration/usb_grounding_v3.py",
+      "sha256": "25054db21d9d2297d5a3407bf061d1e4aa1e4612da5653df8c7c4c32a87049ed",
+      "bytes": 2928
+    },
+    {
+      "path": "private/vlm_integration/validated_persona_v5.py",
+      "sha256": "d174a2c9c98cf6fa3845280472018c27fe248d3091a36d20400f9e8bfbdd0a67",
+      "bytes": 7457
+    },
+    {
+      "path": "private/vlm_integration/verdict_security.py",
+      "sha256": "7c7ef2b6b8e1d11e40bacd886158a7e68f8278b4e7dee34a90885b788e652f82",
+      "bytes": 4169
+    },
+    {
+      "path": "private/vlm_integration/vision_roles_game_app.py",
+      "sha256": "5e1addaeedc4c22fc7912c2a9dc61a10e49e71b83333e76cd7905b154eccda1c",
+      "bytes": 793
+    },
+    {
+      "path": "private/vlm_integration/visual_detective_game_app.py",
+      "sha256": "f3f56ba2ad88a3a84b31401f989e5824964ab7dc13bdc79d61bd83c538489f39",
+      "bytes": 868
+    },
+    {
+      "path": "private/vlm_integration/visual_observation_retriever.py",
+      "sha256": "342c5f0ce174104bbdfde22156f7201c835afb8b1b4d51db8426850b3d78c924",
+      "bytes": 5668
+    },
+    {
+      "path": "private/vlm_integration/vlm_test_app.py",
+      "sha256": "6f6adb378d56ec39d7ebe5a1943b237d91d3ab5a777293aff604a746009e5e81",
+      "bytes": 494
+    },
+    {
+      "path": "source/README.md",
+      "sha256": "2cccc331a98cce60928e3a6f2fe8f06ebfaceebb9453a25347cb343f295b1929",
+      "bytes": 14210
+    },
+    {
+      "path": "source/cases/ai-lab-secret.json",
+      "sha256": "891058137ae0f7e7c43f12854ef29605a8f55b26b81c91e06ee90ad2921704f7",
+      "bytes": 5570
+    },
+    {
+      "path": "source/cases/grounding/ai-lab-secret.facts.json",
+      "sha256": "56ff48d18a8d970096cd68c10c21ced302fa1f69eb6d082c8dac1f9d55b82a46",
+      "bytes": 5298
+    },
+    {
+      "path": "source/requirements-dev.txt",
+      "sha256": "cba168b2c8acc86b1a94fb92cac42e212e3cac7f66a1a17069c122aeb8ee550e",
+      "bytes": 48
+    },
+    {
+      "path": "source/requirements-vlm.txt",
+      "sha256": "05c256ff6a4ff608e8404e9f90152a5f296b51b8c208a3fea2242738a11ef20e",
+      "bytes": 89
+    },
+    {
+      "path": "source/requirements.txt",
+      "sha256": "21681ffb1ed7333b4f02c51deabc86c2cf7bc238def547ff7c7f82bc71fdc7be",
+      "bytes": 65
+    },
+    {
+      "path": "source/scripts/analyze_llm_prompts.py",
+      "sha256": "6f53b29b3de0dea36245a1fbc3bb1a1347a3d2cee15c9a658285c1932c40d572",
+      "bytes": 2245
+    },
+    {
+      "path": "source/scripts/run_feedback_comparison.py",
+      "sha256": "d7497819ae314121153c47478844f7e38dc358c990cef2093327b3902de529c4",
+      "bytes": 5029
+    },
+    {
+      "path": "source/scripts/run_local_model_smoke.py",
+      "sha256": "f169d8f1296566c5623464eb29496d9f637805b290cee092ce5700d221a9f0e5",
+      "bytes": 4489
+    },
+    {
+      "path": "source/scripts/run_mentor_benchmark.py",
+      "sha256": "5377934a9007994334b4e20c67170855f4fdaa44e9929a0d46bd6f969cac0b5b",
+      "bytes": 2843
+    },
+    {
+      "path": "source/scripts/run_short_mentor_experiment.py",
+      "sha256": "c8e0d647dbf2b7ed64b2141abb809e9cd81d3e3672d075adf2a5ca94c26fb8c8",
+      "bytes": 4403
+    },
+    {
+      "path": "source/scripts/run_stage010_gemini_experiment.py",
+      "sha256": "4891958b320b08e80b8093a0d57713ba04822678dafa28f83007a642de706736",
+      "bytes": 1025
+    },
+    {
+      "path": "source/scripts/run_stage011b_gemini_experiment.py",
+      "sha256": "a2023ef4971838ac574ae8de424bbda8bc32f1a820cdc1d9a27286aca74b6d18",
+      "bytes": 1157
+    },
+    {
+      "path": "source/scripts/run_stage011f_gemini_experiment.py",
+      "sha256": "385f0403d2a657a4d6ca03b2fb46d5b64d0377ba1c2b33802a5f7e5d8ff00448",
+      "bytes": 1166
+    },
+    {
+      "path": "source/scripts/run_stage012b_gemini_experiment.py",
+      "sha256": "f445ffb55bf21cf00026d8612cf18b904e39b31d6e91229cfef76875b3f5fa5a",
+      "bytes": 1944
+    },
+    {
+      "path": "source/scripts/run_stage013b_gemini_vlm_experiment.py",
+      "sha256": "906752dfee7cf4eb76948c78181ad7ddfb8adf34e5264b34b5948f45e592cf5f",
+      "bytes": 2867
+    },
+    {
+      "path": "source/scripts/server_readonly_audit.sh",
+      "sha256": "762dd49d3029fde4b4bb5c08fa832758cf5b808c9de4a0a4297b6af6a7d97510",
+      "bytes": 3987
+    },
+    {
+      "path": "source/src/ai_case_file/__init__.py",
+      "sha256": "1f6893f762e44567aa17cfa9ca0d285fb2e8db9d569dea3b9f6665028f5f8603",
+      "bytes": 73
+    },
+    {
+      "path": "source/src/ai_case_file/agent_runtime.py",
+      "sha256": "92722d9e7bb18f3332ab266ef1006f90f28694e0089bc6fac59f3adc425a95e9",
+      "bytes": 5234
+    },
+    {
+      "path": "source/src/ai_case_file/assistant.py",
+      "sha256": "8263d8786909b3a199c4eb5a95ce6387676a65c3feef62305ccf22f1b56ae9a1",
+      "bytes": 7145
+    },
+    {
+      "path": "source/src/ai_case_file/case_v2.py",
+      "sha256": "a17eeca273f68eb5a59407532fd763937c2b6613c5a62507adb9e4b12d35df56",
+      "bytes": 10168
+    },
+    {
+      "path": "source/src/ai_case_file/detective_dialogue.py",
+      "sha256": "ee165370e3a4b86759473011cadc9aaf213a0e7898eb1c8b781ccf81195cdbfe",
+      "bytes": 33129
+    },
+    {
+      "path": "source/src/ai_case_file/engine.py",
+      "sha256": "1a61b35be97504218454259ce9ea86dbd594b9ba968d984b0015f0bec2f7db8c",
+      "bytes": 4469
+    },
+    {
+      "path": "source/src/ai_case_file/environment.py",
+      "sha256": "b22fe33c280615bd6bb793c314ff66a1b11cf7f9f2170cc9278994d16376e3ef",
+      "bytes": 2724
+    },
+    {
+      "path": "source/src/ai_case_file/evaluation.py",
+      "sha256": "ec4e4fb242f9f4e878b9892843f960054ddb148db55e56cfb0766bfa7f818a44",
+      "bytes": 10283
+    },
+    {
+      "path": "source/src/ai_case_file/evidence_grounding.py",
+      "sha256": "44369abc01e1ef205713c1c06e5f4f4bd0fccedb396dd304a8b59b5b43bd9536",
+      "bytes": 13231
+    },
+    {
+      "path": "source/src/ai_case_file/gemini_transport.py",
+      "sha256": "250df61025c6fee534c5af36ac66763fd9dfbbe49a5356d8f91d0d6b54127602",
+      "bytes": 34719
+    },
+    {
+      "path": "source/src/ai_case_file/hint_policy.py",
+      "sha256": "314806a2e1743e35e3497ca650675cfa1de28b418a1b9a9dd90fb43c5cd1a7ad",
+      "bytes": 4393
+    },
+    {
+      "path": "source/src/ai_case_file/integrated_demo.py",
+      "sha256": "05aac4dd801fae35db214019762daff2ab950c71b7d40a87ecf40c2f1116677d",
+      "bytes": 8470
+    },
+    {
+      "path": "source/src/ai_case_file/judge.py",
+      "sha256": "b97db001ad8e7cfd8243b79cce31198b0f0b3f3fbb22c62bd17de5d184cf04dd",
+      "bytes": 18170
+    },
+    {
+      "path": "source/src/ai_case_file/llm.py",
+      "sha256": "a835e2899a8dbd256b7f3af42be46e814ff1c2550a21bc6acc67bff1de8a5fdb",
+      "bytes": 18569
+    },
+    {
+      "path": "source/src/ai_case_file/local_qwen_detective_transport.py",
+      "sha256": "8d324fd9aa32173a1e162a1d86a79e4be3d98fcc07e77dbd5815512acb3c22f1",
+      "bytes": 5833
+    },
+    {
+      "path": "source/src/ai_case_file/local_qwen_transport.py",
+      "sha256": "7317615bf98160b6e39cb4ed7774eb3ff7fbe954613697d195473d7149f54829",
+      "bytes": 2924
+    },
+    {
+      "path": "source/src/ai_case_file/main.py",
+      "sha256": "ce06ee95a918deeaf462a4359fe237db34c4c3f0178b043657fc518a48c11017",
+      "bytes": 14469
+    },
+    {
+      "path": "source/src/ai_case_file/mock_provider.py",
+      "sha256": "e3dc566f0f4a16bae918223657b48c9fb482e42d75affcd85297ee73bdecd471",
+      "bytes": 2413
+    },
+    {
+      "path": "source/src/ai_case_file/models.py",
+      "sha256": "e798a0190c3c21c66b75e3435fbfc137b89a4c864dca91f8eb4cff71440ce8c1",
+      "bytes": 9062
+    },
+    {
+      "path": "source/src/ai_case_file/partial_evidence_answer.py",
+      "sha256": "70f2aa1d096f932d3153eccf5065eb2ab148fd543b3ff223db536b33fdcbad9e",
+      "bytes": 2508
+    },
+    {
+      "path": "source/src/ai_case_file/provider_contracts.py",
+      "sha256": "a2aab7446c156cc4d208260d3a375bbc5a29323a603812392c35e925e578b3ba",
+      "bytes": 1537
+    },
+    {
+      "path": "source/src/ai_case_file/provider_policy.py",
+      "sha256": "61647d7e196c36f654f530b91e357b40c2d81c9e2988db88a2e76ab41d9202d3",
+      "bytes": 2782
+    },
+    {
+      "path": "source/src/ai_case_file/rag_adapter.py",
+      "sha256": "de4083185e01e12917645ba1444076466b373c70d1a1209d27874f6dd667a172",
+      "bytes": 8909
+    },
+    {
+      "path": "source/src/ai_case_file/rag_retriever.py",
+      "sha256": "6bf7271c4065c1f1160e041129866694a2d8489ff8e4d55ad4cc1a947f984004",
+      "bytes": 10838
+    },
+    {
+      "path": "source/src/ai_case_file/reasoning_feedback.py",
+      "sha256": "23f80631f8f3e6ddb28fbd95a5ba4903f7524a62df23a3e304c66bd7f5d3fc36",
+      "bytes": 14722
+    },
+    {
+      "path": "source/src/ai_case_file/repository.py",
+      "sha256": "ab45d2d940962b1f620c3037106b5dbd1492e04aad19821914b818edc16602df",
+      "bytes": 1581
+    },
+    {
+      "path": "source/src/ai_case_file/session_persistence.py",
+      "sha256": "3739435370277100aeb262c24892d5057d9f4750a0344506db6e52fd56656e50",
+      "bytes": 1723
+    },
+    {
+      "path": "source/src/ai_case_file/stage010_experiment.py",
+      "sha256": "a79b2c4f088e49f787e9750c3e74b85790d4e9e2b1056edb6482e5468b83a356",
+      "bytes": 7023
+    },
+    {
+      "path": "source/src/ai_case_file/stage011b_experiment.py",
+      "sha256": "361a23363fdc3b32a153b0dae18368cac88417c6d9589e04fe55ddf423aa3eb6",
+      "bytes": 8234
+    },
+    {
+      "path": "source/src/ai_case_file/stage011f_experiment.py",
+      "sha256": "d2ff318b8ff92662197027dd008e27631646dad2f1f190d5b5480ee40bac74b4",
+      "bytes": 8718
+    },
+    {
+      "path": "source/src/ai_case_file/stage012b_experiment.py",
+      "sha256": "e61fa2777eca30f6a3e5ab72b236734536b527f088bf60937a577cd9ebe50d8b",
+      "bytes": 13237
+    },
+    {
+      "path": "source/src/ai_case_file/stage013b_experiment.py",
+      "sha256": "6a4e7a55d29ac58b14c1a559fb3b80c269fb93747e3872794e1679ae157e1a72",
+      "bytes": 12892
+    },
+    {
+      "path": "source/src/ai_case_file/suspect_dialogue.py",
+      "sha256": "36074b8157f33f33636ff7c3c89f5a4900431d663ea68b3df012cdfd5e29e53f",
+      "bytes": 17460
+    },
+    {
+      "path": "source/src/ai_case_file/suspect_personas.py",
+      "sha256": "33ff9812a561acc1d19beecbe4b02f102c1d327eb25c2f3136e70e3eeaa6f044",
+      "bytes": 5594
+    },
+    {
+      "path": "source/src/ai_case_file/truth_timeline.py",
+      "sha256": "3ed1679cfc67a11a6cff98e3ea2761da1498b251bf5f3f744bd89dd1abd3d7b5",
+      "bytes": 3692
+    },
+    {
+      "path": "source/src/ai_case_file/unknown_evidence_policy.py",
+      "sha256": "ff513c9ef0f333f12a196c66ba469d57cc3cc43f1de7e221fa6539af505bd2e8",
+      "bytes": 3521
+    },
+    {
+      "path": "source/src/ai_case_file/vlm.py",
+      "sha256": "90921fa7f2f93e0f196314fd6faefc0367844175c9069cb50e79d0c6cac83a9e",
+      "bytes": 18048
+    },
+    {
+      "path": "source/static/app.js",
+      "sha256": "a38bb1167677da959d048aa3954b59edcde0f79208fc787effa14045a1fc597d",
+      "bytes": 30929
+    },
+    {
+      "path": "source/static/index.html",
+      "sha256": "5204dcc597aa32d2abfd7c619ccdf83c778de5d9b62b5db1bfe65b9db9fe8ea5",
+      "bytes": 9118
+    },
+    {
+      "path": "source/static/styles.css",
+      "sha256": "65a30b6f046320095bfc9d4775ff3202c0f01b33cc9677181b9b6acd3b61ada8",
+      "bytes": 17548
+    },
+    {
+      "path": "source/tests/conftest.py",
+      "sha256": "fed19fe587505f7b0cb9b7db9f9a057be2abf546db137c89455c301054fb4d11",
+      "bytes": 119
+    },
+    {
+      "path": "source/tests/test_ai_boundaries.py",
+      "sha256": "56233bb71e291d8a0e0b79158f6ae6c40fb0ae7436e689e8314172d0373f2cc5",
+      "bytes": 3981
+    },
+    {
+      "path": "source/tests/test_api.py",
+      "sha256": "22a200dbca25f13b8b14af122acc7b3d45751a92a3fe119f385ee9a7f37ec3b6",
+      "bytes": 8250
+    },
+    {
+      "path": "source/tests/test_detective_memory_recall.py",
+      "sha256": "ece665945f0707d11773e61ba90f5665c46abf4878dbc853eb06a1a067b906d3",
+      "bytes": 2188
+    },
+    {
+      "path": "source/tests/test_engine.py",
+      "sha256": "ae4e5da07ce1a9c3286885d6a9696821ff28818ea02a88672337746997fccc7d",
+      "bytes": 3672
+    },
+    {
+      "path": "source/tests/test_engine_persistence.py",
+      "sha256": "ec4ac3b9cb965a9f4d4cf496d8cb5d1b559c8e00dc419020b6a2de5f1128a676",
+      "bytes": 1305
+    },
+    {
+      "path": "source/tests/test_environment_loading.py",
+      "sha256": "16be4b55009368bb076cd377da79c277387f57088b978e2202ffd3936bb2e9dd",
+      "bytes": 4298
+    },
+    {
+      "path": "source/tests/test_evidence_relevance_alias_20261124.py",
+      "sha256": "55e1a7aa7519600e465af62bc85a25ab67f4d06b4c43a6b5ff7dee54dcbd1174",
+      "bytes": 1184
+    },
+    {
+      "path": "source/tests/test_evidence_relevance_multi_20261126.py",
+      "sha256": "f323301061bc7317941cdfb6fd8180fd39cc0ca4d5e42dc38ef5b97702d007b3",
+      "bytes": 3068
+    },
+    {
+      "path": "source/tests/test_hint_policy_case_fix.py",
+      "sha256": "5a8bad44a3c1c9f03238eae668085ae1405b61980e43f0b428c2f5b4ae899f14",
+      "bytes": 1891
+    },
+    {
+      "path": "source/tests/test_partial_evidence_step173.py",
+      "sha256": "d0da5ef480ed35eac0d0e3084f49fd70e7ba87a2f65a4cdaf9547416bb791e1a",
+      "bytes": 2200
+    },
+    {
+      "path": "source/tests/test_partial_integration_step174.py",
+      "sha256": "388602d028913c89d158d07fa93d497e695bc03a13eea8560072784bb4ff1cf7",
+      "bytes": 1543
+    },
+    {
+      "path": "source/tests/test_provider_contracts.py",
+      "sha256": "33c7797c628980ea01ef243edcf2d1aafa90dc20961d26c9cd1beb7ff4bcf263",
+      "bytes": 4126
+    },
+    {
+      "path": "source/tests/test_qwen_detective_schema_20261124.py",
+      "sha256": "24ddd4120c8372f1eb2b2fc4f27e740d692adf8615600a1f81ddf690f20eec8c",
+      "bytes": 3320
+    },
+    {
+      "path": "source/tests/test_rag_adapter.py",
+      "sha256": "94717407b30e9f62fc87b2f6899421a8dafe1a6130636756be28c318d0e0caa0",
+      "bytes": 2078
+    },
+    {
+      "path": "source/tests/test_rag_fresh20_regression_20261126.py",
+      "sha256": "468e39befeae9d9782d4ecccfe903c066197f73a8eb48e87a0a009e440f2d718",
+      "bytes": 1909
+    },
+    {
+      "path": "source/tests/test_rag_natural_variants_20261126.py",
+      "sha256": "cdcb1e8410e5d273921e3c0fb9ef3b9dbd180e297f9848bb20289bcaa0b9dc86",
+      "bytes": 1907
+    },
+    {
+      "path": "source/tests/test_rag_precision_20261126.py",
+      "sha256": "ca7fee57a15fcf7afa06c3d3dbd300d37d9f1fb409e810a52bec8c092d775a0c",
+      "bytes": 1073
+    },
+    {
+      "path": "source/tests/test_rag_predicate_multi_20261126.py",
+      "sha256": "61730255bc346f0e47516559bd49bc80bed8b87a1f2386cb85ed85b8042ca34c",
+      "bytes": 1684
+    },
+    {
+      "path": "source/tests/test_rag_threshold_regression.py",
+      "sha256": "cc18719251a8c122a1e26b2cc844f0662062dbd823063b3dae4fc887888e22c1",
+      "bytes": 1549
+    },
+    {
+      "path": "source/tests/test_reasoning_evaluation.py",
+      "sha256": "e0539ffc755d600c09afb8e97fa7ec81ad4734f5a0591d938ddc9a0bf188255c",
+      "bytes": 6347
+    },
+    {
+      "path": "source/tests/test_reasoning_feedback.py",
+      "sha256": "796c6278a85b277e8dc976870a6d33804aeeefab3f24809900c8994ee6a549a8",
+      "bytes": 9255
+    },
+    {
+      "path": "source/tests/test_session_persistence.py",
+      "sha256": "52d2f271789b2f8cc0c899b941fc47b907433c44021c13fa2fef5efa118636c0",
+      "bytes": 1903
+    },
+    {
+      "path": "source/tests/test_short_mentor.py",
+      "sha256": "6aa188ae7ab3036c4691852a18831204118953d02e77870e5a6fd1aa3909954e",
+      "bytes": 5451
+    },
+    {
+      "path": "source/tests/test_stage007_architecture.py",
+      "sha256": "4f3dd38ede5b071d9905284734bd983dbd1e9990c613ccba52078b26105d057d",
+      "bytes": 8930
+    },
+    {
+      "path": "source/tests/test_stage008_suspect_dialogue.py",
+      "sha256": "cc3385da50bbcdcff1545f32bcd20a002285617b1ab4b8416e074279787993e7",
+      "bytes": 13397
+    },
+    {
+      "path": "source/tests/test_stage009a_gemini_adapter.py",
+      "sha256": "0db988664c5ad619421c25032d5e6add3f94feb2f89ff5dd42afb3567bbb576a",
+      "bytes": 14369
+    },
+    {
+      "path": "source/tests/test_stage009c_truth_timeline.py",
+      "sha256": "f431e6e3c747fd3a3261b0de19d5f9342609b6edc7e4bf55a88e2fe2912be328",
+      "bytes": 7790
+    },
+    {
+      "path": "source/tests/test_stage010_experiment_preparation.py",
+      "sha256": "ed07493db3389527ebc709c052d2ecc9f1057fd7a86901d42a68821c19f3b29c",
+      "bytes": 3357
+    },
+    {
+      "path": "source/tests/test_stage011a_detective_agent.py",
+      "sha256": "fb4b4e1c03fec4a414c4fad49465869d7a3d6018d2c3c9d52671fa17987c05c7",
+      "bytes": 10860
+    },
+    {
+      "path": "source/tests/test_stage011b_experiment_preparation.py",
+      "sha256": "4254054bedc5e6707354ad1e8f7e40369b72d1f102f85773bb2f19a8d21d3664",
+      "bytes": 4788
+    },
+    {
+      "path": "source/tests/test_stage011c_json_repair.py",
+      "sha256": "73d524b99c02887f0773f65bec548f1a0bc662664d896277ac533eab27b03356",
+      "bytes": 9892
+    },
+    {
+      "path": "source/tests/test_stage011e_evidence_grounding.py",
+      "sha256": "94874e664188d5d596fc5e2d60d79cc2d526962b69a0e4ce2c3c05e13dbd07e0",
+      "bytes": 14223
+    },
+    {
+      "path": "source/tests/test_stage011f_experiment_preparation.py",
+      "sha256": "94352debf6b9942ec629631e97c596115001491edf4ca159eddace9565306cb9",
+      "bytes": 6682
+    },
+    {
+      "path": "source/tests/test_stage012a_independent_judge.py",
+      "sha256": "864c774884e2b132e774b0cb268565875132ca8bd58a4ba52cc6fb180a003c9b",
+      "bytes": 14793
+    },
+    {
+      "path": "source/tests/test_stage012b_experiment_preparation.py",
+      "sha256": "63df81488639a105fbde40f93a0e12936a8418c80377475db85ef42e19779d77",
+      "bytes": 3751
+    },
+    {
+      "path": "source/tests/test_stage013a_vlm_agent.py",
+      "sha256": "b3a1b147e504f64992bc0d21f204bfc8c145130d84c39fd6d65033edcf534901",
+      "bytes": 11452
+    },
+    {
+      "path": "source/tests/test_stage013b_vlm_preflight.py",
+      "sha256": "011813da073d9f9a87b5ba55b9f7bec54e08a35f0ca2a209ddb984d23b5f1ce2",
+      "bytes": 9995
+    },
+    {
+      "path": "source/tests/test_stage014a_end_to_end.py",
+      "sha256": "340eefe2b7f746f1189f2b2dca12741762f1f087a46ab7ceacb3abd41a81fa1f",
+      "bytes": 11109
+    },
+    {
+      "path": "source/tests/test_statement_time_safety_20261124.py",
+      "sha256": "5a51ffea137ac0d3e8e51c8199e3cffe4b3a1e04bbd3a95f26b26bef0e1d0139",
+      "bytes": 907
+    },
+    {
+      "path": "source/tests/test_subject_action_safety_20261124.py",
+      "sha256": "dc33be653ff0b274ce0e9874b705f817c125cedcb4866181f766f3f4142bb77a",
+      "bytes": 1348
+    },
+    {
+      "path": "source/tests/test_unknown_evidence_generalization_20261126.py",
+      "sha256": "15326ea4e0075230d8d10b4cb59bc953651a60b53d8f72cc28070454f0bf9f6e",
+      "bytes": 1469
+    },
+    {
+      "path": "source/tests/test_unknown_evidence_policy_20261126.py",
+      "sha256": "0641ee6b74ec4536ba56e761fc4d31b199186eb23df4d5a4bd555ea07358ae23",
+      "bytes": 1594
+    },
+    {
+      "path": "source/tests/test_unknown_policy_actor_caveat_20261126.py",
+      "sha256": "6a9b97b0df8c9bf204f9e43c4efe6b813bbb55d84fa6c02aa2b05aa425446f6e",
+      "bytes": 823
+    },
+    {
+      "path": "source/tests/test_unknown_policy_step172_20261126.py",
+      "sha256": "10b47d9f71d926e017da0efbf93dc24442fb8632fea5504e5c713d4870a8217a",
+      "bytes": 1152
+    }
+  ],
+  "excluded_paths": [
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/dynamic_file_references.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/frontend_source_matches.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/runtime_entrypoint.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/served_frontend_inventory.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/source_audit_summary.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/static_dependency_graph.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/static_resource_inventory.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/training_evaluation_code_inventory.json",
+    "private/final_submission_exports/source_dependency_audit_mky7lp0o/vlm_worker_inventory.json",
+    "source/static/assets/ai-lab-scene.png",
+    "source/static/assets/choi-harin.png",
+    "source/static/assets/hanbyeol.png",
+    "source/static/assets/park-minho.png",
+    "source/static/assets/yoon-seojin.png"
+  ],
+  "credential_pattern_hits_excluded": [],
+  "ast_errors": []
+}
