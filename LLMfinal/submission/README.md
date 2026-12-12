@@ -22,3 +22,9 @@
 ## 수정 발표자료
 
 [45장 PPTX 경량 사본](../presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)을 등록했다. 슬라이드 본문과 25초 시연 영상은 포함하고 미디어 압축을 적용했다. 고화질 원본과 재생 검증은 별도 보존/확인한다.
+
+## 원본 백업 재확인 (2026-12-12)
+
+12월 9일 V4-R4-Final-Recovery-V1 원본 백업 5종을 재첨부받아 ZIP 내부 CRC 검사와 당시 SHA-256 기록을 대조했다. 5/5 일치, 압축 오류 없음. 내부 파일 수는 SOURCE_SNAPSHOT 275, RESEARCH_EVIDENCE 98, RUNTIME_RESOURCES 38, ORIGINAL_CASE_RESOURCES 5, REPRODUCIBILITY 8이다. 기존 [제출 소스 매니페스트](source_manifest.json)의 source_archive_sha256은 재첨부한 SOURCE_SNAPSHOT과 일치한다. 원본 백업은 비공개 연구 보존용이므로 중복 ZIP 전체를 재등록하지 않았다.
+
+이 백업에는 실제 최종 train/dev/test JSONL 및 토큰화 데이터가 포함되지 않는다. 런타임 ZIP의 JSONL은 GPU 메모리 측정 로그이며 학습 데이터가 아니다. 모델 가중치와 V3 전체 원본 전처리 구현 역시 확보되지 않았다. 학교 서버의 실제 원본을 추가 회수하고 검증해야 한다. 이번 검사는 백업 무결성 확인이며 모델 학습 또는 게임 실행 검증이 아니다.
