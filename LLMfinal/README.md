@@ -2,7 +2,7 @@
 
 **[최종 수정 발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)** · [발표자료 안내](presentation/README.md) · [최종 연구보고서 PDF](docs/report/AI_CASE_FILE_Final_Report.pdf)
 
-> 기말 채점용 폴더. [제출 점검·전체 소스 및 사건 데이터 복원 안내](submission/README.md) · [전체 원본 소스 ZIP](submission/AI_CASE_FILE_source_and_fictional_case.zip). 2026-12-12 복원 테스트 394/429 통과, 35개 누락 데이터로 실패; 전체 재현 미완료. 비공개 채점 검토용.
+> 기말 채점용 폴더. [제출 점검·전체 소스 및 사건 데이터 복원 안내](submission/README.md) · [전체 원본 소스 ZIP](submission/AI_CASE_FILE_source_and_fictional_case.zip). 2026-12-12 벤치마크 7개 복원 후 전체 소프트웨어 테스트 427/429 통과, 누락 파일 2개로 실패; 전체 재현 미완료. 비공개 채점 검토용.
 
 LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트
 
@@ -14,9 +14,9 @@ LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트
 |---|---|
 | 지정 폴더명 `LLMfinal` | 충족 |
 | 소스코드 | 확보분 등록, 서버 누락분 확인 필요 |
-| 실제 데이터 | 자체 제작 사건 및 V1 초기 후보 등록; 최종 학습·평가 데이터 미완비 |
+| 실제 데이터 | 자체 제작 사건, V1/V2 검수 데이터 330개, 평가 질문 200개 및 벤치마크 7개 등록; 토큰화·V3 데이터 미완비 |
 | 수정 발표자료 | PPTX 경량 사본 등록; 영상 재생 미검증 |
-| 재현성 | 부분 검증 394/429 통과; 전체 재현 미완료 |
+| 재현성 | 복원 테스트 427/429 통과; 전체 재현 미완료 |
 | 직접 개발 증빙 | 개발 이력 및 실험 기록 등록 |
 | 기한 내 제출 및 열람 권한 | 공식 제출 확인 및 교수님 접근 권한 확인 필요 |
 
@@ -46,7 +46,7 @@ LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트
 - [원본 전처리 코드 8개](training/preprocessing/README.md) · [학습 패키지 버전 기록](training/requirements.txt)
 - [재현 가이드 및 자동 데이터·환경 검증](reproducibility/README.md) · [실제 검증 결과](reproducibility/validation.json)
 
-V1 초기 후보 재생성과 V2 초기 후보 생성기 실행은 검증했으나 V1/V2 최종 검수 데이터 330개는 등록 완료했다. 토큰화 데이터, V3 가공 데이터 및 전처리 전체 코드, 어댑터 원본은 미확보 상태다. 전체 GPU 재학습은 수행하지 않았다. AI Hub 원문·가공본은 재배포하지 않는다.
+V1 초기 후보 재생성과 V2 초기 후보 생성기 실행을 검증했고, V1/V2 최종 검수 데이터 330개를 등록했다. 토큰화 데이터, V3 가공 데이터 및 전처리 전체 코드, 어댑터 원본은 미확보 상태다. 전체 GPU 재학습은 수행하지 않았다. AI Hub 원문·가공본은 재배포하지 않는다.
 
 ## 실제 게임 화면
 
@@ -117,3 +117,9 @@ V1 초기 후보 재생성과 V2 초기 후보 생성기 실행은 검증했으�
 
 
 비공개 학습·실험 원본 및 민감한 파일은 별도 로컬 연구 백업으로 보존한다. 이 저장소는 전체 실행 가능한 배포본이 아니다.
+
+### 2026-12-12 추가 복원 검증
+
+2026-12-12: 11월 26일 백업의 원본 벤치마크 JSON 7개 복원 후 임시 복원 사본에서 전체 pytest 429개 재실행 결과 427 통과 / 2 실패(28.16초). 이전 실패 중 벤치마크 누락 관련 33개는 별도 재실행에서도 모두 통과(13.30초). 남은 실패 원인은 원본 파일 2개 누락이며 전체 최신 LLM 게임 실행 및 GPU 재학습 성공을 의미하지 않는다.
+
+[원본 벤치마크](source/benchmarks) · [평가 질문 200개](research/evaluation_inputs) · [복원 해시 및 결과](reproducibility/recovered_benchmarks_manifest.json) · [연구 평가 백업 인벤토리](research/evaluation_backup_inventory.json)

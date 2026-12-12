@@ -33,3 +33,9 @@ python reproducibility/verify_dataset.py v2_reviewed --directory datasets/v2_rev
 
 ## 6. 검증 기록
 [validation.json](validation.json) — 실제 로컬 후보 재생성, 해시 검사, 실패 경로 테스트 및 소스 문법 검사 결과. 원본 데이터 공개 권리와 전체 학습/배포 재현은 미완료이며 저장소는 비공개 검토용이다.
+
+## 7. 벤치마크 복원 검증 (2026-12-12)
+
+2026-12-12: 11월 26일 백업의 원본 벤치마크 JSON 7개 복원 후 임시 복원 사본에서 전체 pytest 429개 재실행 결과 427 통과 / 2 실패(28.16초). 이전 실패 중 벤치마크 누락 관련 33개는 별도 재실행에서도 모두 통과(13.30초). 남은 실패 원인은 원본 파일 2개 누락이며 전체 최신 LLM 게임 실행 및 GPU 재학습 성공을 의미하지 않는다.
+
+[원본 파일 및 검증 결과](recovered_benchmarks_manifest.json) · [미등록 평가 원본 인벤토리](../research/evaluation_backup_inventory.json). 기존 validation.json은 12월 11일 역사적 기록으로 유지한다.

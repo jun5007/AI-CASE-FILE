@@ -1,0 +1,88 @@
+{
+  "source_archive": "AI_CASE_FILE_RESEARCH_PRIVATE_20261126.zip",
+  "review_date": "2026-12-12",
+  "scope": "Private grading review; source JSON/JSONL all parsed; two authored fictional question sets examined and restored. Other private records remain in original backup; no new inference performed.",
+  "entries": [
+    {
+      "file": "detective_questions_100_20261126.json",
+      "bytes": 18660,
+      "sha256": "c25aa484d339fce702f8047a83a6bae7a744a01145300ad0c196776d387a7156",
+      "records": 100,
+      "registered": true,
+      "path": "evaluation_inputs/detective_questions_100_20261126.json"
+    },
+    {
+      "file": "detective_qwen_100_20261126.jsonl",
+      "bytes": 63553,
+      "sha256": "55f86b061530069d861ca8bc827f16d00ee68c785eb02ef9806f1ce25748de32",
+      "records": 100,
+      "registered": false,
+      "reason": "Private evaluation responses or detailed logs; not registered in this restoration pending full sharing review."
+    },
+    {
+      "file": "suspect_questions_100_20261126.json",
+      "bytes": 15830,
+      "sha256": "bb4ba1d03a0a6ce1216ad30bef7f94a4df3ff804a55dd8d532341f3f37e4d6af",
+      "records": 100,
+      "registered": true,
+      "path": "evaluation_inputs/suspect_questions_100_20261126.json"
+    },
+    {
+      "file": "suspect_qwen_300_20261126.jsonl",
+      "bytes": 211261,
+      "sha256": "17724ff0bcc35920bbba5a372ab90961a2dffd03781d63028cef28f7edee5b84",
+      "records": 300,
+      "registered": false,
+      "reason": "Private evaluation responses or detailed logs; not registered in this restoration pending full sharing review."
+    },
+    {
+      "file": "rag_baseline_20261125_202603.json",
+      "bytes": 12252,
+      "sha256": "6b69cb31652cbe801dada697bae8ad8c437531d10f2b697581f678484a39e099",
+      "records": 30,
+      "registered": false,
+      "reason": "Private evaluation responses or detailed logs; not registered in this restoration pending full sharing review."
+    },
+    {
+      "file": "rag_after_tuning_20261125.json",
+      "bytes": 12186,
+      "sha256": "504fe17268e83ad65c250f41593e999ebfa844c0406d827d1f137ce8fcb70ac5",
+      "records": 30,
+      "registered": false,
+      "reason": "Private evaluation responses or detailed logs; not registered in this restoration pending full sharing review."
+    },
+    {
+      "file": "llm_fact_eval_1795606662.json",
+      "bytes": 5480,
+      "sha256": "24e9172d844a0abef81d84e17e4fe01ad337412398f2e0ab2df40dc9ef8d60a5",
+      "records": 13,
+      "registered": false,
+      "reason": "Private evaluation responses or detailed logs; not registered in this restoration pending full sharing review."
+    },
+    {
+      "file": "llm_paraphrase_eval_20261125.json",
+      "bytes": 4401,
+      "sha256": "c5670011a3300e484fedfdba1e4f6e17d583deab0afb41cba6b6ea2d267c6ee8",
+      "records": 12,
+      "registered": false,
+      "reason": "Private evaluation responses or detailed logs; not registered in this restoration pending full sharing review."
+    },
+    {
+      "file": "llm_paraphrase_after_intent_fix_20261126.json",
+      "bytes": 5233,
+      "sha256": "9bd4b28aac0e7a91874d35f1b9e2156d4aa62df709ea910366d94b14ee1780b8",
+      "records": 12,
+      "registered": false,
+      "reason": "Private evaluation responses or detailed logs; not registered in this restoration pending full sharing review."
+    },
+    {
+      "file": "multi_agent_baseline.json",
+      "bytes": 169,
+      "sha256": "26860edc962063989ef491852a1cfac3189a931565d0423d32aa32ef27b0b960",
+      "records": null,
+      "registered": false,
+      "reason": "Contains a session_id field; raw record withheld."
+    }
+  ],
+  "public_release_approved": false
+}

@@ -54,7 +54,24 @@
       "failed": 35,
       "total": 429
     },
-    "post_restore_full_suite": "timed out at 30 seconds; no final test result established"
+    "post_restore_full_suite": {
+      "passed": 427,
+      "failed": 2,
+      "total": 429,
+      "seconds": 28.16,
+      "scope": "Local isolated restored original source snapshot and case files, plus seven recovered fixtures; not GPU training or live game execution."
+    },
+    "post_restore_initial_attempt": "timed out at 30 seconds",
+    "retest_of_benchmark_related_failures": {
+      "passed": 33,
+      "failed": 0,
+      "total": 33,
+      "seconds": 13.3
+    },
+    "remaining_missing_paths": [
+      "source/cases/private/ai-lab-secret.logical-validation.json",
+      "source/artifacts/stage013b_gemini_results.json"
+    ]
   },
   "excluded": "Private evaluation responses and session-bearing logs not included in this commit."
 }
