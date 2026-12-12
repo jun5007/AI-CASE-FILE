@@ -1,0 +1,60 @@
+{
+  "source": "AI_CASE_FILE_SOURCE_20261126.tar(1).gz",
+  "restored_at": "2026-12-12",
+  "scope": "Private grading repository; original fictional benchmark definitions only; not performance results.",
+  "files": [
+    {
+      "path": "source/benchmarks/mentor_cases.json",
+      "bytes": 3176,
+      "git_blob_sha": "e7345bbd9d15569cb5cb761a261288ea329181dc",
+      "sha256": "f0dd924eb530d145319ec25d3cffec252bb5030d0e5dfa1553d7de3a3489be3c"
+    },
+    {
+      "path": "source/benchmarks/stage012b_judge_cases.json",
+      "bytes": 10178,
+      "git_blob_sha": "de2cf8ad7d6db832222bf90818afb32c63054c74",
+      "sha256": "37c8e8157dc3545c361ed7e1e614a66acd67be9d34db16690215821360e7c5d9"
+    },
+    {
+      "path": "source/benchmarks/stage006_model_cases.json",
+      "bytes": 3985,
+      "git_blob_sha": "7fc6f6720a0a4c1e30e667d972aa0ea408e2c9d6",
+      "sha256": "6cfb953d6e92a4d8b12a64aed0446782fb1ec96e7ab9ffadded836fe3d588279"
+    },
+    {
+      "path": "source/benchmarks/stage011f_grounding_cases.json",
+      "bytes": 3922,
+      "git_blob_sha": "ee67da81db287afd91921861c813173d9954dc04",
+      "sha256": "cd942bd6095794e94f6a150012e3f50c2c1ef73b4f48887d23adb477fb92425a"
+    },
+    {
+      "path": "source/benchmarks/stage013b_vlm_cases.json",
+      "bytes": 7321,
+      "git_blob_sha": "b21a186364805ebe59dc22ae0bc2f9f2d233479d",
+      "sha256": "cce81c0e346c798822600ad22c01b8c7dc79673246a7638fc338578b9b3a8764"
+    },
+    {
+      "path": "source/benchmarks/stage009b_gemini_suspect_cases.json",
+      "bytes": 4026,
+      "git_blob_sha": "1b031aafc2abbf5b5c5f53458a06ecdff4f56998",
+      "sha256": "b76e5aa763a3e77dbbf3f1c386dc8522f3e4706e05687fc2cfd027969fa02cb5"
+    },
+    {
+      "path": "source/benchmarks/stage011b_detective_cases.json",
+      "bytes": 4728,
+      "git_blob_sha": "5ba98021a20477a5853467803b6671b43613b69e",
+      "sha256": "8925a03410924657eb730d95edfe1d77691216c1a584e9a1dc5ae28df56ec698"
+    }
+  ],
+  "validation": {
+    "json_parse": "7/7",
+    "basic_secret_email_phone_pattern_hits": 0,
+    "baseline_local_tests": {
+      "passed": 394,
+      "failed": 35,
+      "total": 429
+    },
+    "post_restore_full_suite": "timed out at 30 seconds; no final test result established"
+  },
+  "excluded": "Private evaluation responses and session-bearing logs not included in this commit."
+}
