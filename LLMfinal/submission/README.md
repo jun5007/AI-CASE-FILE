@@ -11,7 +11,7 @@
 
 ## 학교 서버에서 확보해야 할 자료
 
-- V1·V2 최종 검수 학습/검증/시험 데이터와 토큰화 파일, V3 최종 전처리 전체 코드 및 토큰화 파일, 데이터별 해시.
+- V1·V2 토큰화 파일, V3 최종 전처리 전체 코드 및 토큰화 파일, 데이터별 해시.
 - 원래 사용한 모델/토크나이저 리비전 및 LoRA 어댑터 가중치, 서버 전용 증거 이미지와 추가 런타임 리소스.
 - 누락 테스트 입력: `source/benchmarks/mentor_cases.json`, `source/cases/private/ai-lab-secret.logical-validation.json`, `source/benchmarks/stage011f_grounding_cases.json`, `source/benchmarks/stage012b_judge_cases.json`, `source/benchmarks/stage013b_vlm_cases.json`, `source/artifacts/stage013b_gemini_results.json` 등. 서버의 실제 파일로 확보하며 임의 대체하지 않는다.
 - [AI Hub 공식 출처 및 이용 제한](../docs/DATASET.md): 원문·가공본은 재배포 허가 없이 GitHub에 넣지 않는다. 교수님과 허용된 데이터 열람/재현 방식을 확인해야 한다.
@@ -27,4 +27,8 @@
 
 12월 9일 V4-R4-Final-Recovery-V1 원본 백업 5종을 재첨부받아 ZIP 내부 CRC 검사와 당시 SHA-256 기록을 대조했다. 5/5 일치, 압축 오류 없음. 내부 파일 수는 SOURCE_SNAPSHOT 275, RESEARCH_EVIDENCE 98, RUNTIME_RESOURCES 38, ORIGINAL_CASE_RESOURCES 5, REPRODUCIBILITY 8이다. 기존 [제출 소스 매니페스트](source_manifest.json)의 source_archive_sha256은 재첨부한 SOURCE_SNAPSHOT과 일치한다. 원본 백업은 비공개 연구 보존용이므로 중복 ZIP 전체를 재등록하지 않았다.
 
-이 백업에는 실제 최종 train/dev/test JSONL 및 토큰화 데이터가 포함되지 않는다. 런타임 ZIP의 JSONL은 GPU 메모리 측정 로그이며 학습 데이터가 아니다. 모델 가중치와 V3 전체 원본 전처리 구현 역시 확보되지 않았다. 학교 서버의 실제 원본을 추가 회수하고 검증해야 한다. 이번 검사는 백업 무결성 확인이며 모델 학습 또는 게임 실행 검증이 아니다.
+위 5종 백업에는 실제 최종 train/dev/test JSONL 및 토큰화 데이터가 포함되지 않았다. 이후 별도 발표 증빙 백업에서 V1·V2 최종 검수본을 회수했다. 런타임 ZIP의 JSONL은 GPU 메모리 측정 로그이며 학습 데이터가 아니다. 모델 가중치와 V3 전체 원본 전처리 구현 역시 확보되지 않았다. 학교 서버의 실제 원본을 추가 회수하고 검증해야 한다. 이번 검사는 백업 무결성 확인이며 모델 학습 또는 게임 실행 검증이 아니다.
+
+## V1/V2 최종 검수 데이터 등록 (2026-12-12)
+
+[등록 커밋 c4d4dbe](https://github.com/jun5007/AI-CASE-FILE/commit/c4d4dbe7a697c7496dd8e175319165aa2069694f): [V1 144개](../datasets/v1_reviewed), [V2 186개](../datasets/v2_reviewed), 매니페스트 2개. 원격 JSONL 5개 SHA-256 및 행 수가 기존 기대값과 모두 일치하고 330개 레코드 JSON 파싱 성공. 독립적인 데이터 공유 적합성 및 전체 학습 재현 검증은 별도 과제다. 토큰화 파일·V3 원본 전처리·가중치·누락 평가 자료는 추가 확보 필요.
