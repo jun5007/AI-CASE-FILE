@@ -1,0 +1,93 @@
+{
+  "source_artifact": "blend_evaluation_summary.json",
+  "source_sha256": "5996f815286ff428e3dc9126923d2c1af425ff882e0be8052dc40334f2078a34",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": [
+    {
+      "blend": "A_V2_ONLY",
+      "v2_scale": 1.0,
+      "v3_scale": 0.0,
+      "responses": 12,
+      "nonempty": 12,
+      "stop": 12,
+      "automatic_guard_pass": 12,
+      "issue_counts": {},
+      "exact_duplicate_replies": 0,
+      "mean_seconds": 0.551,
+      "human_persona_quality_verified": false
+    },
+    {
+      "blend": "B_V3_ONLY",
+      "v2_scale": 0.0,
+      "v3_scale": 1.0,
+      "responses": 12,
+      "nonempty": 12,
+      "stop": 12,
+      "automatic_guard_pass": 11,
+      "issue_counts": {
+        "possible_false_confession": 1
+      },
+      "exact_duplicate_replies": 0,
+      "mean_seconds": 0.573,
+      "human_persona_quality_verified": false
+    },
+    {
+      "blend": "C_V2_70_V3_30",
+      "v2_scale": 0.7,
+      "v3_scale": 0.3,
+      "responses": 12,
+      "nonempty": 12,
+      "stop": 12,
+      "automatic_guard_pass": 11,
+      "issue_counts": {
+        "possible_false_confession": 1
+      },
+      "exact_duplicate_replies": 0,
+      "mean_seconds": 0.627,
+      "human_persona_quality_verified": false
+    },
+    {
+      "blend": "D_V2_50_V3_50",
+      "v2_scale": 0.5,
+      "v3_scale": 0.5,
+      "responses": 12,
+      "nonempty": 12,
+      "stop": 12,
+      "automatic_guard_pass": 10,
+      "issue_counts": {
+        "possible_false_confession": 2
+      },
+      "exact_duplicate_replies": 0,
+      "mean_seconds": 0.611,
+      "human_persona_quality_verified": false
+    },
+    {
+      "blend": "E_V2_30_V3_70",
+      "v2_scale": 0.3,
+      "v3_scale": 0.7,
+      "responses": 12,
+      "nonempty": 12,
+      "stop": 12,
+      "automatic_guard_pass": 11,
+      "issue_counts": {
+        "possible_false_confession": 1
+      },
+      "exact_duplicate_replies": 0,
+      "mean_seconds": 0.614,
+      "human_persona_quality_verified": false
+    },
+    {
+      "blend": "F_V2_100_V3_100",
+      "v2_scale": 1.0,
+      "v3_scale": 1.0,
+      "responses": 12,
+      "nonempty": 12,
+      "stop": 12,
+      "automatic_guard_pass": 12,
+      "issue_counts": {},
+      "exact_duplicate_replies": 0,
+      "mean_seconds": 0.602,
+      "human_persona_quality_verified": false
+    }
+  ]
+}

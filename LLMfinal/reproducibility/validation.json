@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-11",
+  "original_backup_sha256_and_zip_crc_pass": 5,
+  "v1_candidate_generation": "PASS: 96/24/24; original candidate SHA-256 3/3 exact; scenario isolation and final question exact overlap checks passed",
+  "v2_initial_candidate_generators": "PASS: 3 generator scripts ran in temporary copy; no final V2 dataset comparison",
+  "v2_candidate_outputs": {
+    "review_candidates_v1.json": {
+      "records": 30,
+      "sha256": "c3d4888a9897d6bcd07841592dd2504d60e911d9835cc7473bb4750e8cc88d74"
+    },
+    "scenario_candidates_v1.jsonl": {
+      "records": 30,
+      "sha256": "1ab8ce68a7f544a9c882c6af5de1549ca805e3eef7006c4ddad13140bc2c2807"
+    },
+    "multiturn_candidates_v1.jsonl": {
+      "records": 18,
+      "sha256": "1b407016fc84cdd52304114a650f9f60c83e402363d2a809ee11b1e4ebe44b59"
+    }
+  },
+  "python_ast_files": 10,
+  "dataset_checker_positive_exit": 0,
+  "dataset_checker_tampered_and_missing_exit": 1,
+  "dataset_checker_missing_v3_exit": 1,
+  "environment_checker_exit": 1,
+  "environment_reproduction_verified": false,
+  "gpu_training_reexecuted": false,
+  "final_reviewed_training_data_restored": false,
+  "public_release_approved": false,
+  "privacy_scope": "selected files checked against known case identifiers, server path, common e-mail/phone/token patterns; not a comprehensive privacy or license audit"
+}

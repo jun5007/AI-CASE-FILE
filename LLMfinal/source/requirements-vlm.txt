@@ -1,0 +1,5 @@
+-r requirements.txt
+accelerate>=1.1,<2
+pillow==11.3.0
+torch==2.11.0
+transformers==5.22.1

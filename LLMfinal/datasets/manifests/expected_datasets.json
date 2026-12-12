@@ -1,0 +1,121 @@
+{
+  "format_version": 1,
+  "source": "2026-12-09 verified research evidence backup manifests; expected hashes, not claims of current file availability",
+  "groups": {
+    "v1_initial_candidate": {
+      "relative_directory": "datasets/v1_initial_candidate",
+      "files": {
+        "train.jsonl": {
+          "records": 96,
+          "sha256": "8a8a9b4d9e9b779f6e8ab3293a83e02941df03c008d0e1447b5abb23bd7f2fe4"
+        },
+        "dev.jsonl": {
+          "records": 24,
+          "sha256": "e0c4e58b388e624f094928b0babdfbd196d9130a7de2c53c5b55dfb48c7a937f"
+        },
+        "test.jsonl": {
+          "records": 24,
+          "sha256": "e25411d710d99b1ea8ffa98986f97cf755b1ac660b73dc8f824a01bdafdf8643"
+        }
+      }
+    },
+    "v1_reviewed": {
+      "relative_directory": "private/persona_sft_v2/reviewed_v1",
+      "files": {
+        "train.jsonl": {
+          "records": 96,
+          "sha256": "0eca962ebeb15f131346246033fd3631ee0801cd11da2680b1e620008f7c120c"
+        },
+        "dev.jsonl": {
+          "records": 24,
+          "sha256": "542a4a9f3bfbf8228bdcbb2977fcb8bfd38c6b7a1c42c169cdcbf11a5b6522d7"
+        },
+        "test.jsonl": {
+          "records": 24,
+          "sha256": "117edca0bcb0f8602c083e3b365d1d8de1cb6092ba97a4ceeb3c0a7abd2efd12"
+        }
+      }
+    },
+    "v1_tokenized": {
+      "relative_directory": "private/persona_sft_v2/tokenized_8b_v1",
+      "files": {
+        "train.jsonl": {
+          "records": 96,
+          "sha256": "3cecc639aab5c611036e606eb67353a2e94032d6555b63bd7ca63203b597c2b4"
+        },
+        "dev.jsonl": {
+          "records": 24,
+          "sha256": "996b2c2d8515bac3945319786fd2ba64dbee458c0a1e644ad4e4e59ea15bdf5a"
+        },
+        "test.jsonl": {
+          "records": 24,
+          "sha256": "7eb44c7bb3059a7e57d22352a0481c0dae6c97a8007119c623b79cf908cdbecc"
+        }
+      }
+    },
+    "v2_reviewed": {
+      "relative_directory": "private/persona_sft_v3/reviewed_pilot_v2",
+      "files": {
+        "train.jsonl": {
+          "records": 159,
+          "sha256": "f75ad5ad30bcd039dc5b781bde555dd637097d1e23aadc7e3133eab115ba49ee"
+        },
+        "dev.jsonl": {
+          "records": 27,
+          "sha256": "e167c9286095a1232286c00bc5e01f2c91a06359b31278322490efd356208538"
+        }
+      }
+    },
+    "v2_tokenized": {
+      "relative_directory": "private/persona_sft_v3/tokenized_pilot_v2",
+      "files": {
+        "train.jsonl": {
+          "records": 159,
+          "sha256": "7d95e586d11bf7ee246c0914a5565252979396af6496e47760444fa75695624b"
+        },
+        "dev.jsonl": {
+          "records": 27,
+          "sha256": "aa3e9ad4d6a2a0a21b683aa8370831b7bb97f85950bd48d1eb0b1e07ac1fba4b"
+        }
+      }
+    },
+    "v3_processed": {
+      "relative_directory": "private/corpus_expansion_v3/korean_fast_20261209",
+      "files": {
+        "full_train.jsonl": {
+          "records": 50902,
+          "sha256": "446dd3439402fcf9e2dc8629bc53e335a254dc3def78d92207e861a3792deb94",
+          "bytes": 177873800
+        },
+        "full_dev.jsonl": {
+          "records": 6390,
+          "sha256": "b1d2d9c672039d776f21a6ce428bc45819e6ed8bc2f72fa8536a4810b22c03ee",
+          "bytes": 22037618
+        },
+        "fast_train.jsonl": {
+          "records": 1000,
+          "sha256": "63c322d3008890ff12899b1683e1ce72592d9378c680d7d97b4b9bf7f0f24816",
+          "bytes": 1150030
+        },
+        "fast_dev.jsonl": {
+          "records": 200,
+          "sha256": "8d6f51f2dd72ed325019080f272595bb84328a7659f89b3489fa577f10064c54",
+          "bytes": 234270
+        }
+      }
+    },
+    "v3_tokenized": {
+      "relative_directory": "private/corpus_expansion_v3/tokenized_korean_fast_384_r1",
+      "files": {
+        "train.jsonl": {
+          "records": 1000,
+          "sha256": "eed2612806df211f250822fac8489715ec371993f02d7dda9b2cf792150be63d"
+        },
+        "dev.jsonl": {
+          "records": 200,
+          "sha256": "5b1d923a976cbe4297dfde3b516b920ff32769620a7465390905a12a3c731683"
+        }
+      }
+    }
+  }
+}

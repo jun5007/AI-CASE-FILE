@@ -1,0 +1,38 @@
+{
+  "source_artifact": "runtime_environment.json",
+  "source_sha256": "c56bf7016978bbd5e02d44c9604294859e66d342066c45875db9c61c84905659",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "collected_at": "2026-12-09T13:38:38.802103+00:00",
+    "revision": "V4-R4-Final-Recovery-V1",
+    "runtimes": {
+      ".venv/bin/python": {
+        "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+        "packages": {
+          "fastapi": "0.163.1",
+          "uvicorn": "0.54.0",
+          "pydantic": "2.10.3",
+          "Pillow": "11.3.0"
+        }
+      },
+      ".venv-train/bin/python": {
+        "python_version": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+        "packages": {
+          "torch": "2.9.1+cu128",
+          "transformers": "5.24.1",
+          "peft": "0.22.0",
+          "accelerate": "1.16.0",
+          "bitsandbytes": "0.50.2",
+          "datasets": "5.2.0",
+          "safetensors": "0.8.0",
+          "pydantic": "2.14.4",
+          "numpy": "2.2.6",
+          "huggingface-hub": "2.5.0",
+          "tokenizers": "0.23.3"
+        }
+      }
+    },
+    "gpu": "name, driver_version, memory.total [MiB], memory.used [MiB], memory.free [MiB]\nNVIDIA GeForce RTX 4070, 570.211.01, 12282 MiB, 5613 MiB, 6269 MiB",
+    "kernel": "Linux 6.17.0-35-generic x86_64 GNU/Linux"
+  }
+}

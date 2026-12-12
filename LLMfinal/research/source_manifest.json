@@ -1,0 +1,72 @@
+[
+  {
+    "file": "training/v1/train_qwen3_8b_persona.py",
+    "original_sha256": "9ad483a80b9e05a6afd069dbced0aa404f1566ccdf8ef1480ef04f381fe09c04",
+    "review_copy_sha256": "13e8b6b72649a5daf2d65cbf476231ab67e03a1f892c03590f742bb21a0f1e4e",
+    "changed": true,
+    "change_description": "학번 포함 서버 절대 경로를 AI_CASE_PROJECT_ROOT로 일반화"
+  },
+  {
+    "file": "training/v2/train_qwen3_8b_persona_v2_r1.py",
+    "original_sha256": "6dce7a85131999ace3587fa51edc95b218f22086762c4dce1ae78a444e99f812",
+    "review_copy_sha256": "4b639e35eaedc048b4e77b9ee4d855afac465101a8899729510ec077bac355ec",
+    "changed": true,
+    "change_description": "학번 포함 서버 절대 경로를 AI_CASE_PROJECT_ROOT로 일반화"
+  },
+  {
+    "file": "training/v3/train_v3_fast.py",
+    "original_sha256": "f5e69fc18f11037063d6c03653b89093e02ea9a644a85f4087415d0a0c0b680f",
+    "review_copy_sha256": "272d1b04086dd046ab304a20efe8566eae95b9306c6d0b69650509f32349f55a",
+    "changed": true,
+    "change_description": "학번 포함 서버 절대 경로를 AI_CASE_PROJECT_ROOT로 일반화"
+  },
+  {
+    "file": "research/runtime_components/adaptive_rag.py",
+    "original_sha256": "ba4a65fa7c2a49a5262e5b69417de29598de744bf9140095f0372cae737a672b",
+    "review_copy_sha256": "ba4a65fa7c2a49a5262e5b69417de29598de744bf9140095f0372cae737a672b",
+    "changed": false,
+    "change_description": "변경 없음"
+  },
+  {
+    "file": "research/runtime_components/dense_retriever.py",
+    "original_sha256": "61b98b3f35b79178d6e6d3a26052cb9b72838146e5d91c8e5e7a53cdb80543cd",
+    "review_copy_sha256": "61b98b3f35b79178d6e6d3a26052cb9b72838146e5d91c8e5e7a53cdb80543cd",
+    "changed": false,
+    "change_description": "변경 없음"
+  },
+  {
+    "file": "research/runtime_components/investigation_memory.py",
+    "original_sha256": "0394fdddb596ff4d2ce94fb42d37f176ba60a8c66b0ff42307dcc5b372fd32ff",
+    "review_copy_sha256": "0394fdddb596ff4d2ce94fb42d37f176ba60a8c66b0ff42307dcc5b372fd32ff",
+    "changed": false,
+    "change_description": "변경 없음"
+  },
+  {
+    "file": "research/runtime_components/verdict_security.py",
+    "original_sha256": "7c7ef2b6b8e1d11e40bacd886158a7e68f8278b4e7dee34a90885b788e652f82",
+    "review_copy_sha256": "7c7ef2b6b8e1d11e40bacd886158a7e68f8278b4e7dee34a90885b788e652f82",
+    "changed": false,
+    "change_description": "변경 없음"
+  },
+  {
+    "file": "research/runtime_components/report_security_v2.py",
+    "original_sha256": "851d140f0ee5d87013e67a1034d2af67f9163d7939138de237525e08e072fb08",
+    "review_copy_sha256": "851d140f0ee5d87013e67a1034d2af67f9163d7939138de237525e08e072fb08",
+    "changed": false,
+    "change_description": "변경 없음"
+  },
+  {
+    "file": "research/runtime_components/v4_final_recovery_game_app.py",
+    "original_sha256": "1be0888e0f63469719d400736d3c22ce6d02f8ea38405aa8e69d1c07e4eaf877",
+    "review_copy_sha256": "1be0888e0f63469719d400736d3c22ce6d02f8ea38405aa8e69d1c07e4eaf877",
+    "changed": false,
+    "change_description": "변경 없음"
+  },
+  {
+    "file": "research/runtime_components/final_runtime_recovery_v1.py",
+    "original_sha256": "a458de6b8d52dde399b8178d5bf3c5a8c2f1142b720782c9c707e0d529775b1a",
+    "review_copy_sha256": "a458de6b8d52dde399b8178d5bf3c5a8c2f1142b720782c9c707e0d529775b1a",
+    "changed": false,
+    "change_description": "변경 없음"
+  }
+]

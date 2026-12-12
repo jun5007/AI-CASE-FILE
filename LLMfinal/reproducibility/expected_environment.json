@@ -1,0 +1,18 @@
+{
+  "python": "3.12.3",
+  "packages": {
+    "torch": "2.9.1+cu128",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "datasets": "5.2.0",
+    "safetensors": "0.8.0",
+    "pydantic": "2.14.4",
+    "numpy": "2.2.6",
+    "huggingface-hub": "2.5.0",
+    "tokenizers": "0.23.3"
+  },
+  "gpu_record": "NVIDIA GeForce RTX 4070, 12282 MiB, driver 570.211.01",
+  "notes": "2026-12-09 observed training environment snapshot, not a resolved lock or reinstall test. TRL needed for archived V1 tokenizer but its version was not recorded."
+}

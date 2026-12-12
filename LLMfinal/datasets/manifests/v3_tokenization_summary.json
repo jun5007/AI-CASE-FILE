@@ -1,0 +1,57 @@
+{
+  "source": "original tokenized_korean_fast_384 and tokenized_korean_fast_384_r1 manifests (server path omitted)",
+  "initial": {
+    "stats": {
+      "train_input": 1000,
+      "train_mask_failures": 873,
+      "train_accepted": 127,
+      "dev_input": 200,
+      "dev_mask_failures": 175,
+      "dev_accepted": 25
+    },
+    "files": {
+      "train": {
+        "records": 127,
+        "sha256": "335620f0dce83b12f854073c0df89637403025feaf0d1578ca02a0305c057302",
+        "mean_tokens": 157.03937007874015,
+        "max_tokens": 226,
+        "supervised_tokens": 6078
+      },
+      "dev": {
+        "records": 25,
+        "sha256": "74e02f6f94538458a8e2a56796920e1f39cb21686d81295378597dfccdbca8b9",
+        "mean_tokens": 160.32,
+        "max_tokens": 199,
+        "supervised_tokens": 1280
+      }
+    }
+  },
+  "corrected": {
+    "max_sequence_length": 384,
+    "assistant_only_loss": true,
+    "mask_method": "verified_assistant_token_spans",
+    "train_dev_group_overlap": 0,
+    "stats": {
+      "train_input": 1000,
+      "train_accepted": 1000,
+      "dev_input": 200,
+      "dev_accepted": 200
+    },
+    "files": {
+      "train": {
+        "records": 1000,
+        "sha256": "eed2612806df211f250822fac8489715ec371993f02d7dda9b2cf792150be63d",
+        "mean_tokens": 245.617,
+        "max_tokens": 384,
+        "supervised_tokens": 90190
+      },
+      "dev": {
+        "records": 200,
+        "sha256": "5b1d923a976cbe4297dfde3b516b920ff32769620a7465390905a12a3c731683",
+        "mean_tokens": 250.92,
+        "max_tokens": 336,
+        "supervised_tokens": 18238
+      }
+    }
+  }
+}

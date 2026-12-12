@@ -1,0 +1,13 @@
+# Recorded 2026-12-09 versions; not installation-tested. CUDA wheel/source availability must be verified.
+# Install torch==2.9.1+cu128 separately from the matching official PyTorch index.
+# TRL version not captured; required for original V1 tokenization template.
+transformers==5.24.1
+peft==0.22.0
+accelerate==1.16.0
+bitsandbytes==0.50.2
+datasets==5.2.0
+safetensors==0.8.0
+pydantic==2.14.4
+numpy==2.2.6
+huggingface-hub==2.5.0
+tokenizers==0.23.3

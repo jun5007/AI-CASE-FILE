@@ -1,0 +1,67 @@
+{
+  "source": "SHA-256 verified 12/09 source snapshot",
+  "files": [
+    {
+      "path": "training/preprocessing/v1/build_dataset.py",
+      "source": "private/persona_sft_v2/build_dataset.py",
+      "sha256": "92d3384e652c25b1e733ffeca6367017e5161ce5af86b1c935fcd5b277f91f39",
+      "unchanged": true
+    },
+    {
+      "path": "training/preprocessing/v1/prepare_tokens_8b.py",
+      "source": "private/persona_sft_v2/prepare_tokens_8b.py",
+      "sha256": "8991f09719d2676d9d2b6a968dd352794dff12861a1e6eb51da29f2024b1d208",
+      "unchanged": true
+    },
+    {
+      "path": "training/preprocessing/v2/dataset/persona_seed.py",
+      "source": "private/persona_sft_v3/dataset/persona_seed.py",
+      "sha256": "ccdb032841bb9ead35a504c3da80065a93f22221e2ed970194c687fd657ae54b",
+      "unchanged": true
+    },
+    {
+      "path": "training/preprocessing/v2/dataset/persona_seed_extended.py",
+      "source": "private/persona_sft_v3/dataset/persona_seed_extended.py",
+      "sha256": "709b0e0a7336da6ccc2e39273a7dd5b956f1332d9440509c74a24cdcc4ceba89",
+      "unchanged": true
+    },
+    {
+      "path": "training/preprocessing/v2/dataset/scenario_candidates.py",
+      "source": "private/persona_sft_v3/dataset/scenario_candidates.py",
+      "sha256": "53be6196ae82c351c5e93ee8589a038a0d87ed4005857160597932d30e165bc2",
+      "unchanged": true
+    },
+    {
+      "path": "training/preprocessing/v2/dataset/multiturn_candidates.py",
+      "source": "private/persona_sft_v3/dataset/multiturn_candidates.py",
+      "sha256": "598a8638532eba42d0d56fb5d21de3a6adf7fa10b0f93b9c40fe96678fb3b6ec",
+      "unchanged": true
+    },
+    {
+      "path": "training/preprocessing/v2/dataset/build_training_messages.py",
+      "source": "private/persona_sft_v3/dataset/build_training_messages.py",
+      "sha256": "41e7a91c9fa5eebf346446df03498ef8fa5166cd2c9dcf0f66fb0e0f74b9de8d",
+      "unchanged": true
+    },
+    {
+      "path": "training/preprocessing/v2/dataset/prepare_split_v1.py",
+      "source": "private/persona_sft_v3/dataset/prepare_split_v1.py",
+      "sha256": "31dd80f11ed14a56c55880b7a8f855f8b5babcc237187393fb3d1fa416688150",
+      "unchanged": true
+    }
+  ],
+  "v2_candidate_generation_current_run": {
+    "review_candidates_v1.json": {
+      "records": 30,
+      "sha256": "c3d4888a9897d6bcd07841592dd2504d60e911d9835cc7473bb4750e8cc88d74"
+    },
+    "scenario_candidates_v1.jsonl": {
+      "records": 30,
+      "sha256": "1ab8ce68a7f544a9c882c6af5de1549ca805e3eef7006c4ddad13140bc2c2807"
+    },
+    "multiturn_candidates_v1.jsonl": {
+      "records": 18,
+      "sha256": "1b407016fc84cdd52304114a650f9f60c83e402363d2a809ee11b1e4ebe44b59"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "source_artifact": "judge_test_summary.json",
+  "source_sha256": "1a15c47331ca760a7e4634e73d4d3c9e3c8387f59333b553ba7598f9f15cf078",
+  "scope": "보존된 원본에서 선택한 집계/설정; 재실행 결과 아님",
+  "record": {
+    "revision": "V4-R4-Final-Recovery-V1",
+    "actual_report_http_status": 200,
+    "report_elapsed_seconds": 7.279,
+    "judge_analysis_http_status": 200,
+    "truth_timeline_http_status": 200,
+    "duplicate_report_http_status": 409,
+    "automatic_checks_passed": 23,
+    "automatic_checks_total": 23,
+    "judge_semantic_review_pending": true,
+    "judge_actual_generation_review_pending": true
+  }
+}

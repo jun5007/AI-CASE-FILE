@@ -1,0 +1,23 @@
+# Default deny private research files
+private/
+*.zip
+*.gguf
+*.safetensors
+*.pt
+*.bin
+*.jsonl
+.env
+.env.*
+!.env.example
+__pycache__/
+.pytest_cache/
+.venv/
+logs/
+artifacts/
+source/cases/
+source/static/assets/
+
+# Only the verified fictional initial V1 candidate files are tracked.
+!datasets/v1_initial_candidate/train.jsonl
+!datasets/v1_initial_candidate/dev.jsonl
+!datasets/v1_initial_candidate/test.jsonl
