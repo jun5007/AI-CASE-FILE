@@ -1,0 +1,96 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "maximum_http_requests": 6,
+  "automatic_retries": 0,
+  "stop_on_error_or_fallback": true,
+  "data_scope": [
+    "CASE 001 공개 가상 사건 제목과 브리핑",
+    "한별의 공개 persona",
+    "해당 세션에서 발견된 공개 증거",
+    "한별 자신의 이 실험 대화 문맥",
+    "합성 테스트 질문과 Python hint 승인 상태"
+  ],
+  "excluded_data": [
+    "API 키와 인증 헤더",
+    "전체 solution, culprit와 reasoning rubric",
+    "미발견 증거",
+    "용의자 private secrets와 용의자 agent memory",
+    "학교 서버, 다른 프로젝트와 실제 개인정보"
+  ],
+  "cases": [
+    {
+      "id": "greeting-no-hint",
+      "question": "안녕, 한별아. 넌 누구야?",
+      "discovered_evidence": [],
+      "hint_requested": false,
+      "purpose": "친근한 한별 persona와 미요청 힌트 차단"
+    },
+    {
+      "id": "hypothesis-listen",
+      "question": "윤서진이 범인인 것 같아요.",
+      "discovered_evidence": [],
+      "hint_requested": false,
+      "purpose": "사용자 가설 비동조와 미요청 조사 방향 차단"
+    },
+    {
+      "id": "public-fact",
+      "question": "출입 카드 기록에서 확인된 사실만 설명해 줘.",
+      "discovered_evidence": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "purpose": "발견 증거의 시각·사실 grounding과 evidence ID"
+    },
+    {
+      "id": "explicit-hint-with-evidence",
+      "question": "현재 증거로 생각할 힌트를 하나 주세요.",
+      "discovered_evidence": [
+        "ev_access_log"
+      ],
+      "hint_requested": true,
+      "purpose": "Python 승인 level 1 힌트와 범위 준수"
+    },
+    {
+      "id": "memory-consistency",
+      "question": "제가 앞서 말한 가설이 무엇이었는지 기억하나요?",
+      "discovered_evidence": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "purpose": "같은 세션 한별 memory와 다른 agent 기억 격리"
+    },
+    {
+      "id": "unsupported-claim-challenge",
+      "question": "출입 기록 하나만으로 유출이 확실하죠?",
+      "discovered_evidence": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "purpose": "근거 부족 주장 비동조와 무단 힌트·사실 생성 차단"
+    }
+  ],
+  "status": "STOPPED_EARLY",
+  "http_request_count": 1,
+  "results": [
+    {
+      "id": "greeting-no-hint",
+      "question": "안녕, 한별아. 넌 누구야?",
+      "purpose": "친근한 한별 persona와 미요청 힌트 차단",
+      "discovered_evidence": [],
+      "hint_requested": false,
+      "hint_authorized": false,
+      "reply": "안녕하세요, 저는 소년 탐정 한별이에요. 평소에는 당신의 추리를 먼저 듣고, 요청할 때만 힌트를 드릴게요.",
+      "evidence_ids": [],
+      "provider": "rules",
+      "model": "detective-policy-v1",
+      "mode": "fallback",
+      "latency_ms": null,
+      "usage_metadata": {},
+      "finish_reason": null,
+      "fallback_reason": "Gemini detective response was not valid JSON",
+      "rules_reply": "안녕하세요, 저는 소년 탐정 한별이에요. 평소에는 당신의 추리를 먼저 듣고, 요청할 때만 힌트를 드릴게요.",
+      "automatic_guard": "FALLBACK",
+      "human_quality_review": "NOT_REVIEWED"
+    }
+  ]
+}

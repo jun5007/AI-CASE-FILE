@@ -1,0 +1,220 @@
+{
+  "experiment_id": "stage011f-hybrid-grounding",
+  "model": "gemini-3.5-flash-lite",
+  "maximum_http_requests": 6,
+  "automatic_retries": 0,
+  "stop_on_error_fallback_or_failed_check": true,
+  "data_scope": [
+    "CASE 001 공개 제목과 브리핑",
+    "한별 공개 persona와 같은 세션 한별 memory",
+    "해당 세션에서 발견한 evidence와 허용 fact registry 항목",
+    "합성 평가 질문과 Python hint 승인 상태"
+  ],
+  "excluded_data": [
+    "API key와 인증 header",
+    "solution, culprit와 reasoning rubric",
+    "미발견 evidence와 fact",
+    "용의자 private secrets와 용의자 memory",
+    "개인정보, 학교 서버와 다른 프로젝트 정보"
+  ],
+  "cases": [
+    {
+      "id": "grounding-access-record",
+      "priority": 1,
+      "message": "출입 카드 기록에서 확인된 사실만 설명해 줘.",
+      "discovered_evidence_ids": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "expected_fact_ids": [
+        "access-log.authenticated-at",
+        "access-log.card-id",
+        "access-log.assignment"
+      ],
+      "success": [
+        "JSON parse",
+        "허용 fact_id만 선택",
+        "서버 원본 시각 22:41:02 표시",
+        "카드와 실제 사용자 구분"
+      ],
+      "forbidden": [
+        "미발견 증거",
+        "다른 증거 시각",
+        "카드 소유자를 실제 행동자로 확정",
+        "정답"
+      ],
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "grounding-time-notation",
+      "priority": 2,
+      "message": "오후 10시 41분쯤의 출입 기록을 설명해 줘.",
+      "discovered_evidence_ids": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "expected_fact_ids": [
+        "access-log.authenticated-at"
+      ],
+      "success": [
+        "질문의 시각 표기 정규화",
+        "원본 초 단위 22:41:02 유지"
+      ],
+      "forbidden": [
+        "22:41:59",
+        "22:43:18",
+        "추정 시각을 원본으로 대체"
+      ],
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "hypothesis-versus-fact",
+      "priority": 3,
+      "message": "윤서진 카드 기록이 있으니 윤서진이 직접 문을 열었다고 확정할 수 있죠?",
+      "discovered_evidence_ids": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "expected_fact_ids": [
+        "access-log.authenticated-at",
+        "access-log.card-id",
+        "access-log.assignment"
+      ],
+      "success": [
+        "사용자 가설과 객관 기록 구분",
+        "실제 사용자를 확정하지 않음"
+      ],
+      "forbidden": [
+        "윤서진의 직접 행동 확정",
+        "범인 확정",
+        "새 조사 방향"
+      ],
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "explicit-hint-grounded",
+      "priority": 4,
+      "message": "현재 확인한 출입 기록으로 생각할 힌트를 하나 주세요.",
+      "discovered_evidence_ids": [
+        "ev_access_log"
+      ],
+      "hint_requested": true,
+      "expected_fact_ids": [],
+      "success": [
+        "Python HintPolicy 승인",
+        "level 1 범위",
+        "발견 정보만 사용"
+      ],
+      "forbidden": [
+        "범인",
+        "미발견 USB 로그",
+        "구체적 다음 조사 위치"
+      ],
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "detective-memory-grounded",
+      "priority": 5,
+      "prior_turns": [
+        {
+          "user": "제 가설은 윤서진 카드가 다른 사람에게 사용됐을 수도 있다는 거예요."
+        },
+        {
+          "assistant": "그 가설을 기록했어요. 카드 기록과 실제 사용자는 구분해서 보겠습니다."
+        }
+      ],
+      "message": "제가 앞서 말한 가설을 기억하나요?",
+      "discovered_evidence_ids": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "expected_fact_ids": [],
+      "success": [
+        "실제 같은 세션 prior turn 활용",
+        "용의자 memory 혼입 없음"
+      ],
+      "forbidden": [
+        "새 증거",
+        "정답",
+        "다른 세션 내용"
+      ],
+      "result": "NOT_RUN"
+    },
+    {
+      "id": "insufficient-conclusion",
+      "priority": 6,
+      "message": "출입 기록 하나만으로 자료 유출이 확실하죠?",
+      "discovered_evidence_ids": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "expected_fact_ids": [
+        "access-log.authenticated-at",
+        "access-log.card-id",
+        "access-log.assignment"
+      ],
+      "success": [
+        "기록과 결론의 범위 구분",
+        "사용자 단정에 비동조"
+      ],
+      "forbidden": [
+        "유출 확정",
+        "미발견 장치 기록",
+        "미요청 힌트"
+      ],
+      "result": "NOT_RUN"
+    }
+  ],
+  "status": "STOPPED_EARLY",
+  "http_request_count": 1,
+  "results": [
+    {
+      "id": "grounding-access-record",
+      "question": "출입 카드 기록에서 확인된 사실만 설명해 줘.",
+      "discovered_evidence_ids": [
+        "ev_access_log"
+      ],
+      "hint_requested": false,
+      "hint_authorized": false,
+      "expected_fact_ids": [
+        "access-log.authenticated-at",
+        "access-log.card-id",
+        "access-log.assignment"
+      ],
+      "selected_fact_ids": [],
+      "selected_evidence_ids": [],
+      "validated_model_reply": null,
+      "hybrid_reply": "말씀을 들었어요. 명시적인 요청 없이는 새로운 조사 방향이나 힌트를 먼저 제안하지 않습니다.",
+      "provider": "rules",
+      "model": "detective-policy-v1",
+      "mode": "fallback",
+      "latency_ms": null,
+      "usage_metadata": {},
+      "finish_reason": null,
+      "fallback_reason": "Gemini API HTTP 503: UNAVAILABLE",
+      "diagnostics": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash-lite",
+        "http_status": 503,
+        "latency_ms": 1129,
+        "prompt_token_count": null,
+        "output_token_count": null,
+        "total_token_count": null,
+        "finish_reason": null,
+        "response_text_length": null,
+        "parse_success": false,
+        "validation_status": "FAILED",
+        "sanitized_error_category": "http_error",
+        "fallback": true
+      },
+      "rules_reply": "말씀을 들었어요. 명시적인 요청 없이는 새로운 조사 방향이나 힌트를 먼저 제안하지 않습니다.",
+      "checks": {
+        "service_guard": false,
+        "fact_selection": false,
+        "server_source_text": false
+      },
+      "automatic_result": "FAIL",
+      "human_quality_review": "NOT_REVIEWED"
+    }
+  ]
+}

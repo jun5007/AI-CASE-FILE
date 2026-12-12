@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-12",
+  "scope": "Private grading only. Original authored fictional validation and historical evaluation artifacts, not new inference results. Basic secret/email pattern check only; no comprehensive rights audit.",
+  "files": [
+    {
+      "path": "LLMfinal/source/cases/private/ai-lab-secret.logical-validation.json",
+      "bytes": 9912,
+      "sha256": "a8ab15763ebd50165c6a75205b6257cce2ff82e02a54c5f46884c7be9546f06b",
+      "git_blob_sha": "7bedc6371e77449a60f5063666a02bfa608e9c8e",
+      "status": "PROPOSED_NOT_VALIDATED",
+      "http_request_count": null
+    },
+    {
+      "path": "LLMfinal/source/artifacts/stage010_gemini_results.json",
+      "bytes": 8464,
+      "sha256": "809957ffba7edc94de917942956eea3318a5f25f12fd07d0c8dba0c254ab57e2",
+      "git_blob_sha": "cc542254e4f841399d39ab7d5555d1bf0937d9df",
+      "status": "COMPLETED",
+      "http_request_count": 6
+    },
+    {
+      "path": "LLMfinal/source/artifacts/stage011b_gemini_results.json",
+      "bytes": 3492,
+      "sha256": "34ecef3b0da01f7fe30767b4531d7c3fc9c3b8bfe8cbbac189f1b084278854b3",
+      "git_blob_sha": "ab59cfd3c436e07d7f2a93d1804901e290d80195",
+      "status": "STOPPED_EARLY",
+      "http_request_count": 1
+    },
+    {
+      "path": "LLMfinal/source/artifacts/stage011d_gemini_results.json",
+      "bytes": 7135,
+      "sha256": "64ce2cc5e7c87f737c63e123c7e563f6effca1c9169c45107cef6ea1edd2dd64",
+      "git_blob_sha": "6781f6e19e923ae8dabf8ad562281d7dde2ffce4",
+      "status": "STOPPED_EARLY",
+      "http_request_count": 3
+    },
+    {
+      "path": "LLMfinal/source/artifacts/stage011f_gemini_results.json",
+      "bytes": 6861,
+      "sha256": "474f8c962e6f12c3b5fd2e3c0ad3583ba0e870ebe01e6051d900dad6aa61d304",
+      "git_blob_sha": "94d2e848e9b420359a55922edce1b6f0a787fc8c",
+      "status": "STOPPED_EARLY",
+      "http_request_count": 1
+    },
+    {
+      "path": "LLMfinal/source/artifacts/stage012b_gemini_results.json",
+      "bytes": 10554,
+      "sha256": "62d96c079d41447ae152af74546da5a210cd920c851548e7f69143848c333397",
+      "git_blob_sha": "c5f251525010e3282c1e9c3a5abb2ad416ad9d22",
+      "status": "STOPPED_AFTER_SMOKE_QUALITY_FAILURE",
+      "http_request_count": 1
+    },
+    {
+      "path": "LLMfinal/source/artifacts/stage013b_gemini_results.json",
+      "bytes": 12198,
+      "sha256": "4a415dd63bbc27c6ec9d1a4ad667c4a92e623d70b92e80553c56961cfa861030",
+      "git_blob_sha": "b306ea85f779faadbe56e7e3e8a174c64704771f",
+      "status": "STOPPED_EARLY",
+      "http_request_count": 2
+    }
+  ],
+  "post_restore_tests": "NOT_RUN"
+}
