@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-12",
+  "evidence": "User-provided PowerShell file size, nonblank line counts and SHA-256 output compared to existing expected_datasets.json",
+  "source_directory": "private/corpus_expansion_v3/korean_fast_20261209",
+  "files": [
+    {
+      "name": "fast_dev.jsonl",
+      "sha256": "8d6f51f2dd72ed325019080f272595bb84328a7659f89b3489fa577f10064c54",
+      "bytes": 234270,
+      "records": 200,
+      "match": true
+    },
+    {
+      "name": "fast_train.jsonl",
+      "sha256": "63c322d3008890ff12899b1683e1ce72592d9378c680d7d97b4b9bf7f0f24816",
+      "bytes": 1150030,
+      "records": 1000,
+      "match": true
+    },
+    {
+      "name": "full_dev.jsonl",
+      "sha256": "b1d2d9c672039d776f21a6ce428bc45819e6ed8bc2f72fa8536a4810b22c03ee",
+      "bytes": 22037618,
+      "records": 6390,
+      "match": true
+    },
+    {
+      "name": "full_train.jsonl",
+      "sha256": "446dd3439402fcf9e2dc8629bc53e335a254dc3def78d92207e861a3792deb94",
+      "bytes": 177873800,
+      "records": 50902,
+      "match": true
+    }
+  ],
+  "raw_payload_uploaded": false,
+  "reason": "AI Hub derived dataset: redistribution permission not established",
+  "note": "Local recovery confirmed by reported hashes; independent parsing not performed in this commit."
+}
