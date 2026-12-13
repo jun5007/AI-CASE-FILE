@@ -1,0 +1,65 @@
+[
+  {
+    "version": "v1",
+    "path": "models/v1/adapter_config.json",
+    "original_server_path": "private/persona_sft_v2/training_runs/qwen3_8b_persona_v1/adapter/adapter_config.json",
+    "bytes": 1271,
+    "sha256": "7936953c0b28ba67f2ff63445305ef390b47f9f90102abd78b740092caf46151"
+  },
+  {
+    "version": "v1",
+    "path": "models/v1/adapter_model.safetensors",
+    "original_server_path": "private/persona_sft_v2/training_runs/qwen3_8b_persona_v1/adapter/adapter_model.safetensors",
+    "bytes": 87360584,
+    "sha256": "76a8332d0e9be618bd66857f110b5f4abfb76a24e688301bfd8cf6b29e5e2d1c"
+  },
+  {
+    "version": "v1",
+    "path": "models/v1/qwen3-8b-persona-lora-f16.gguf",
+    "original_server_path": "private/persona_sft_v2/adapter_conversion_BHNV70lS/qwen3-8b-persona-lora-f16.gguf",
+    "bytes": 43682080,
+    "sha256": "56d53202764c3050d90cd034bdf69b4193adda80fce4b8879dbe90b900299c88"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/adapter_config.json",
+    "original_server_path": "private/persona_sft_v3/training_runs/qwen3_8b_persona_v2_r1/adapter/adapter_config.json",
+    "bytes": 1271,
+    "sha256": "a89971e1f3a1f7545bb92e3d705f5f77a8052855dc00e929c69be699738b1fc5"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/adapter_model.safetensors",
+    "original_server_path": "private/persona_sft_v3/training_runs/qwen3_8b_persona_v2_r1/adapter/adapter_model.safetensors",
+    "bytes": 87360584,
+    "sha256": "493634d7767006eeed3d4e1b3299580e03d5315a1e474c13f354663bd947ad96"
+  },
+  {
+    "version": "v2",
+    "path": "models/v2/qwen3-8b-persona-lora-v2-f16.gguf",
+    "original_server_path": "private/persona_sft_v3/adapter_conversion_v2_5dql9m6p/qwen3-8b-persona-lora-v2-f16.gguf",
+    "bytes": 43682080,
+    "sha256": "44d3c724a978976aaa7029eed4ec4fb044a46ad65afb4411fc313209a3055d9e"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/adapter_config.json",
+    "original_server_path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/training_runs/qwen3_8b_persona_v3_fast/adapter/adapter_config.json",
+    "bytes": 1271,
+    "sha256": "78490699109e98deaab1196d74136d13cf427ecc64e57d50a7de9b5d4fb0684f"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/adapter_model.safetensors",
+    "original_server_path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/training_runs/qwen3_8b_persona_v3_fast/adapter/adapter_model.safetensors",
+    "bytes": 87360584,
+    "sha256": "a8b545560d0c21ffdae5f7d569be1bd1c7b52a4b8efac242183fc7c1d291f19e"
+  },
+  {
+    "version": "v3",
+    "path": "models/v3/qwen3-8b-persona-lora-v3-f16.gguf",
+    "original_server_path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/adapter_conversion_v3/qwen3-8b-persona-lora-v3-f16.gguf",
+    "bytes": 43682080,
+    "sha256": "f7ec93ef002ef50f22f7a4e0bcf0d325b409ebed159916dd33cb7ef3b684ad86"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "folder": "Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218",
+    "repository": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "license_source": "https://huggingface.co/Qwen/Qwen3-8B/resolve/b968826d9c46dd6066d109eabc6255188de91218/LICENSE",
+    "model_card": "https://huggingface.co/Qwen/Qwen3-8B",
+    "license_origin": "official_model_repository",
+    "license": "Apache-2.0",
+    "license_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e"
+  },
+  {
+    "folder": "Qwen3-VL-2B-Instruct",
+    "repository": "Qwen/Qwen3-VL-2B-Instruct",
+    "revision": null,
+    "license_source": "https://raw.githubusercontent.com/QwenLM/Qwen3-VL/main/LICENSE",
+    "model_card": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct",
+    "license_origin": "official_project_repository",
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+]

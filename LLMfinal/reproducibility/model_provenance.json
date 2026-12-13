@@ -1,0 +1,98 @@
+{
+  "training_base_model": {
+    "local_directory": "Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218",
+    "candidate_repository": "Qwen/Qwen3-8B",
+    "candidate_revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "official_source_verified": false
+  },
+  "vlm_model": {
+    "candidate_repository": "Qwen/Qwen3-VL-2B-Instruct",
+    "official_source_verified": false
+  },
+  "llama_cpp": {
+    "source_directory": "llama.cpp-52975342ff6b85127ff31930d39e36725fd08809",
+    "candidate_revision": "52975342ff6b85127ff31930d39e36725fd08809"
+  },
+  "metadata_files": [
+    {
+      "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/config.json",
+      "bytes": 728,
+      "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30"
+    },
+    {
+      "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/generation_config.json",
+      "bytes": 239,
+      "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2"
+    },
+    {
+      "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/merges.txt",
+      "bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    {
+      "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/model.safetensors.index.json",
+      "bytes": 32878,
+      "sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc"
+    },
+    {
+      "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/tokenizer.json",
+      "bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/tokenizer_config.json",
+      "bytes": 9732,
+      "sha256": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+    },
+    {
+      "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/chat_template.json",
+      "bytes": 5502,
+      "sha256": "6f8a6a55027e3da5160105556cda5dd69f6423f1c32645f6730d32de7773d0c4"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/config.json",
+      "bytes": 1505,
+      "sha256": "bec4b3d446efa05807365c9e1cec03ac590836879d02f3a6da879971154bdd3b"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/generation_config.json",
+      "bytes": 269,
+      "sha256": "1e241830b48b397cb0900101421df5450baddc7adf01e5fc86b5615865f3bae4"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/merges.txt",
+      "bytes": 1671839,
+      "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/preprocessor_config.json",
+      "bytes": 390,
+      "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/tokenizer.json",
+      "bytes": 7032403,
+      "sha256": "a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/tokenizer_config.json",
+      "bytes": 10868,
+      "sha256": "c2da771801886ad9ae98181793ffd3dfb7f1af30f6f7c6a4e15d7dbba52e2399"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/video_preprocessor_config.json",
+      "bytes": 385,
+      "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+    },
+    {
+      "path": "private/models/Qwen3-VL-2B-Instruct/vocab.json",
+      "bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    }
+  ]
+}

@@ -9,3 +9,5 @@ LLMfinal/models/**/adapter_config.json -text
 LLMfinal/reproducibility/verified_originals/** -text
 LLMfinal/reproducibility/fast_sampling_map.json -text
 LLMfinal/reproducibility/original_example_ids.json -text
+LLMfinal/models/base_metadata/** -text
+LLMfinal/reproducibility/environment/** -text
