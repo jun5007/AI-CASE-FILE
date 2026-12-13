@@ -143,22 +143,11 @@ wait_ready() {
 }
 
 
-echo "===== LLAMA.CPP OPTION COMPATIBILITY ====="
-
-LLAMA_HELP="$("$LLAMA" --help 2>&1)"
-
-LORA_HELP="$(printf '%s\\n' "$LLAMA_HELP" | grep -m 1 -- '--lora-scaled' || true)"
-
-echo "$LORA_HELP"
-
-if [[ "$LORA_HELP" == *FNAME*SCALE* && "$LORA_HELP" != *:* ]]; then
-    LORA_ARGS=(--lora-scaled "$V1" 0.0 --lora-scaled "$V2" 0.0 --lora-scaled "$V3" 0.0)
-elif [[ "$LORA_HELP" == *:* ]]; then
-    LORA_ARGS=(--lora-scaled "$V1:0.0" --lora-scaled "$V2:0.0" --lora-scaled "$V3:0.0")
-else
-    echo "Unsupported or unrecognized LoRA option syntax."
-    exit 1
-fi
+# Use the exact adapter argument format recorded on the original school
+# server in research/verified_originals/final_runtime/runtime_configuration_sanitized.json.
+# Adapter order is V1=0, V2=1, V3=2; all are loaded initially at scale zero.
+# The game selects the request-level scales. Independent rebuild is untested.
+LORA_ARGS=(--lora-scaled "$V1:0.0" --lora-scaled "$V2:0.0" --lora-scaled "$V3:0.0")
 
 echo "===== START LLM SERVER ====="
 
