@@ -84,16 +84,25 @@ V1 and V2:
       reproducibility/prepare_training.py \
       --training-root "$TRAIN_ROOT"
 
-To include V3, obtain the AI Hub dataset through its
-official access procedure and reproduce the tokenized data.
+V3 tokenized train/dev files and their manifest are registered in
+`datasets/v3_tokenized/`. Their presence does not establish AI Hub
+redistribution permission. Confirm permitted access and use before
+providing or using these files. In an authorized environment, from
+LLMfinal, use the following path directly:
 
     "$TRAIN_ROOT/.venv-train/bin/python" \
       reproducibility/prepare_training.py \
       --training-root "$TRAIN_ROOT" \
-      --v3-tokenized /path/to/authorized/tokenized
+      --v3-tokenized "$PWD/datasets/v3_tokenized"
 
-V3 reproduction requires the historical sampling and
-example ID maps, subject to permitted access and use.
+Alternatively, obtain the original data through AI Hub and reconstruct
+the tokenized files using `reproducibility/reproduce_v3_dataset.py`.
+Exact reconstruction requires the original ZIP and historical sampling
+and example ID maps, subject to permitted access and use. See the main
+README for the verified Windows preprocessing environment. The original
+ZIP and processed dialogue text are not included in this repository.
+Training does not require reconstruction if authorized tokenized files
+are already available.
 
 Official dataset:
 https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71302
