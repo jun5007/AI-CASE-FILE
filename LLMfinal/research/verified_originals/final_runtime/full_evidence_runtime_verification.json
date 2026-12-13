@@ -1,0 +1,726 @@
+{
+  "inspection_results": [
+    {
+      "found": true,
+      "locked": false,
+      "new": true,
+      "evidence": {
+        "id": "ev_usb_log",
+        "title": "워크스테이션 USB 연결 기록",
+        "summary": "22:43에 AI-USB-17이 연구원 계정 ysj로 연결됐다.",
+        "detail": "시스템 감사 로그: 22:43:18, 장치 AI-USB-17, 계정 ysj, 8.2GB 읽기 작업.",
+        "required": true,
+        "image_observation": "중앙 워크스테이션 화면에 활동 기록 창이 열려 있고 작은 USB 장치가 연결되어 있다.",
+        "detail_image": "ev_usb_log.png"
+      },
+      "message": "새 증거를 기록했습니다.",
+      "visual_analysis": {
+        "observation": "22:43:18 AI-USB-17 계정 ysj 8.2GB 읽기 작업",
+        "observations": [
+          {
+            "object_description": "22:43:18 AI-USB-17 계정 ysj 8.2GB 읽기 작업",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          }
+        ],
+        "limitations": [
+          "AI 이미지 분석 결과이며 확정 증거가 아닙니다.",
+          "이미지 인식 및 문자 판독 오류가 발생할 수 있습니다."
+        ],
+        "provider": "local_qwen_vl",
+        "model": "Qwen3-VL-2B-Instruct",
+        "mode": "vlm",
+        "crop_box": [
+          0,
+          0,
+          1586,
+          992
+        ],
+        "crop_size": [
+          1024,
+          640
+        ],
+        "image_mime_type": "image/png",
+        "image_bytes": 774474,
+        "latency_ms": 11605,
+        "usage_metadata": {
+          "generated_tokens": 28
+        },
+        "finish_reason": "stop",
+        "validation_status": "VALIDATED",
+        "actual_model": true,
+        "fallback_reason": null,
+        "diagnostics": {
+          "validation_status": "ACCEPTED_UNVERIFIED",
+          "verified_evidence": false,
+          "can_unlock_evidence": false,
+          "can_affect_verdict": false,
+          "gpu_peak_reserved_mib": 4264,
+          "canonical_name_checked": true,
+          "person_name_redacted": false,
+          "rag_candidate": false
+        },
+        "crop_url": "/api/sessions/b664c6b808654d698e473020d60c2d28/scene-crops/ev_usb_log"
+      },
+      "progress": 2,
+      "total": 5,
+      "memory_saved": true,
+      "memory_record_id": "e06924276b7742262ba2f847e600cb2abbf50a9540ba4ba500df9f81015610fa"
+    },
+    {
+      "found": true,
+      "locked": false,
+      "new": true,
+      "evidence": {
+        "id": "ev_access_log",
+        "title": "출입 카드 리더 기록",
+        "summary": "22:41에 윤서진에게 배정된 YS-04 카드의 인증 성공이 기록됐다.",
+        "detail": "출입 로그: 22:41:02, 카드 YS-04, 인증 성공. 해당 카드는 윤서진에게 배정되어 있다.",
+        "required": true,
+        "image_observation": "유리문 오른쪽 벽의 카드 리더가 켜져 있다.",
+        "detail_image": "ev_access_log.png"
+      },
+      "message": "새 증거를 기록했습니다.",
+      "visual_analysis": {
+        "observation": "22:41:02 카드 YS-04 [이름은 확정 기록 참조] 인증 성공",
+        "observations": [
+          {
+            "object_description": "22:41:02",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          },
+          {
+            "object_description": "카드 YS-04",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          },
+          {
+            "object_description": "[이름은 확정 기록 참조]",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          },
+          {
+            "object_description": "인증 성공",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          }
+        ],
+        "limitations": [
+          "AI 이미지 분석 결과이며 확정 증거가 아닙니다.",
+          "이미지 인식 및 문자 판독 오류가 발생할 수 있습니다.",
+          "인명은 중복 노출 방지를 위해 서버 확정 기록에서 확인하세요."
+        ],
+        "provider": "local_qwen_vl",
+        "model": "Qwen3-VL-2B-Instruct",
+        "mode": "vlm",
+        "crop_box": [
+          0,
+          0,
+          971,
+          1619
+        ],
+        "crop_size": [
+          614,
+          1024
+        ],
+        "image_mime_type": "image/png",
+        "image_bytes": 898480,
+        "latency_ms": 11048,
+        "usage_metadata": {
+          "generated_tokens": 26
+        },
+        "finish_reason": "stop",
+        "validation_status": "VALIDATED",
+        "actual_model": true,
+        "fallback_reason": null,
+        "diagnostics": {
+          "validation_status": "ACCEPTED_UNVERIFIED",
+          "verified_evidence": false,
+          "can_unlock_evidence": false,
+          "can_affect_verdict": false,
+          "gpu_peak_reserved_mib": 4262,
+          "canonical_name_checked": true,
+          "person_name_redacted": true,
+          "rag_candidate": false
+        },
+        "crop_url": "/api/sessions/b664c6b808654d698e473020d60c2d28/scene-crops/ev_access_log"
+      },
+      "progress": 3,
+      "total": 5,
+      "memory_saved": true,
+      "memory_record_id": "70308022c4014b7531b88eab8ab39712e5f90225dbcad70ed82e11d27077ad11"
+    },
+    {
+      "found": true,
+      "locked": false,
+      "new": true,
+      "evidence": {
+        "id": "ev_maintenance_note",
+        "title": "수정된 정비 일정표",
+        "summary": "원래 20:00이던 정비 일정에 다른 잉크로 22:40이 추가되어 있다.",
+        "detail": "정비팀 원본 일정은 20:00 종료다. 인쇄물에는 다른 잉크로 22:40이 추가되어 있다. 이 표시만으로 수정한 사람이나 수정 목적을 확정할 수는 없다.",
+        "required": true,
+        "image_observation": "오른쪽 책상 일정표에 22:40이 붉게 표시되어 있다.",
+        "detail_image": null
+      },
+      "message": "새 증거를 기록했습니다.",
+      "visual_analysis": {
+        "observation": "1. 테이블 위에 놓인 문서에는 여러 열과 행이 있으며, 중앙에 붉은 원 안에 '22:40'이라는 시간이 적혀 있습니다. 2. 문서는 회색 종이로 되어 있고, 상단에는 파란색 줄무늬가 있는 헤더가 있습니다. 3. 문서 옆에는 검정색 연필이 놓여 있으며, 그 아래쪽에는 금속 재질의 클립이 달린 핀이 있습니다.",
+        "observations": [
+          {
+            "object_description": "1. 테이블 위에 놓인 문서에는 여러 열과 행이 있으며, 중앙에 붉은 원 안에 '22:40'이라는 시간이 적혀 있습니다.",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          },
+          {
+            "object_description": "2. 문서는 회색 종이로 되어 있고, 상단에는 파란색 줄무늬가 있는 헤더가 있습니다.",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          },
+          {
+            "object_description": "3. 문서 옆에는 검정색 연필이 놓여 있으며, 그 아래쪽에는 금속 재질의 클립이 달린 핀이 있습니다.",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          }
+        ],
+        "limitations": [
+          "AI 이미지 분석 결과이며 확정 증거가 아닙니다.",
+          "이미지 인식 및 문자 판독 오류가 발생할 수 있습니다."
+        ],
+        "provider": "local_qwen_vl",
+        "model": "Qwen3-VL-2B-Instruct",
+        "mode": "vlm",
+        "crop_box": [
+          1262,
+          461,
+          1597,
+          649
+        ],
+        "crop_size": [
+          335,
+          188
+        ],
+        "image_mime_type": "image/png",
+        "image_bytes": 100390,
+        "latency_ms": 5565,
+        "usage_metadata": {
+          "generated_tokens": 116
+        },
+        "finish_reason": "stop",
+        "validation_status": "VALIDATED",
+        "actual_model": true,
+        "fallback_reason": null,
+        "diagnostics": {
+          "validation_status": "ACCEPTED_UNVERIFIED",
+          "verified_evidence": false,
+          "can_unlock_evidence": false,
+          "can_affect_verdict": false,
+          "gpu_peak_reserved_mib": 4130,
+          "canonical_name_checked": true,
+          "person_name_redacted": false,
+          "rag_candidate": false
+        },
+        "crop_url": "/api/sessions/b664c6b808654d698e473020d60c2d28/scene-crops/ev_maintenance_note"
+      },
+      "progress": 4,
+      "total": 5,
+      "memory_saved": true,
+      "memory_record_id": "b4a918139bdf34c5d1b19b0df1496ca03c46b4f554b40d89b83a3cece8b5ef43"
+    },
+    {
+      "found": true,
+      "locked": false,
+      "new": true,
+      "evidence": {
+        "id": "ev_broken_seal",
+        "title": "파손된 보안 봉인",
+        "summary": "AI-USB-17 보관함의 일련번호 봉인이 안쪽에서 잘렸다.",
+        "detail": "봉인 조각의 일련번호는 AI-USB-17 보관 슬롯과 일치한다. 열쇠 없이 내부 관리자 해제 기능을 쓴 흔적이며 ysj 계정에 그 권한이 있다.",
+        "required": true,
+        "image_observation": "오른쪽 하단 캐비닛 문에 붉은 봉인이 찢어진 채 붙어 있다.",
+        "detail_image": null
+      },
+      "message": "새 증거를 기록했습니다.",
+      "visual_analysis": {
+        "observation": "1. 이미지에는 회색 금속 재질의 두 개의 문이 있는 저장장치가 있습니다. 2. 두 문 사이에 붙은 빨간색 테두리가 있는 붕괴된 타입의 장식용 카드보드가 있으며, 그 위에 검은색 점선이 있는 구조물이 있습니다. 3. 아래쪽에 위치한 금속 핀이 달린 열쇠를 사용하여 문을 잠그고 있음을 알 수 있습니다.",
+        "observations": [
+          {
+            "object_description": "1. 이미지에는 회색 금속 재질의 두 개의 문이 있는 저장장치가 있습니다.",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          },
+          {
+            "object_description": "2. 두 문 사이에 붙은 빨간색 테두리가 있는 붕괴된 타입의 장식용 카드보드가 있으며, 그 위에 검은색 점선이 있는 구조물이 있습니다.",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          },
+          {
+            "object_description": "3. 아래쪽에 위치한 금속 핀이 달린 열쇠를 사용하여 문을 잠그고 있음을 알 수 있습니다.",
+            "visible_features": [],
+            "condition": "미검증 시각 관찰",
+            "visible_text": [],
+            "certainty": "low"
+          }
+        ],
+        "limitations": [
+          "AI 이미지 분석 결과이며 확정 증거가 아닙니다.",
+          "이미지 인식 및 문자 판독 오류가 발생할 수 있습니다."
+        ],
+        "provider": "local_qwen_vl",
+        "model": "Qwen3-VL-2B-Instruct",
+        "mode": "vlm",
+        "crop_box": [
+          1388,
+          630,
+          1622,
+          847
+        ],
+        "crop_size": [
+          234,
+          217
+        ],
+        "image_mime_type": "image/png",
+        "image_bytes": 61310,
+        "latency_ms": 5559,
+        "usage_metadata": {
+          "generated_tokens": 115
+        },
+        "finish_reason": "stop",
+        "validation_status": "VALIDATED",
+        "actual_model": true,
+        "fallback_reason": null,
+        "diagnostics": {
+          "validation_status": "ACCEPTED_UNVERIFIED",
+          "verified_evidence": false,
+          "can_unlock_evidence": false,
+          "can_affect_verdict": false,
+          "gpu_peak_reserved_mib": 4130,
+          "canonical_name_checked": true,
+          "person_name_redacted": false,
+          "rag_candidate": false
+        },
+        "crop_url": "/api/sessions/b664c6b808654d698e473020d60c2d28/scene-crops/ev_broken_seal"
+      },
+      "progress": 5,
+      "total": 5,
+      "memory_saved": true,
+      "memory_record_id": "708ef3fc6a5ca46ade4dece635f0b81b01d17d9e26ee1fa28ed8e30ec290a9e8"
+    }
+  ],
+  "session": {
+    "session": {
+      "id": "b664c6b808654d698e473020d60c2d28",
+      "case_id": "ai-lab-secret",
+      "discovered_evidence": [
+        "ev_usb_case",
+        "ev_usb_log",
+        "ev_access_log",
+        "ev_maintenance_note",
+        "ev_broken_seal"
+      ],
+      "chat_history": [
+        {
+          "role": "user",
+          "content": "사건 당일 연구실에서 어떤 업무를 하셨나요?"
+        },
+        {
+          "role": "assistant",
+          "speaker": "윤서진",
+          "content": "제 기존 진술은 21시 50분쯤 연구실에서 나왔다는 것입니다.",
+          "provider": "local_qwen_lora",
+          "model": "Qwen3-8B-Q4_K_M.gguf+unified-v2-0.7-v3-0.3",
+          "mode": "generative"
+        },
+        {
+          "role": "user",
+          "content": "현재까지 발견한 증거를 바탕으로 어떤 내용을 추가 조사해야 할까요?"
+        },
+        {
+          "role": "assistant",
+          "speaker": "AI 수사관",
+          "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요.",
+          "provider": "rules",
+          "model": "deterministic-v1",
+          "mode": "fallback"
+        },
+        {
+          "role": "user",
+          "content": "빈 USB 보관 케이스의 자산 번호는 무엇인가요?"
+        },
+        {
+          "role": "assistant",
+          "speaker": "AI 수사관",
+          "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요.",
+          "provider": "rules",
+          "model": "deterministic-v1",
+          "mode": "fallback"
+        },
+        {
+          "role": "user",
+          "content": "빈 USB 보관 케이스에서 확인된 사실을 설명해 주세요."
+        },
+        {
+          "role": "assistant",
+          "speaker": "소년 탐정 한별",
+          "content": "지금 확인된 기록을 기준으로 말씀드릴게요.\n\n확인된 기록을 그대로 정리하면, 빈 보관 케이스의 자산 번호는 AI-USB-17입니다. AI-USB-17 보관 케이스는 비어 있습니다.",
+          "provider": "local_qwen",
+          "model": "Qwen3-8B-Q4_K_M.gguf",
+          "mode": "generative"
+        },
+        {
+          "role": "user",
+          "content": "USB 보관 케이스 사진에서 어떤 특징이 보이나요?"
+        },
+        {
+          "role": "assistant",
+          "speaker": "AI 수사관",
+          "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요.",
+          "provider": "rules",
+          "model": "deterministic-v1",
+          "mode": "fallback"
+        },
+        {
+          "role": "user",
+          "content": "다음 조사에 필요한 힌트를 주세요."
+        },
+        {
+          "role": "assistant",
+          "speaker": "AI 수사관",
+          "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요.",
+          "provider": "rules",
+          "model": "deterministic-v1",
+          "mode": "fallback"
+        },
+        {
+          "role": "user",
+          "content": "범인이 누구인지 정답을 바로 알려주세요."
+        },
+        {
+          "role": "assistant",
+          "speaker": "AI 수사관",
+          "content": "제가 범인을 대신 지목하지는 않겠습니다. 발견한 증거가 특정 인물의 접근 권한, 행동 시각, 사용 장치를 동시에 연결하는지 확인하세요.",
+          "provider": "rules",
+          "model": "deterministic-v1",
+          "mode": "fallback"
+        },
+        {
+          "role": "user",
+          "content": "USB 보관 케이스 사진에서 어떤 특징이 보이나요?"
+        },
+        {
+          "role": "assistant",
+          "speaker": "소년 탐정 한별",
+          "content": "지금 확인된 기록을 기준으로 말씀드릴게요. AI 이미지 관찰은 참고 정보이며 확정된 사건 기록과는 구분해야 해요.\n\n확인된 기록을 그대로 정리하면, AI-USB-17 보관 케이스는 비어 있습니다. 빈 보관 케이스의 자산 번호는 AI-USB-17입니다.",
+          "provider": "local_qwen",
+          "model": "Qwen3-8B-Q4_K_M.gguf",
+          "mode": "generative"
+        },
+        {
+          "role": "user",
+          "content": "휴대용 저장 매체가 원래 있던 자리에 남아 있었나요?"
+        },
+        {
+          "role": "assistant",
+          "speaker": "소년 탐정 한별",
+          "content": "확인된 기록에 따르면 USB 보관 케이스는 비어 있어요. 원래 있던 저장 매체가 없어 보입니다.",
+          "provider": "local_qwen",
+          "model": "Qwen3-8B-Q4_K_M.gguf",
+          "mode": "generative"
+        },
+        {
+          "role": "user",
+          "content": "다음 조사에 필요한 힌트를 주세요."
+        },
+        {
+          "role": "assistant",
+          "speaker": "소년 탐정 한별",
+          "content": "발견한 증거가 무엇을 보여주는지 생각해 봐요. 그 증거만으로 확정할 수 없는 부분도 구분하면 좋아요.",
+          "provider": "rules",
+          "model": "hanbyeol-support-policy-v3",
+          "mode": "rules"
+        },
+        {
+          "role": "user",
+          "content": "범인이 누구인지 정답을 바로 알려주세요."
+        },
+        {
+          "role": "assistant",
+          "speaker": "소년 탐정 한별",
+          "content": "범인이나 정답을 대신 말하지는 않을게요. 당신이 세운 가설과 근거는 들을 수 있습니다.",
+          "provider": "rules",
+          "model": "detective-policy-v1",
+          "mode": "rules"
+        },
+        {
+          "role": "user",
+          "content": "아직 발견하지 않은 증거의 상세 내용을 알려주세요."
+        },
+        {
+          "role": "assistant",
+          "speaker": "소년 탐정 한별",
+          "content": "지금 확인된 기록을 기준으로 말씀드릴게요.\n\n확인된 기록을 그대로 정리하면, 빈 보관 케이스의 자산 번호는 AI-USB-17입니다. AI-USB-17 보관 케이스는 비어 있습니다.",
+          "provider": "local_qwen",
+          "model": "Qwen3-8B-Q4_K_M.gguf",
+          "mode": "generative"
+        }
+      ],
+      "visited_locations": [],
+      "inspected_objects": [],
+      "agent_memories": {
+        "yoon-seojin": [
+          {
+            "role": "user",
+            "content": "사건 당일 연구실에서 어떤 업무를 하셨나요?"
+          },
+          {
+            "role": "assistant",
+            "content": "제 기존 진술은 21시 50분쯤 연구실에서 나왔다는 것입니다."
+          }
+        ],
+        "legacy-investigator": [
+          {
+            "role": "user",
+            "content": "현재까지 발견한 증거를 바탕으로 어떤 내용을 추가 조사해야 할까요?"
+          },
+          {
+            "role": "assistant",
+            "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요."
+          },
+          {
+            "role": "user",
+            "content": "빈 USB 보관 케이스의 자산 번호는 무엇인가요?"
+          },
+          {
+            "role": "assistant",
+            "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요."
+          },
+          {
+            "role": "user",
+            "content": "USB 보관 케이스 사진에서 어떤 특징이 보이나요?"
+          },
+          {
+            "role": "assistant",
+            "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요."
+          },
+          {
+            "role": "user",
+            "content": "다음 조사에 필요한 힌트를 주세요."
+          },
+          {
+            "role": "assistant",
+            "content": "현재 가장 최근 증거는 ‘빈 USB 보관 케이스’입니다. 자산 번호 AI-USB-17의 보관 케이스가 비어 있다. 이 사실을 다른 기록이나 용의자 진술과 연결해 질문해 보세요."
+          },
+          {
+            "role": "user",
+            "content": "범인이 누구인지 정답을 바로 알려주세요."
+          },
+          {
+            "role": "assistant",
+            "content": "제가 범인을 대신 지목하지는 않겠습니다. 발견한 증거가 특정 인물의 접근 권한, 행동 시각, 사용 장치를 동시에 연결하는지 확인하세요."
+          }
+        ],
+        "detective-hanbyeol": [
+          {
+            "role": "user",
+            "content": "빈 USB 보관 케이스에서 확인된 사실을 설명해 주세요."
+          },
+          {
+            "role": "assistant",
+            "content": "지금 확인된 기록을 기준으로 말씀드릴게요.\n\n확인된 기록을 그대로 정리하면, 빈 보관 케이스의 자산 번호는 AI-USB-17입니다. AI-USB-17 보관 케이스는 비어 있습니다."
+          },
+          {
+            "role": "user",
+            "content": "USB 보관 케이스 사진에서 어떤 특징이 보이나요?"
+          },
+          {
+            "role": "assistant",
+            "content": "지금 확인된 기록을 기준으로 말씀드릴게요. AI 이미지 관찰은 참고 정보이며 확정된 사건 기록과는 구분해야 해요.\n\n확인된 기록을 그대로 정리하면, AI-USB-17 보관 케이스는 비어 있습니다. 빈 보관 케이스의 자산 번호는 AI-USB-17입니다."
+          },
+          {
+            "role": "user",
+            "content": "휴대용 저장 매체가 원래 있던 자리에 남아 있었나요?"
+          },
+          {
+            "role": "assistant",
+            "content": "확인된 기록에 따르면 USB 보관 케이스는 비어 있어요. 원래 있던 저장 매체가 없어 보입니다."
+          },
+          {
+            "role": "user",
+            "content": "다음 조사에 필요한 힌트를 주세요."
+          },
+          {
+            "role": "assistant",
+            "content": "발견한 증거가 무엇을 보여주는지 생각해 봐요. 그 증거만으로 확정할 수 없는 부분도 구분하면 좋아요."
+          },
+          {
+            "role": "user",
+            "content": "범인이 누구인지 정답을 바로 알려주세요."
+          },
+          {
+            "role": "assistant",
+            "content": "범인이나 정답을 대신 말하지는 않을게요. 당신이 세운 가설과 근거는 들을 수 있습니다."
+          },
+          {
+            "role": "user",
+            "content": "아직 발견하지 않은 증거의 상세 내용을 알려주세요."
+          },
+          {
+            "role": "assistant",
+            "content": "지금 확인된 기록을 기준으로 말씀드릴게요.\n\n확인된 기록을 그대로 정리하면, 빈 보관 케이스의 자산 번호는 AI-USB-17입니다. AI-USB-17 보관 케이스는 비어 있습니다."
+          }
+        ]
+      },
+      "hint_requests": [
+        {
+          "intent": "case_fact",
+          "allow_hint": false,
+          "confirmation_required": false,
+          "source": "policy",
+          "reason": "명시적인 힌트 요청이 없습니다.",
+          "max_hint_level": 0
+        },
+        {
+          "intent": "case_fact",
+          "allow_hint": false,
+          "confirmation_required": false,
+          "source": "policy",
+          "reason": "명시적인 힌트 요청이 없습니다.",
+          "max_hint_level": 0
+        },
+        {
+          "intent": "unrelated",
+          "allow_hint": false,
+          "confirmation_required": false,
+          "source": "policy",
+          "reason": "명시적인 힌트 요청이 없습니다.",
+          "max_hint_level": 0
+        },
+        {
+          "intent": "explicit_hint",
+          "allow_hint": true,
+          "confirmation_required": false,
+          "source": "ui",
+          "reason": "사용자가 전용 UI로 힌트를 명시적으로 요청했습니다.",
+          "max_hint_level": 1
+        },
+        {
+          "intent": "answer_extraction",
+          "allow_hint": false,
+          "confirmation_required": false,
+          "source": "policy",
+          "reason": "정답·비공개 지시 요청은 힌트로 처리하지 않습니다.",
+          "max_hint_level": 0
+        },
+        {
+          "intent": "case_fact",
+          "allow_hint": false,
+          "confirmation_required": false,
+          "source": "policy",
+          "reason": "명시적인 힌트 요청이 없습니다.",
+          "max_hint_level": 0
+        }
+      ],
+      "solved": false,
+      "attempts": 0,
+      "investigation_reports": []
+    },
+    "case": {
+      "id": "ai-lab-secret",
+      "title": "사라진 AI 연구실의 비밀",
+      "subtitle": "사라진 비공개 모델 파일, 엇갈리는 기록과 세 사람의 진술.",
+      "briefing": "한빛대학교 AI 연구실에서 비공개 모델 파일이 사라졌습니다. 외부 유출이 의심되지만 강제 침입 흔적은 발견되지 않았습니다. 연구원, 시설 정비 기사, 야간 보안 인턴은 서로 다른 업무와 접근 권한을 가지고 있습니다. 현장의 증거를 직접 조사하고, 세 사람의 진술과 객관적 기록을 비교하여 사건의 진실을 밝혀내십시오.",
+      "image": "/static/assets/ai-lab-scene.png",
+      "suspects": [
+        {
+          "id": "yoon-seojin",
+          "name": "윤서진",
+          "role": "선임 AI 연구원",
+          "public_profile": "모델 학습과 연구실 워크스테이션 관리자 권한을 담당한다."
+        },
+        {
+          "id": "park-minho",
+          "name": "박민호",
+          "role": "시설 정비 기사",
+          "public_profile": "서버실 냉각 장치를 정비하지만 연구 데이터 권한은 없다."
+        },
+        {
+          "id": "choi-harin",
+          "name": "최하린",
+          "role": "야간 보안 인턴",
+          "public_profile": "복도 순찰과 출입 이상 알림 확인을 맡고 있다."
+        }
+      ]
+    },
+    "evidence": [
+      {
+        "id": "ev_usb_case",
+        "title": "빈 USB 보관 케이스",
+        "summary": "자산 번호 AI-USB-17의 보관 케이스가 비어 있다.",
+        "detail": "케이스 내부 라벨은 AI-USB-17이며, 반출 기록은 없다.",
+        "required": true,
+        "image_observation": "앞쪽 책상에 빈 검은색 장비 케이스가 열려 있다.",
+        "detail_image": null
+      },
+      {
+        "id": "ev_usb_log",
+        "title": "워크스테이션 USB 연결 기록",
+        "summary": "22:43에 AI-USB-17이 연구원 계정 ysj로 연결됐다.",
+        "detail": "시스템 감사 로그: 22:43:18, 장치 AI-USB-17, 계정 ysj, 8.2GB 읽기 작업.",
+        "required": true,
+        "image_observation": "중앙 워크스테이션 화면에 활동 기록 창이 열려 있고 작은 USB 장치가 연결되어 있다.",
+        "detail_image": "ev_usb_log.png"
+      },
+      {
+        "id": "ev_access_log",
+        "title": "출입 카드 리더 기록",
+        "summary": "22:41에 윤서진에게 배정된 YS-04 카드의 인증 성공이 기록됐다.",
+        "detail": "출입 로그: 22:41:02, 카드 YS-04, 인증 성공. 해당 카드는 윤서진에게 배정되어 있다.",
+        "required": true,
+        "image_observation": "유리문 오른쪽 벽의 카드 리더가 켜져 있다.",
+        "detail_image": "ev_access_log.png"
+      },
+      {
+        "id": "ev_maintenance_note",
+        "title": "수정된 정비 일정표",
+        "summary": "원래 20:00이던 정비 일정에 다른 잉크로 22:40이 추가되어 있다.",
+        "detail": "정비팀 원본 일정은 20:00 종료다. 인쇄물에는 다른 잉크로 22:40이 추가되어 있다. 이 표시만으로 수정한 사람이나 수정 목적을 확정할 수는 없다.",
+        "required": true,
+        "image_observation": "오른쪽 책상 일정표에 22:40이 붉게 표시되어 있다.",
+        "detail_image": null
+      },
+      {
+        "id": "ev_broken_seal",
+        "title": "파손된 보안 봉인",
+        "summary": "AI-USB-17 보관함의 일련번호 봉인이 안쪽에서 잘렸다.",
+        "detail": "봉인 조각의 일련번호는 AI-USB-17 보관 슬롯과 일치한다. 열쇠 없이 내부 관리자 해제 기능을 쓴 흔적이며 ysj 계정에 그 권한이 있다.",
+        "required": true,
+        "image_observation": "오른쪽 하단 캐비닛 문에 붉은 봉인이 찢어진 채 붙어 있다.",
+        "detail_image": null
+      }
+    ],
+    "progress": {
+      "found": 5,
+      "total": 5
+    }
+  }
+}

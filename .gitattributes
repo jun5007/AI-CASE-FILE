@@ -12,3 +12,4 @@ LLMfinal/reproducibility/original_example_ids.json -text
 LLMfinal/models/base_metadata/** -text
 LLMfinal/reproducibility/environment/** -text
 LLMfinal/reproducibility/*.sh text eol=lf
+LLMfinal/research/verified_originals/** -text

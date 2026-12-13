@@ -1,0 +1,22 @@
+[
+  {
+    "path": "data/models/qwen3-8b/Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488,
+    "sha256": "d98cdcbd03e17ce47681435b5150e34c1417f50b5c0019dd560e4882c5745785"
+  },
+  {
+    "path": "private/models/embeddings/Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "bytes": 639150592,
+    "sha256": "06507c7b42688469c4e7298b0a1e16deff06caf291cf0a5b278c308249c3e439"
+  },
+  {
+    "path": "private/models/Qwen3-VL-2B-Instruct/model.safetensors",
+    "bytes": 4255140312,
+    "sha256": "7de1838c87a5349b016c26a1c3f7d2bc400a3d485f95ef39a7059ffd734977a0"
+  },
+  {
+    "path": "private/llama_runtime/build_cuda/bin/llama-server",
+    "bytes": 30864,
+    "sha256": "a1f4d386233309b8960b9d12638e989d813f67e797c8fb004a2f5fcacca72b56"
+  }
+]

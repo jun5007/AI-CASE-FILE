@@ -1,0 +1,54 @@
+[
+  {
+    "path": "data/models/qwen3-8b/Qwen3-8B-Q4_K_M.gguf",
+    "bytes": 5027783488
+  },
+  {
+    "path": "private/models/Qwen3-1.7B-70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/model-00001-of-00002.safetensors",
+    "bytes": 3441185608
+  },
+  {
+    "path": "private/models/Qwen3-1.7B-70d244cc86ccca08cf5af4e1e306ecf908b1ad5e/model-00002-of-00002.safetensors",
+    "bytes": 622329984
+  },
+  {
+    "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/model-00001-of-00005.safetensors",
+    "bytes": 3996250744
+  },
+  {
+    "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/model-00002-of-00005.safetensors",
+    "bytes": 3993160032
+  },
+  {
+    "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/model-00003-of-00005.safetensors",
+    "bytes": 3959604768
+  },
+  {
+    "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/model-00004-of-00005.safetensors",
+    "bytes": 3187841392
+  },
+  {
+    "path": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218/model-00005-of-00005.safetensors",
+    "bytes": 1244659840
+  },
+  {
+    "path": "private/models/Qwen3-VL-2B-Instruct/model.safetensors",
+    "bytes": 4255140312
+  },
+  {
+    "path": "private/models/SmolVLM-256M-Instruct/model.safetensors",
+    "bytes": 513028808
+  },
+  {
+    "path": "private/models/embeddings/Qwen3-Embedding-0.6B-Q8_0.gguf",
+    "bytes": 639150592
+  },
+  {
+    "path": "private/models/embeddings/multilingual-e5-small-q8_0-qllama.gguf",
+    "bytes": 131559072
+  },
+  {
+    "path": "private/models/embeddings/multilingual-e5-small-q8_0.gguf",
+    "bytes": 131624960
+  }
+]

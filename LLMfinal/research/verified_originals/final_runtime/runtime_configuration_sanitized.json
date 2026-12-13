@@ -1,0 +1,293 @@
+[
+  {
+    "pid": 2276287,
+    "cwd": "/data/REDACTED/AI-CASE-FILE/source",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "ai_case_file.main:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8765"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/source/src",
+      "AI_CASE_SUSPECT_PROVIDER": "local_qwen",
+      "AI_CASE_DETECTIVE_PROVIDER": "local_qwen",
+      "AI_CASE_JUDGE_PROVIDER": "disabled"
+    },
+    "authentication_required": false
+  },
+  {
+    "pid": 2277971,
+    "cwd": "/data/REDACTED/AI-CASE-FILE/source",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "ai_case_file.main:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8766"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/source/src",
+      "AI_CASE_RAG_ENABLED": "1",
+      "AI_CASE_SUSPECT_PROVIDER": "local_qwen",
+      "AI_CASE_DETECTIVE_PROVIDER": "local_qwen",
+      "AI_CASE_JUDGE_PROVIDER": "disabled"
+    },
+    "authentication_required": false
+  },
+  {
+    "pid": 2281581,
+    "cwd": "/data/REDACTED/AI-CASE-FILE/source",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "ai_case_file.main:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8768"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/source/src",
+      "AI_CASE_RAG_ENABLED": "1",
+      "AI_CASE_SUSPECT_PROVIDER": "rules",
+      "AI_CASE_DETECTIVE_PROVIDER": "rules",
+      "AI_CASE_JUDGE_PROVIDER": "disabled"
+    },
+    "authentication_required": false
+  },
+  {
+    "pid": 2281770,
+    "cwd": "/data/REDACTED/AI-CASE-FILE/source",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "ai_case_file.main:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8769"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/source/src",
+      "AI_CASE_RAG_ENABLED": "1",
+      "AI_CASE_SUSPECT_PROVIDER": "local_qwen",
+      "AI_CASE_DETECTIVE_PROVIDER": "local_qwen",
+      "AI_CASE_JUDGE_PROVIDER": "disabled"
+    },
+    "authentication_required": false
+  },
+  {
+    "pid": 2282806,
+    "cwd": "/data/REDACTED/AI-CASE-FILE/source",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "ai_case_file.main:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8770"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/source/src",
+      "AI_CASE_RAG_ENABLED": "1",
+      "AI_CASE_SUSPECT_PROVIDER": "local_qwen",
+      "AI_CASE_DETECTIVE_PROVIDER": "local_qwen",
+      "AI_CASE_JUDGE_PROVIDER": "disabled"
+    },
+    "authentication_required": false
+  },
+  {
+    "pid": 2732438,
+    "cwd": "/data/REDACTED/AI-CASE-FILE",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "ai_case_file.main:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8771"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/source/src"
+    },
+    "authentication_required": false
+  },
+  {
+    "pid": 2787369,
+    "cwd": "/data/REDACTED/AI-CASE-FILE",
+    "executable": "/data/REDACTED/AI-CASE-FILE/private/llama_runtime/build_cuda/bin/llama-server",
+    "modules": [],
+    "flags": {
+      "--model": [
+        "/data/REDACTED/AI-CASE-FILE/private/models/embeddings/Qwen3-Embedding-0.6B-Q8_0.gguf"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8783"
+      ],
+      "--embedding": [
+        true
+      ],
+      "--pooling": [
+        "last"
+      ],
+      "--n-gpu-layers": [
+        "0"
+      ],
+      "--threads": [
+        "2"
+      ],
+      "--ctx-size": [
+        "512"
+      ],
+      "--batch-size": [
+        "256"
+      ],
+      "--ubatch-size": [
+        "256"
+      ],
+      "--parallel": [
+        "1"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/private/vlm_integration:/data/REDACTED/AI-CASE-FILE/source/src",
+      "CUDA_VISIBLE_DEVICES": ""
+    },
+    "authentication_required": true
+  },
+  {
+    "pid": 2790707,
+    "cwd": "/data/REDACTED/AI-CASE-FILE",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "ultimate_release_game_app:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8782"
+      ],
+      "--workers": [
+        "1"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/private/vlm_integration:/data/REDACTED/AI-CASE-FILE/source/src"
+    },
+    "authentication_required": false
+  },
+  {
+    "pid": 3072758,
+    "cwd": "/data/REDACTED/AI-CASE-FILE",
+    "executable": "/data/REDACTED/AI-CASE-FILE/private/llama_runtime/build_cuda/bin/llama-server",
+    "modules": [],
+    "flags": {
+      "--model": [
+        "/data/REDACTED/AI-CASE-FILE/data/models/qwen3-8b/Qwen3-8B-Q4_K_M.gguf"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8767"
+      ],
+      "--ctx-size": [
+        "4096"
+      ],
+      "--parallel": [
+        "1"
+      ],
+      "--n-gpu-layers": [
+        "99"
+      ],
+      "--threads": [
+        "4"
+      ],
+      "--lora-scaled": [
+        "/data/REDACTED/AI-CASE-FILE/private/persona_sft_v2/adapter_conversion_BHNV70lS/qwen3-8b-persona-lora-f16.gguf:0.0",
+        "/data/REDACTED/AI-CASE-FILE/private/persona_sft_v3/adapter_conversion_v2_5dql9m6p/qwen3-8b-persona-lora-v2-f16.gguf:0.0",
+        "/data/REDACTED/AI-CASE-FILE/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/adapter_conversion_v3/qwen3-8b-persona-lora-v3-f16.gguf:0.0"
+      ]
+    },
+    "environment": {},
+    "authentication_required": true
+  },
+  {
+    "pid": 3076730,
+    "cwd": "/data/REDACTED/AI-CASE-FILE",
+    "executable": "/usr/bin/python3.12",
+    "modules": [
+      "v4_final_recovery_game_app:app"
+    ],
+    "flags": {
+      "-m": [
+        "uvicorn"
+      ],
+      "--host": [
+        "127.0.0.1"
+      ],
+      "--port": [
+        "8785"
+      ],
+      "--workers": [
+        "1"
+      ]
+    },
+    "environment": {
+      "PYTHONPATH": "/data/REDACTED/AI-CASE-FILE/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3:/data/REDACTED/AI-CASE-FILE/private/vlm_integration:/data/REDACTED/AI-CASE-FILE/source/src"
+    },
+    "authentication_required": false
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "session_id": "b664c6b808654d698e473020d60c2d28",
+  "case_id": "ai-lab-secret",
+  "record_count": 5,
+  "records": [
+    {
+      "session_id": "b664c6b808654d698e473020d60c2d28",
+      "case_id": "ai-lab-secret",
+      "scope": "evidence",
+      "evidence_id": "ev_usb_case",
+      "source_type": "vlm_observation",
+      "provider": "local_qwen_vl",
+      "model": "Qwen3-VL-2B-Instruct",
+      "observations": [
+        "1. 검은색 가죽 소재로 제작된 직사각형 상자이며, 끝 부분에는 긴 지퍼가 있습니다.",
+        "2. 내부는 페트리 코팅 처리된 폼 패널로 덮여 있으며, 여러 개의 구멍이 있는 슬라이드 포켓이 있어 다양한 크기의 물품을 안정적으로 보관할 수 있도록 설계되었습니다.",
+        "3. 상자는 회색 계열의 반짝이는 표면을 가진 작업용 책상 위에 놓여 있으며, 밝은 조명 아래에서 그림자를 드러냅니다."
+      ],
+      "actual_model": true,
+      "verification_status": "unverified",
+      "verified_evidence": false,
+      "can_unlock_evidence": false,
+      "can_affect_verdict": false,
+      "rag_candidate": false,
+      "record_id": "cd1dcce4f3f339120025e9d2a01fae6b2c0c32453efecdc9d330e81abed3f48d",
+      "created_at": "2026-12-13T13:21:49.837521+00:00"
+    },
+    {
+      "session_id": "b664c6b808654d698e473020d60c2d28",
+      "case_id": "ai-lab-secret",
+      "scope": "evidence",
+      "evidence_id": "ev_usb_log",
+      "source_type": "vlm_observation",
+      "provider": "local_qwen_vl",
+      "model": "Qwen3-VL-2B-Instruct",
+      "observations": [
+        "22:43:18 AI-USB-17 계정 ysj 8.2GB 읽기 작업"
+      ],
+      "actual_model": true,
+      "verification_status": "unverified",
+      "verified_evidence": false,
+      "can_unlock_evidence": false,
+      "can_affect_verdict": false,
+      "rag_candidate": false,
+      "record_id": "e06924276b7742262ba2f847e600cb2abbf50a9540ba4ba500df9f81015610fa",
+      "created_at": "2026-12-13T13:28:04.192105+00:00"
+    },
+    {
+      "session_id": "b664c6b808654d698e473020d60c2d28",
+      "case_id": "ai-lab-secret",
+      "scope": "evidence",
+      "evidence_id": "ev_access_log",
+      "source_type": "vlm_observation",
+      "provider": "local_qwen_vl",
+      "model": "Qwen3-VL-2B-Instruct",
+      "observations": [
+        "22:41:02",
+        "카드 YS-04",
+        "[이름은 확정 기록 참조]",
+        "인증 성공"
+      ],
+      "actual_model": true,
+      "verification_status": "unverified",
+      "verified_evidence": false,
+      "can_unlock_evidence": false,
+      "can_affect_verdict": false,
+      "rag_candidate": false,
+      "record_id": "70308022c4014b7531b88eab8ab39712e5f90225dbcad70ed82e11d27077ad11",
+      "created_at": "2026-12-13T13:28:15.826660+00:00"
+    },
+    {
+      "session_id": "b664c6b808654d698e473020d60c2d28",
+      "case_id": "ai-lab-secret",
+      "scope": "evidence",
+      "evidence_id": "ev_maintenance_note",
+      "source_type": "vlm_observation",
+      "provider": "local_qwen_vl",
+      "model": "Qwen3-VL-2B-Instruct",
+      "observations": [
+        "1. 테이블 위에 놓인 문서에는 여러 열과 행이 있으며, 중앙에 붉은 원 안에 '22:40'이라는 시간이 적혀 있습니다.",
+        "2. 문서는 회색 종이로 되어 있고, 상단에는 파란색 줄무늬가 있는 헤더가 있습니다.",
+        "3. 문서 옆에는 검정색 연필이 놓여 있으며, 그 아래쪽에는 금속 재질의 클립이 달린 핀이 있습니다."
+      ],
+      "actual_model": true,
+      "verification_status": "unverified",
+      "verified_evidence": false,
+      "can_unlock_evidence": false,
+      "can_affect_verdict": false,
+      "rag_candidate": false,
+      "record_id": "b4a918139bdf34c5d1b19b0df1496ca03c46b4f554b40d89b83a3cece8b5ef43",
+      "created_at": "2026-12-13T13:28:21.560804+00:00"
+    },
+    {
+      "session_id": "b664c6b808654d698e473020d60c2d28",
+      "case_id": "ai-lab-secret",
+      "scope": "evidence",
+      "evidence_id": "ev_broken_seal",
+      "source_type": "vlm_observation",
+      "provider": "local_qwen_vl",
+      "model": "Qwen3-VL-2B-Instruct",
+      "observations": [
+        "1. 이미지에는 회색 금속 재질의 두 개의 문이 있는 저장장치가 있습니다.",
+        "2. 두 문 사이에 붙은 빨간색 테두리가 있는 붕괴된 타입의 장식용 카드보드가 있으며, 그 위에 검은색 점선이 있는 구조물이 있습니다.",
+        "3. 아래쪽에 위치한 금속 핀이 달린 열쇠를 사용하여 문을 잠그고 있음을 알 수 있습니다."
+      ],
+      "actual_model": true,
+      "verification_status": "unverified",
+      "verified_evidence": false,
+      "can_unlock_evidence": false,
+      "can_affect_verdict": false,
+      "rag_candidate": false,
+      "record_id": "708ef3fc6a5ca46ade4dece635f0b81b01d17d9e26ee1fa28ed8e30ec290a9e8",
+      "created_at": "2026-12-13T13:28:27.278197+00:00"
+    }
+  ],
+  "verified_evidence": false
+}

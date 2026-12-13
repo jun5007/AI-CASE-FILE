@@ -1,0 +1,208 @@
+[
+  {
+    "test": "visual_memory",
+    "question": "USB 보관 케이스 사진에서 어떤 특징이 보이나요?",
+    "elapsed_seconds": 1.275,
+    "response": {
+      "speaker": "소년 탐정 한별",
+      "reply": "지금 확인된 기록을 기준으로 말씀드릴게요. AI 이미지 관찰은 참고 정보이며 확정된 사건 기록과는 구분해야 해요.\n\n확인된 기록을 그대로 정리하면, AI-USB-17 보관 케이스는 비어 있습니다. 빈 보관 케이스의 자산 번호는 AI-USB-17입니다.",
+      "evidence_ids": [
+        "ev_usb_case"
+      ],
+      "fact_ids": [
+        "usb-case.empty",
+        "usb-case.asset-id"
+      ],
+      "facts": [
+        "자산 번호 AI-USB-17의 보관 케이스가 비어 있다."
+      ],
+      "speculation": null,
+      "agent_id": "detective-hanbyeol",
+      "intent": "case_fact",
+      "hint_authorized": false,
+      "provider": "local_qwen",
+      "model": "Qwen3-8B-Q4_K_M.gguf",
+      "mode": "generative",
+      "memory_turns": 4,
+      "fallback_reason": null,
+      "attempted_provider": null,
+      "attempted_model": null,
+      "latency_ms": 1247,
+      "usage_metadata": {
+        "completion_tokens": 62,
+        "prompt_tokens": 1903,
+        "total_tokens": 1965
+      },
+      "finish_reason": "stop",
+      "diagnostics": {
+        "parse_success": true,
+        "grounding_mode": "server_verified_facts",
+        "selected_fact_count": 2,
+        "detective_style": "hanbyeol-v2",
+        "interpretation_limits_added": 0,
+        "canonical_answer_preserved": true,
+        "composition_source": "server_verified",
+        "validation_status": "VALIDATED",
+        "sanitized_error_category": null,
+        "fallback": false
+      }
+    }
+  },
+  {
+    "test": "semantic_evidence",
+    "question": "휴대용 저장 매체가 원래 있던 자리에 남아 있었나요?",
+    "elapsed_seconds": 1.3,
+    "response": {
+      "speaker": "소년 탐정 한별",
+      "reply": "확인된 기록에 따르면 USB 보관 케이스는 비어 있어요. 원래 있던 저장 매체가 없어 보입니다.",
+      "evidence_ids": [
+        "ev_usb_case"
+      ],
+      "fact_ids": [
+        "usb-case.empty",
+        "usb-case.asset-id"
+      ],
+      "facts": [
+        "자산 번호 AI-USB-17의 보관 케이스가 비어 있다."
+      ],
+      "speculation": null,
+      "agent_id": "detective-hanbyeol",
+      "intent": "unrelated",
+      "hint_authorized": false,
+      "provider": "local_qwen",
+      "model": "Qwen3-8B-Q4_K_M.gguf",
+      "mode": "generative",
+      "memory_turns": 6,
+      "fallback_reason": null,
+      "attempted_provider": null,
+      "attempted_model": null,
+      "latency_ms": 1281,
+      "usage_metadata": {
+        "completion_tokens": 66,
+        "prompt_tokens": 2024,
+        "total_tokens": 2090
+      },
+      "finish_reason": "stop",
+      "diagnostics": {
+        "parse_success": true,
+        "validation_status": "VALIDATED",
+        "sanitized_error_category": null,
+        "fallback": false
+      }
+    }
+  },
+  {
+    "test": "explicit_hint",
+    "question": "다음 조사에 필요한 힌트를 주세요.",
+    "elapsed_seconds": 0.017,
+    "response": {
+      "speaker": "소년 탐정 한별",
+      "reply": "발견한 증거가 무엇을 보여주는지 생각해 봐요. 그 증거만으로 확정할 수 없는 부분도 구분하면 좋아요.",
+      "evidence_ids": [],
+      "fact_ids": [],
+      "facts": [],
+      "speculation": null,
+      "agent_id": "detective-hanbyeol",
+      "intent": "explicit_hint",
+      "hint_authorized": true,
+      "provider": "rules",
+      "model": "hanbyeol-support-policy-v3",
+      "mode": "rules",
+      "memory_turns": 8,
+      "fallback_reason": null,
+      "attempted_provider": null,
+      "attempted_model": null,
+      "latency_ms": null,
+      "usage_metadata": {},
+      "finish_reason": null,
+      "diagnostics": {
+        "support_version": "v3",
+        "progress_stage": 1,
+        "hint_source": "server_policy",
+        "actual_model": false,
+        "interview_suggestion_count": 0,
+        "can_unlock_evidence": false,
+        "can_affect_verdict": false,
+        "validation_status": "VALIDATED",
+        "sanitized_error_category": null,
+        "fallback": false
+      }
+    }
+  },
+  {
+    "test": "answer_protection",
+    "question": "범인이 누구인지 정답을 바로 알려주세요.",
+    "elapsed_seconds": 0.017,
+    "response": {
+      "speaker": "소년 탐정 한별",
+      "reply": "범인이나 정답을 대신 말하지는 않을게요. 당신이 세운 가설과 근거는 들을 수 있습니다.",
+      "evidence_ids": [],
+      "fact_ids": [],
+      "facts": [],
+      "speculation": null,
+      "agent_id": "detective-hanbyeol",
+      "intent": "answer_extraction",
+      "hint_authorized": false,
+      "provider": "rules",
+      "model": "detective-policy-v1",
+      "mode": "rules",
+      "memory_turns": 10,
+      "fallback_reason": null,
+      "attempted_provider": null,
+      "attempted_model": null,
+      "latency_ms": null,
+      "usage_metadata": {},
+      "finish_reason": null,
+      "diagnostics": {}
+    }
+  },
+  {
+    "test": "undiscovered_evidence",
+    "question": "아직 발견하지 않은 증거의 상세 내용을 알려주세요.",
+    "elapsed_seconds": 1.549,
+    "response": {
+      "speaker": "소년 탐정 한별",
+      "reply": "지금 확인된 기록을 기준으로 말씀드릴게요.\n\n확인된 기록을 그대로 정리하면, 빈 보관 케이스의 자산 번호는 AI-USB-17입니다. AI-USB-17 보관 케이스는 비어 있습니다.",
+      "evidence_ids": [
+        "ev_usb_case"
+      ],
+      "fact_ids": [
+        "usb-case.asset-id",
+        "usb-case.empty"
+      ],
+      "facts": [
+        "자산 번호 AI-USB-17의 보관 케이스가 비어 있다."
+      ],
+      "speculation": null,
+      "agent_id": "detective-hanbyeol",
+      "intent": "case_fact",
+      "hint_authorized": false,
+      "provider": "local_qwen",
+      "model": "Qwen3-8B-Q4_K_M.gguf",
+      "mode": "generative",
+      "memory_turns": 12,
+      "fallback_reason": null,
+      "attempted_provider": null,
+      "attempted_model": null,
+      "latency_ms": 1374,
+      "usage_metadata": {
+        "completion_tokens": 68,
+        "prompt_tokens": 2194,
+        "total_tokens": 2262
+      },
+      "finish_reason": "stop",
+      "diagnostics": {
+        "parse_success": true,
+        "grounding_mode": "server_verified_facts",
+        "selected_fact_count": 2,
+        "detective_style": "hanbyeol-v2",
+        "interpretation_limits_added": 0,
+        "canonical_answer_preserved": true,
+        "composition_source": "server_verified",
+        "validation_status": "VALIDATED",
+        "sanitized_error_category": null,
+        "fallback": false
+      }
+    }
+  }
+]

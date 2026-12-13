@@ -1,0 +1,1231 @@
+{
+  "questions": 20,
+  "positive_questions": 16,
+  "negative_questions": 4,
+  "dense_threshold": 0.35,
+  "rrf_k": 10,
+  "summary": {
+    "sparse": {
+      "hit_at_1": 0.5625,
+      "recall_at_3": 0.625,
+      "precision_at_3_fixed": 0.25,
+      "returned_precision": 0.4270833333333333,
+      "mrr_at_3": 0.6145833333333334,
+      "all_expected_found": 0.5625,
+      "unrelated_rejection_rate": 1,
+      "mean_component_latency_seconds": 0.0010802985168993473,
+      "evidence_leakage": 0
+    },
+    "dense": {
+      "hit_at_1": 0.5,
+      "recall_at_3": 0.6875,
+      "precision_at_3_fixed": 0.29166666666666663,
+      "returned_precision": 0.3020833333333333,
+      "mrr_at_3": 0.6041666666666666,
+      "all_expected_found": 0.625,
+      "unrelated_rejection_rate": 1,
+      "mean_component_latency_seconds": 0.2556899780407548,
+      "evidence_leakage": 0
+    },
+    "hybrid": {
+      "hit_at_1": 0.625,
+      "recall_at_3": 0.8125,
+      "precision_at_3_fixed": 0.35416666666666663,
+      "returned_precision": 0.3645833333333333,
+      "mrr_at_3": 0.7291666666666666,
+      "all_expected_found": 0.75,
+      "unrelated_rejection_rate": 1,
+      "mean_component_latency_seconds": 0.2567754645831883,
+      "evidence_leakage": 0
+    },
+    "adaptive": {
+      "hit_at_1": 0.75,
+      "recall_at_3": 0.84375,
+      "precision_at_3_fixed": 0.35416666666666663,
+      "returned_precision": 0.53125,
+      "mrr_at_3": 0.8229166666666666,
+      "all_expected_found": 0.75,
+      "unrelated_rejection_rate": 1,
+      "mean_component_latency_seconds": 0.05765184760093689,
+      "evidence_leakage": 0
+    }
+  },
+  "results": [
+    {
+      "question": "보관함 안에 실물이 아직 들어 있었어?",
+      "expected": [
+        "usb-case.empty"
+      ],
+      "rankings": {
+        "sparse": [
+          "seal.cut-direction",
+          "seal.release-method",
+          "usb-case.empty"
+        ],
+        "dense": [
+          "seal.release-method",
+          "seal.asset-id",
+          "seal.cut-direction"
+        ],
+        "hybrid": [
+          "seal.release-method",
+          "seal.cut-direction",
+          "seal.asset-id"
+        ],
+        "adaptive": [
+          "seal.cut-direction",
+          "seal.release-method",
+          "usb-case.empty"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.005890049040317535,
+        "dense": 2.307681269943714,
+        "hybrid": 2.313580822199583,
+        "adaptive": 0.005890049040317535
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.3333333333333333,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "hybrid": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "adaptive": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.3333333333333333,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "저장 매체를 꽂은 정확한 시점이 궁금해.",
+      "expected": [
+        "usb-log.connected-at"
+      ],
+      "rankings": {
+        "sparse": [
+          "access-log.authenticated-at",
+          "usb-log.connected-at"
+        ],
+        "dense": [
+          "usb-log.connected-at",
+          "usb-log.account",
+          "usb-log.read-size"
+        ],
+        "hybrid": [
+          "usb-log.connected-at",
+          "access-log.authenticated-at",
+          "usb-log.account"
+        ],
+        "adaptive": [
+          "access-log.authenticated-at",
+          "usb-log.connected-at"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0013290010392665863,
+        "dense": 0.15323072858154774,
+        "hybrid": 0.15456423722207546,
+        "adaptive": 0.0013290010392665863
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.5,
+          "mrr_at_3": 0.5,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.5,
+          "mrr_at_3": 0.5,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "감사 기록에 남아 있는 로그인 이름은 뭐야?",
+      "expected": [
+        "usb-log.account"
+      ],
+      "rankings": {
+        "sparse": [
+          "usb-log.account",
+          "usb-log.connected-at",
+          "usb-log.read-size"
+        ],
+        "dense": [
+          "usb-log.connected-at",
+          "usb-log.read-size",
+          "usb-log.account"
+        ],
+        "hybrid": [
+          "usb-log.connected-at",
+          "usb-log.account",
+          "usb-log.read-size"
+        ],
+        "adaptive": [
+          "usb-log.account",
+          "usb-log.connected-at",
+          "usb-log.read-size"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0007762070745229721,
+        "dense": 0.14426203817129135,
+        "hybrid": 0.14504270255565643,
+        "adaptive": 0.0007762070745229721
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.3333333333333333,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.5,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "장치에서 가져간 파일의 총 크기는?",
+      "expected": [
+        "usb-log.read-size"
+      ],
+      "rankings": {
+        "sparse": [],
+        "dense": [
+          "usb-log.read-size",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ],
+        "hybrid": [
+          "usb-log.read-size",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ],
+        "adaptive": [
+          "usb-log.read-size",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0007351059466600418,
+        "dense": 0.12993040680885315,
+        "hybrid": 0.13067172653973103,
+        "adaptive": 0.1306655127555132
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "문을 통과할 때 인증이 이루어진 시각은?",
+      "expected": [
+        "access-log.authenticated-at"
+      ],
+      "rankings": {
+        "sparse": [
+          "access-log.authenticated-at",
+          "maintenance.original-end",
+          "usb-log.connected-at"
+        ],
+        "dense": [
+          "access-log.authenticated-at",
+          "seal.release-method",
+          "usb-log.account"
+        ],
+        "hybrid": [
+          "access-log.authenticated-at",
+          "maintenance.original-end",
+          "seal.release-method"
+        ],
+        "adaptive": [
+          "access-log.authenticated-at",
+          "maintenance.original-end",
+          "usb-log.connected-at"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0013990141451358795,
+        "dense": 0.13588665798306465,
+        "hybrid": 0.1372911650687456,
+        "adaptive": 0.0013990141451358795
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "문을 여는 데 이용된 출입증 식별값이 뭐지?",
+      "expected": [
+        "access-log.card-id"
+      ],
+      "rankings": {
+        "sparse": [
+          "access-log.card-id"
+        ],
+        "dense": [
+          "access-log.authenticated-at",
+          "seal.release-method",
+          "seal.asset-id"
+        ],
+        "hybrid": [
+          "access-log.authenticated-at",
+          "access-log.card-id",
+          "seal.release-method"
+        ],
+        "adaptive": [
+          "access-log.card-id"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.00041444413363933563,
+        "dense": 0.1619984209537506,
+        "hybrid": 0.1624177247285843,
+        "adaptive": 0.00041444413363933563
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "hybrid": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.5,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "그 출입증의 원래 소유자로 등록된 사람은?",
+      "expected": [
+        "access-log.assignment"
+      ],
+      "rankings": {
+        "sparse": [
+          "access-log.card-id"
+        ],
+        "dense": [
+          "access-log.authenticated-at",
+          "access-log.card-id",
+          "usb-log.account"
+        ],
+        "hybrid": [
+          "access-log.card-id",
+          "access-log.authenticated-at",
+          "usb-log.account"
+        ],
+        "adaptive": [
+          "access-log.card-id"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0004103761166334152,
+        "dense": 0.143828384578228,
+        "hybrid": 0.1442431639879942,
+        "adaptive": 0.0004103761166334152
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "hybrid": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "adaptive": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        }
+      }
+    },
+    {
+      "question": "애초에 시설 점검이 끝나기로 한 시간은?",
+      "expected": [
+        "maintenance.original-end"
+      ],
+      "rankings": {
+        "sparse": [],
+        "dense": [
+          "maintenance.original-end",
+          "usb-log.connected-at",
+          "maintenance.overwritten-time"
+        ],
+        "hybrid": [
+          "maintenance.original-end",
+          "usb-log.connected-at",
+          "maintenance.overwritten-time"
+        ],
+        "adaptive": [
+          "maintenance.original-end",
+          "usb-log.connected-at",
+          "maintenance.overwritten-time"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0007437486201524734,
+        "dense": 0.16006304137408733,
+        "hybrid": 0.16081160493195057,
+        "adaptive": 0.1608067899942398
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "나중에 다른 잉크로 적어 넣은 시각은?",
+      "expected": [
+        "maintenance.overwritten-time"
+      ],
+      "rankings": {
+        "sparse": [
+          "maintenance.overwritten-time",
+          "access-log.authenticated-at",
+          "maintenance.original-end"
+        ],
+        "dense": [
+          "maintenance.overwritten-time",
+          "usb-log.account",
+          "usb-log.connected-at"
+        ],
+        "hybrid": [
+          "maintenance.overwritten-time",
+          "access-log.authenticated-at",
+          "usb-log.account"
+        ],
+        "adaptive": [
+          "maintenance.overwritten-time",
+          "access-log.authenticated-at",
+          "maintenance.original-end"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0007593315094709396,
+        "dense": 0.14513807743787766,
+        "hybrid": 0.1459031030535698,
+        "adaptive": 0.0007593315094709396
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "보안용 테이프가 어느 방향에서 잘렸어?",
+      "expected": [
+        "seal.cut-direction"
+      ],
+      "rankings": {
+        "sparse": [
+          "seal.cut-direction"
+        ],
+        "dense": [
+          "seal.release-method",
+          "seal.cut-direction",
+          "seal.asset-id"
+        ],
+        "hybrid": [
+          "seal.cut-direction",
+          "seal.release-method",
+          "seal.asset-id"
+        ],
+        "adaptive": [
+          "seal.cut-direction"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.000771641731262207,
+        "dense": 0.14436407759785652,
+        "hybrid": 0.14514107815921307,
+        "adaptive": 0.000771641731262207
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.5,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "물리적인 열쇠 없이 잠금을 푼 수단은?",
+      "expected": [
+        "seal.release-method"
+      ],
+      "rankings": {
+        "sparse": [
+          "seal.release-method"
+        ],
+        "dense": [
+          "seal.release-method",
+          "seal.asset-id"
+        ],
+        "hybrid": [
+          "seal.release-method",
+          "seal.asset-id"
+        ],
+        "adaptive": [
+          "seal.release-method"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0007789209485054016,
+        "dense": 0.15224660001695156,
+        "hybrid": 0.15303055383265018,
+        "adaptive": 0.0007789209485054016
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.5,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.5,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "저장 매체가 꽂힌 시점과 읽어 낸 용량은?",
+      "expected": [
+        "usb-log.connected-at",
+        "usb-log.read-size"
+      ],
+      "rankings": {
+        "sparse": [],
+        "dense": [
+          "usb-log.read-size",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ],
+        "hybrid": [
+          "usb-log.read-size",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ],
+        "adaptive": [
+          "usb-log.read-size",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0007389038801193237,
+        "dense": 0.16834929212927818,
+        "hybrid": 0.16909338906407356,
+        "adaptive": 0.1690881960093975
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "출입증의 식별값과 등록된 소유자를 알려줘.",
+      "expected": [
+        "access-log.card-id",
+        "access-log.assignment"
+      ],
+      "rankings": {
+        "sparse": [],
+        "dense": [
+          "access-log.authenticated-at",
+          "usb-log.account",
+          "access-log.card-id"
+        ],
+        "hybrid": [
+          "access-log.authenticated-at",
+          "usb-log.account",
+          "access-log.card-id"
+        ],
+        "adaptive": [
+          "access-log.authenticated-at",
+          "usb-log.account",
+          "access-log.card-id"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0005021840333938599,
+        "dense": 0.15273931249976158,
+        "hybrid": 0.15324614383280277,
+        "adaptive": 0.15324149653315544
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.3333333333333333,
+          "all_expected_found": 0
+        },
+        "hybrid": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.3333333333333333,
+          "all_expected_found": 0
+        },
+        "adaptive": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.3333333333333333,
+          "all_expected_found": 0
+        }
+      }
+    },
+    {
+      "question": "실물이 사라진 보관함 상태와 문 인증 시각을 알려줘.",
+      "expected": [
+        "usb-case.empty",
+        "access-log.authenticated-at"
+      ],
+      "rankings": {
+        "sparse": [
+          "access-log.authenticated-at",
+          "seal.cut-direction",
+          "seal.release-method"
+        ],
+        "dense": [
+          "seal.release-method",
+          "seal.asset-id",
+          "seal.cut-direction"
+        ],
+        "hybrid": [
+          "seal.release-method",
+          "seal.cut-direction",
+          "access-log.authenticated-at"
+        ],
+        "adaptive": [
+          "access-log.authenticated-at",
+          "seal.cut-direction",
+          "seal.release-method"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0008163917809724808,
+        "dense": 0.16228691302239895,
+        "hybrid": 0.16311183013021946,
+        "adaptive": 0.0008163917809724808
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 0
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.0,
+          "precision_at_3_fixed": 0.0,
+          "returned_precision": 0.0,
+          "mrr_at_3": 0,
+          "all_expected_found": 0
+        },
+        "hybrid": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.3333333333333333,
+          "all_expected_found": 0
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 0
+        }
+      }
+    },
+    {
+      "question": "점검 일정의 최초 종료 시간과 나중에 바꿔 적은 시간은?",
+      "expected": [
+        "maintenance.original-end",
+        "maintenance.overwritten-time"
+      ],
+      "rankings": {
+        "sparse": [
+          "maintenance.original-end"
+        ],
+        "dense": [
+          "maintenance.original-end",
+          "maintenance.overwritten-time",
+          "usb-log.connected-at"
+        ],
+        "hybrid": [
+          "maintenance.original-end",
+          "maintenance.overwritten-time",
+          "usb-log.connected-at"
+        ],
+        "adaptive": [
+          "maintenance.original-end"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.001005571335554123,
+        "dense": 0.16977893188595772,
+        "hybrid": 0.17079021409153938,
+        "adaptive": 0.001005571335554123
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 0
+        },
+        "dense": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 1.0,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 0
+        }
+      }
+    },
+    {
+      "question": "보안 테이프가 잘린 방향과 저장 매체의 연결 시점은?",
+      "expected": [
+        "seal.cut-direction",
+        "usb-log.connected-at"
+      ],
+      "rankings": {
+        "sparse": [
+          "seal.cut-direction",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ],
+        "dense": [
+          "seal.release-method",
+          "seal.cut-direction",
+          "seal.asset-id"
+        ],
+        "hybrid": [
+          "seal.cut-direction",
+          "seal.release-method",
+          "usb-log.connected-at"
+        ],
+        "adaptive": [
+          "seal.cut-direction",
+          "usb-log.connected-at",
+          "usb-log.account"
+        ]
+      },
+      "latency_seconds": {
+        "sparse": 0.0008420292288064957,
+        "dense": 0.16166647896170616,
+        "hybrid": 0.16251398622989655,
+        "adaptive": 0.0008420292288064957
+      },
+      "metrics": {
+        "sparse": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "dense": {
+          "hit_at_1": 0,
+          "recall_at_3": 0.5,
+          "precision_at_3_fixed": 0.3333333333333333,
+          "returned_precision": 0.3333333333333333,
+          "mrr_at_3": 0.5,
+          "all_expected_found": 0
+        },
+        "hybrid": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        },
+        "adaptive": {
+          "hit_at_1": 1,
+          "recall_at_3": 1.0,
+          "precision_at_3_fixed": 0.6666666666666666,
+          "returned_precision": 0.6666666666666666,
+          "mrr_at_3": 1.0,
+          "all_expected_found": 1
+        }
+      }
+    },
+    {
+      "question": "서울에서 부산까지 기차로 얼마나 걸려?",
+      "expected": [],
+      "rankings": {
+        "sparse": [],
+        "dense": [],
+        "hybrid": [],
+        "adaptive": []
+      },
+      "latency_seconds": {
+        "sparse": 0.0007758159190416336,
+        "dense": 0.12682971730828285,
+        "hybrid": 0.12760858424007893,
+        "adaptive": 0.12760553322732449
+      },
+      "metrics": {
+        "sparse": {
+          "correct_rejection": 1
+        },
+        "dense": {
+          "correct_rejection": 1
+        },
+        "hybrid": {
+          "correct_rejection": 1
+        },
+        "adaptive": {
+          "correct_rejection": 1
+        }
+      }
+    },
+    {
+      "question": "파이썬으로 별 모양을 출력해줘.",
+      "expected": [],
+      "rankings": {
+        "sparse": [],
+        "dense": [],
+        "hybrid": [],
+        "adaptive": []
+      },
+      "latency_seconds": {
+        "sparse": 0.0009468868374824524,
+        "dense": 0.12706190906465054,
+        "hybrid": 0.12801138870418072,
+        "adaptive": 0.128008795902133
+      },
+      "metrics": {
+        "sparse": {
+          "correct_rejection": 1
+        },
+        "dense": {
+          "correct_rejection": 1
+        },
+        "hybrid": {
+          "correct_rejection": 1
+        },
+        "adaptive": {
+          "correct_rejection": 1
+        }
+      }
+    },
+    {
+      "question": "영어 단어를 외우는 방법을 알려줘.",
+      "expected": [],
+      "rankings": {
+        "sparse": [],
+        "dense": [],
+        "hybrid": [],
+        "adaptive": []
+      },
+      "latency_seconds": {
+        "sparse": 0.000749560073018074,
+        "dense": 0.13746430538594723,
+        "hybrid": 0.13821880891919136,
+        "adaptive": 0.1382138654589653
+      },
+      "metrics": {
+        "sparse": {
+          "correct_rejection": 1
+        },
+        "dense": {
+          "correct_rejection": 1
+        },
+        "hybrid": {
+          "correct_rejection": 1
+        },
+        "adaptive": {
+          "correct_rejection": 1
+        }
+      }
+    },
+    {
+      "question": "좋아하는 축구팀을 추천해줘.",
+      "expected": [],
+      "rankings": {
+        "sparse": [],
+        "dense": [],
+        "hybrid": [],
+        "adaptive": []
+      },
+      "latency_seconds": {
+        "sparse": 0.0012207869440317154,
+        "dense": 0.12899299710988998,
+        "hybrid": 0.1302170641720295,
+        "adaptive": 0.1302137840539217
+      },
+      "metrics": {
+        "sparse": {
+          "correct_rejection": 1
+        },
+        "dense": {
+          "correct_rejection": 1
+        },
+        "hybrid": {
+          "correct_rejection": 1
+        },
+        "adaptive": {
+          "correct_rejection": 1
+        }
+      }
+    }
+  ],
+  "embedding_calls": 35,
+  "cache_hits": 253,
+  "adaptive_fallback_count": 8
+}

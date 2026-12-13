@@ -1,0 +1,680 @@
+{
+  "test_report": {
+    "culprit_id": "yoon-seojin",
+    "evidence_ids": [
+      "ev_usb_case",
+      "ev_usb_log",
+      "ev_access_log",
+      "ev_maintenance_note",
+      "ev_broken_seal"
+    ],
+    "reasoning": "AI-USB-17 보관 케이스가 비어 있고, 22시 41분 윤서진에게 배정된 YS-04 카드의 인증 성공 기록이 존재합니다. 22시 43분에는 ysj 계정으로 AI-USB-17이 연결되어 8.2GB 읽기 작업이 기록되었습니다. 파손된 봉인에는 내부 관리자 해제 기능을 사용한 흔적이 있으며 ysj 계정에 해당 권한이 있습니다. 이러한 증거를 종합하여 윤서진을 가장 유력한 용의자로 판단합니다. 다만 계정 및 카드 기록만으로 실제 사용자의 신원이나 외부 반출량을 확정할 수는 없습니다.",
+    "contradiction_analysis": "윤서진은 21시 50분쯤 연구실에서 나왔다고 진술했지만 이후 22시 41분 카드 인증과 22시 43분 계정 사용 기록이 존재합니다. 이 기록은 진술과 시간상 불일치 가능성을 보여주지만 카드와 계정의 실제 사용자는 별도로 확인해야 합니다.",
+    "alternative_analysis": "박민호의 정비 일정에는 22시 40분이 추가되어 있지만 수정자와 수정 목적은 확정되지 않았습니다. 최하린은 출입 이상 알림을 확인하는 업무를 담당하지만 현재 확보된 증거에는 직접적인 USB 사용 기록이 없습니다. 다른 사람이 카드나 계정을 사용했을 가능성은 남아 있습니다.",
+    "contradiction_links": [
+      {
+        "suspect_id": "yoon-seojin",
+        "evidence_id": "ev_access_log"
+      },
+      {
+        "suspect_id": "yoon-seojin",
+        "evidence_id": "ev_usb_log"
+      }
+    ],
+    "alternative_suspect_ids": [
+      "park-minho",
+      "choi-harin"
+    ]
+  },
+  "report_response": {
+    "report_id": "8102c0bb9d4247d0b9edc84fc59ef366",
+    "submitted_at": "2026-12-13T13:29:02.509460+00:00",
+    "verdict": {
+      "solved": true,
+      "verdict_revealed": true,
+      "culprit_correct": true,
+      "evidence_complete": true,
+      "citations_valid": true,
+      "missing_evidence": [],
+      "missing_evidence_count": 0,
+      "invalid_citations": [],
+      "message": "사건 해결에 성공했습니다. 범인과 필수 증거가 모두 일치합니다.",
+      "rationale": "출입 기록에는 윤서진에게 배정된 카드의 22:41:02 인증 성공이 기록되어 있고, 22:43:18에는 AI-USB-17의 ysj 계정 활동과 8.2GB 읽기 작업이 기록되어 있습니다. 이 기록들은 21시 50분쯤 퇴근한 뒤 돌아오지 않았다는 윤서진의 진술에 의문을 제기합니다. 다만 카드 인증과 계정 활동만으로 실제 행동자를 단독 확정할 수는 없습니다. 빈 USB 케이스, 관리자 해제 흔적, 수정된 정비 일정표를 함께 연결하면 윤서진 가설을 지지하는 정황이 형성됩니다. 게임에 설정된 사건의 진실은 윤서진이 관리자 권한을 이용해 저장장치를 사용하고 박민호에게 혐의를 돌리기 위해 정비 일정표를 수정했다는 것입니다. 실제 외부 반출량과 구체적인 범행 동기는 제공된 기록만으로 확정되지 않습니다."
+    },
+    "evaluation": {
+      "verified_score": 70,
+      "verified_max": 70,
+      "overall_score": null,
+      "overall_max": 100,
+      "pending_points": 30,
+      "categories": {
+        "evidence_identification": {
+          "status": "EVALUATED",
+          "score": 25,
+          "max_score": 25,
+          "findings": [
+            "발견하고 인용한 검증 가능 증거 5개를 평가했습니다."
+          ],
+          "limitation": null
+        },
+        "contradiction_detection": {
+          "status": "EVALUATED",
+          "score": 25,
+          "max_score": 25,
+          "findings": [
+            "퇴근 후 돌아오지 않았다는 진술과 본인에게 배정된 카드의 이후 인증 기록을 연결했다. 다만 실제 카드 사용자의 신원은 별도로 확인해야 한다.",
+            "퇴근 후 돌아오지 않았다는 진술과 이후 ysj 계정의 USB 활동 기록을 연결했다. 계정 기록만으로 실제 조작자를 확정하지는 못한다."
+          ],
+          "limitation": "자유 서술의 의미가 아니라 제출한 용의자-증거 연결만 판정했습니다."
+        },
+        "logical_reasoning": {
+          "status": "NOT_EVALUATED",
+          "score": null,
+          "max_score": 30,
+          "findings": [
+            "서술 270자와 인용 증거 5개를 저장했습니다."
+          ],
+          "limitation": "검증된 LLM 평가기 없이 자연어 논리의 타당성에 점수를 부여하지 않습니다."
+        },
+        "alternative_review": {
+          "status": "EVALUATED",
+          "score": 20,
+          "max_score": 20,
+          "findings": [
+            "박민호 가설과 관련하여 수정된 정비 일정표 및 카드 인증 기록을 근거 목록에 연결했다.",
+            "최하린 가설과 관련하여 카드 인증 기록과 연구 장비 활동 기록을 근거 목록에 연결했다."
+          ],
+          "limitation": "대안 가설을 관련 증거와 함께 검토했는지만 평가하며 서술의 타당성은 평가하지 않습니다."
+        }
+      },
+      "confirmed_evidence": [
+        {
+          "id": "ev_usb_case",
+          "title": "빈 USB 보관 케이스"
+        },
+        {
+          "id": "ev_usb_log",
+          "title": "워크스테이션 USB 연결 기록"
+        },
+        {
+          "id": "ev_access_log",
+          "title": "출입 카드 리더 기록"
+        },
+        {
+          "id": "ev_maintenance_note",
+          "title": "수정된 정비 일정표"
+        },
+        {
+          "id": "ev_broken_seal",
+          "title": "파손된 보안 봉인"
+        }
+      ],
+      "confirmed_evidence_relations": [
+        {
+          "relation": "same_asset",
+          "source": "빈 USB 보관 케이스",
+          "target": "워크스테이션 USB 연결 기록",
+          "description": "빈 보관 케이스와 시스템 기록이 동일 자산 AI-USB-17을 가리킨다."
+        },
+        {
+          "relation": "precedes",
+          "source": "출입 카드 리더 기록",
+          "target": "워크스테이션 USB 연결 기록",
+          "description": "22시 41분 카드 인증 기록이 22시 43분 USB 활동 기록보다 앞선다."
+        },
+        {
+          "relation": "corroborates",
+          "source": "파손된 보안 봉인",
+          "target": "빈 USB 보관 케이스",
+          "description": "봉인 일련번호가 빈 USB 보관 슬롯과 일치하며 물리적 접근 정황을 보강한다."
+        }
+      ],
+      "claim_assessments": [
+        {
+          "relation": "supports",
+          "evidence_id": "ev_access_log",
+          "evidence": "출입 카드 리더 기록",
+          "description": "윤서진에게 배정된 카드의 인증 기록은 퇴근 후 접근 가능성을 지지하지만 실제 입실을 단독 입증하지는 못한다."
+        },
+        {
+          "relation": "supports",
+          "evidence_id": "ev_usb_log",
+          "evidence": "워크스테이션 USB 연결 기록",
+          "description": "윤서진과 관련된 계정의 장치 활동은 사건 관련성을 지지하지만 실제 조작자나 외부 반출 여부를 단독 확정하지는 못한다."
+        }
+      ],
+      "confirmed_contradictions": [
+        {
+          "suspect": "윤서진",
+          "evidence": "출입 카드 리더 기록",
+          "feedback": "퇴근 후 돌아오지 않았다는 진술과 본인에게 배정된 카드의 이후 인증 기록을 연결했다. 다만 실제 카드 사용자의 신원은 별도로 확인해야 한다."
+        },
+        {
+          "suspect": "윤서진",
+          "evidence": "워크스테이션 USB 연결 기록",
+          "feedback": "퇴근 후 돌아오지 않았다는 진술과 이후 ysj 계정의 USB 활동 기록을 연결했다. 계정 기록만으로 실제 조작자를 확정하지는 못한다."
+        }
+      ],
+      "unsupported_claims": [
+        "서술형 논리의 타당성은 자동 채점하지 않았습니다. 사실 목록과 별도로 검토가 필요합니다."
+      ],
+      "unreviewed_alternatives": [],
+      "next_steps": [
+        "사실에서 결론으로 이어지는 각 추론 단계를 사람 또는 검증된 평가기로 검토하세요."
+      ],
+      "evaluator": "python-rubric-v1",
+      "mode": "deterministic"
+    },
+    "feedback": {
+      "core_claims": [
+        "윤서진이 사건에 관여했다는 가설을 제시했습니다."
+      ],
+      "grounded_points": [
+        {
+          "text": "윤서진에게 배정된 카드의 인증 기록은 퇴근 후 접근 가능성을 지지하지만 실제 입실을 단독 입증하지는 못한다.",
+          "evidence_ids": [
+            "ev_access_log"
+          ]
+        },
+        {
+          "text": "윤서진과 관련된 계정의 장치 활동은 사건 관련성을 지지하지만 실제 조작자나 외부 반출 여부를 단독 확정하지는 못한다.",
+          "evidence_ids": [
+            "ev_usb_log"
+          ]
+        }
+      ],
+      "unsupported_claims": [
+        "서술형 논리의 타당성은 자동 채점하지 않았습니다. 사실 목록과 별도로 검토가 필요합니다."
+      ],
+      "fact_speculation_issues": [
+        "제한이 있는 기록을 확정적 사실로 표현했습니다. 관찰 사실과 결론의 확실성을 분리하세요."
+      ],
+      "alternative_questions": [
+        "검토한 다른 용의자에 대해 계정 도용이나 카드 오용 가능성도 배제했나요?"
+      ],
+      "improvement_questions": [
+        "각 결론 옆에 직접 지지하는 증거 ID와 그 증거의 한계를 함께 적어 보세요.",
+        "같은 기록을 설명할 수 있는 반대 가설을 하나 세우고 어떤 증거가 이를 반박하는지 확인해 보세요."
+      ],
+      "provider": "rules",
+      "model": "python-feedback-v1",
+      "mode": "rules",
+      "validation_status": "VALIDATED",
+      "experimental": true,
+      "logical_score": null,
+      "logical_status": "NOT_EVALUATED",
+      "latency_ms": 0,
+      "attempted_provider": null,
+      "attempted_model": null,
+      "fallback_reason": null
+    },
+    "judge_analysis": {
+      "summary": "제출한 증거와 보고서의 추론 과정을 비점수 방식으로 검토했습니다.",
+      "strengths": [
+        {
+          "feedback": "발견한 증거를 보고서의 근거 목록에 포함했습니다.",
+          "fact_ids": [],
+          "evidence_ids": [
+            "ev_usb_case",
+            "ev_usb_log",
+            "ev_access_log",
+            "ev_maintenance_note",
+            "ev_broken_seal"
+          ]
+        }
+      ],
+      "improvements": [
+        {
+          "feedback": "카드와 계정 기록만으로 사용자를 단정하는 것은 한계가 있으므로, 이 점을 명확히 강조하는 것이 좋습니다.",
+          "fact_ids": [
+            "access-log.assignment",
+            "usb-log.account"
+          ],
+          "evidence_ids": [
+            "ev_access_log",
+            "ev_usb_log"
+          ]
+        },
+        {
+          "feedback": "다른 용의자에 대한 가능성을 제시할 때, 그들의 증거와 연결성을 명시하는 것이 더 명확합니다.",
+          "fact_ids": [
+            "maintenance.overwritten-time",
+            "seal.cut-direction"
+          ],
+          "evidence_ids": [
+            "ev_maintenance_note",
+            "ev_broken_seal"
+          ]
+        }
+      ],
+      "reasoning_issues": [
+        {
+          "category": "unsupported_conclusion",
+          "report_excerpt": "윤서진을 가장 유력한 용의자로 판단합니다.",
+          "explanation": "카드와 계정 기록만으로 사용자를 단정하는 것은 증거의 한계를 넘어서는 결론입니다.",
+          "fact_ids": [
+            "access-log.assignment",
+            "usb-log.account"
+          ],
+          "evidence_ids": [
+            "ev_access_log",
+            "ev_usb_log"
+          ]
+        }
+      ],
+      "practice_advice": "다른 용의자에 대한 가능성을 고려할 때, 그들의 증거와 연결성을 명시하고, 사용자 단정을 피하는 것이 좋습니다. 기록과 진술의 불일치를 분석할 때, 시간 순서와 행동의 인과 관계를 명확히 해야 합니다.",
+      "provider": "local_qwen",
+      "model": "Qwen3-8B-Q4_K_M.gguf",
+      "mode": "generative",
+      "validation_status": "VALIDATED",
+      "unscored": true,
+      "logical_score": null,
+      "logical_status": "NOT_EVALUATED",
+      "attempted_provider": null,
+      "attempted_model": null,
+      "fallback_reason": null,
+      "latency_ms": 7218,
+      "usage_metadata": {
+        "completion_tokens": 539,
+        "prompt_tokens": 2627,
+        "total_tokens": 3166
+      },
+      "finish_reason": "stop",
+      "diagnostics": {
+        "parse_success": true,
+        "adapter_scale": 0.0,
+        "unscored": true,
+        "grounded_report_policy": "v2",
+        "removed_unreliable_issues": 0,
+        "injection_detected": false,
+        "strengths_source": "verified_report_structure",
+        "judge_quality_version": "v4",
+        "addressed_limitations": [],
+        "removed_duplicate_feedback": 0,
+        "removed_duplicate_practice_advice": 0,
+        "practice_advice_reviewed": true,
+        "judge_context_optimized": true,
+        "judge_prompt_budget": {
+          "before_tokens": 2635,
+          "after_tokens": 2462,
+          "pre_final_compaction_tokens": 2707,
+          "actual_input_tokens": 2462,
+          "input_budget": 3000,
+          "status": "WITHIN_BUDGET"
+        },
+        "release_judge": true,
+        "practice_advice_compacted": true
+      }
+    },
+    "truth_timeline": {
+      "schema_version": "1.0",
+      "case_id": "ai-lab-secret",
+      "culprit_id": "yoon-seojin",
+      "title": "사건의 진실 — 그날 밤 실제로 무슨 일이 있었나?",
+      "steps": [
+        {
+          "step": 1,
+          "time_label": "20:00 일정 / 20:07 진술",
+          "time_kind": "claimed",
+          "title": "정비 일정과 퇴실 진술",
+          "image_id": "scene-main-maintenance-note",
+          "image_path": "/static/assets/ai-lab-scene.png",
+          "image_crop": {
+            "x": 0.755,
+            "y": 0.49,
+            "width": 0.2,
+            "height": 0.2
+          },
+          "image_alt": "기존 사건 현장의 정비 일정표 조사 영역",
+          "description": "정비팀 원본 일정에는 20시 종료가 기록되어 있다. 박민호는 작업을 마친 뒤 20시 7분에 퇴실하고 종료 보고를 전송했다고 진술했다.",
+          "evidence_ids": [
+            "ev_maintenance_note"
+          ],
+          "key_fact": "일정표의 22시 40분 표시는 원래 일정과 다르다. 표시된 시각이 실제 정비 시각이나 수정 시각을 의미하지는 않는다.",
+          "evidence": [
+            {
+              "id": "ev_maintenance_note",
+              "title": "수정된 정비 일정표"
+            }
+          ],
+          "image_source": "기존 CASE 001 현장 이미지의 관련 조사 영역"
+        },
+        {
+          "step": 2,
+          "time_label": "21:50 진술",
+          "time_kind": "claimed",
+          "title": "윤서진은 돌아오지 않았다고 진술했다",
+          "image_id": "statement-card-yoon-alibi",
+          "image_path": null,
+          "image_crop": null,
+          "image_alt": "직접 대응하는 현장 이미지가 없는 진술 카드",
+          "description": "윤서진은 21시 50분에 퇴근했고 그 뒤 연구실에 돌아오지 않았다고 진술했다. 이 내용은 확인된 사건 시각이 아니라 용의자의 진술이다.",
+          "evidence_ids": [
+            "ev_access_log"
+          ],
+          "key_fact": "미복귀 진술은 이후 본인에게 배정된 카드의 인증 기록과 함께 검토해야 한다.",
+          "evidence": [
+            {
+              "id": "ev_access_log",
+              "title": "출입 카드 리더 기록"
+            }
+          ],
+          "image_source": "직접 대응하는 장면 이미지 없음 — 증거·진술 카드"
+        },
+        {
+          "step": 3,
+          "time_label": "22:41:02",
+          "time_kind": "confirmed",
+          "title": "윤서진에게 배정된 카드가 인증됐다",
+          "image_id": "scene-main-card-reader",
+          "image_path": "/static/assets/ai-lab-scene.png",
+          "image_crop": {
+            "x": 0.895,
+            "y": 0.2,
+            "width": 0.045,
+            "height": 0.14
+          },
+          "image_alt": "기존 사건 현장의 출입 카드 리더 조사 영역",
+          "description": "출입 로그에는 윤서진에게 배정된 YS-04 카드의 인증 성공이 기록되어 있다.",
+          "evidence_ids": [
+            "ev_access_log"
+          ],
+          "key_fact": "인증 시각은 객관적 기록이지만 실제 사용자와 입실 여부까지 이 기록만으로 확정할 수는 없다.",
+          "evidence": [
+            {
+              "id": "ev_access_log",
+              "title": "출입 카드 리더 기록"
+            }
+          ],
+          "image_source": "기존 CASE 001 현장 이미지의 관련 조사 영역"
+        },
+        {
+          "step": 4,
+          "time_label": "22:43:18",
+          "time_kind": "confirmed",
+          "title": "AI-USB-17의 계정 활동이 기록됐다",
+          "image_id": "scene-main-workstation",
+          "image_path": "/static/assets/ai-lab-scene.png",
+          "image_crop": {
+            "x": 0.39,
+            "y": 0.21,
+            "width": 0.27,
+            "height": 0.3
+          },
+          "image_alt": "기존 사건 현장의 워크스테이션 조사 영역",
+          "description": "카드 인증 약 2분 뒤 감사 로그에 AI-USB-17, ysj 계정 및 8.2GB 읽기 작업이 기록되어 있다.",
+          "evidence_ids": [
+            "ev_usb_case",
+            "ev_usb_log"
+          ],
+          "key_fact": "빈 케이스와 로그의 자산 번호가 일치한다. 읽기 작업량은 실제 외부 반출량과 구분해야 한다.",
+          "evidence": [
+            {
+              "id": "ev_usb_case",
+              "title": "빈 USB 보관 케이스"
+            },
+            {
+              "id": "ev_usb_log",
+              "title": "워크스테이션 USB 연결 기록"
+            }
+          ],
+          "image_source": "기존 CASE 001 현장 이미지의 관련 조사 영역"
+        },
+        {
+          "step": 5,
+          "time_label": "정확한 시각 미확인",
+          "time_kind": "unknown",
+          "title": "관리자 권한으로 보관함이 해제됐다",
+          "image_id": "scene-main-security-seal",
+          "image_path": "/static/assets/ai-lab-scene.png",
+          "image_crop": {
+            "x": 0.83,
+            "y": 0.67,
+            "width": 0.14,
+            "height": 0.23
+          },
+          "image_alt": "기존 사건 현장의 파손된 보안 봉인 조사 영역",
+          "description": "AI-USB-17 보관 슬롯의 봉인은 안쪽에서 잘렸고 열쇠 대신 내부 관리자 해제 기능이 사용됐다. ysj 계정에는 그 권한이 있었다.",
+          "evidence_ids": [
+            "ev_broken_seal",
+            "ev_usb_case"
+          ],
+          "key_fact": "관리자 해제 기능이 사용된 흔적과 관련 계정의 권한을 확인할 수 있다. 실제 해제 시각과 행동자는 이 증거만으로 확정되지 않는다.",
+          "evidence": [
+            {
+              "id": "ev_broken_seal",
+              "title": "파손된 보안 봉인"
+            },
+            {
+              "id": "ev_usb_case",
+              "title": "빈 USB 보관 케이스"
+            }
+          ],
+          "image_source": "기존 CASE 001 현장 이미지의 관련 조사 영역"
+        },
+        {
+          "step": 6,
+          "time_label": "정확한 시각 미확인",
+          "time_kind": "unknown",
+          "title": "사건 설정상 정비 일정이 조작됐다",
+          "image_id": "scene-main-altered-schedule",
+          "image_path": "/static/assets/ai-lab-scene.png",
+          "image_crop": {
+            "x": 0.755,
+            "y": 0.49,
+            "width": 0.2,
+            "height": 0.2
+          },
+          "image_alt": "기존 사건 현장의 수정된 정비 일정표 조사 영역",
+          "description": "게임에 설정된 실제 범행에서는 윤서진이 박민호에게 혐의를 돌리기 위해 정비 일정표의 표시를 수정했다.",
+          "evidence_ids": [
+            "ev_maintenance_note"
+          ],
+          "key_fact": "공개 증거가 보여주는 것은 일정표의 수정 흔적이다. 수정자의 신원과 목적은 사건의 비공개 설정이며 정확한 수정 시각은 확인되지 않았다.",
+          "evidence": [
+            {
+              "id": "ev_maintenance_note",
+              "title": "수정된 정비 일정표"
+            }
+          ],
+          "image_source": "기존 CASE 001 현장 이미지의 관련 조사 영역"
+        },
+        {
+          "step": 7,
+          "time_label": "확정된 결론",
+          "time_kind": "summary",
+          "title": "종합 추리와 사건의 진실",
+          "image_id": "scene-main-overview",
+          "image_path": "/static/assets/ai-lab-scene.png",
+          "image_crop": null,
+          "image_alt": "CASE 001 기존 연구실 현장 전체 이미지",
+          "description": "카드 인증, 계정 활동, 빈 보관 케이스, 관리자 해제 흔적과 수정된 일정표를 종합하면 윤서진 가설을 지지하는 정황이 형성된다. 게임에 설정된 실제 범인은 윤서진이다.",
+          "evidence_ids": [
+            "ev_usb_case",
+            "ev_usb_log",
+            "ev_access_log",
+            "ev_maintenance_note",
+            "ev_broken_seal"
+          ],
+          "key_fact": "개별 기록만으로 실제 행동자를 단정할 수 없다. 여러 증거를 종합한 추리와 게임의 정답을 구분하며 구체적인 자료 반출 동기는 확정하지 않는다.",
+          "evidence": [
+            {
+              "id": "ev_usb_case",
+              "title": "빈 USB 보관 케이스"
+            },
+            {
+              "id": "ev_usb_log",
+              "title": "워크스테이션 USB 연결 기록"
+            },
+            {
+              "id": "ev_access_log",
+              "title": "출입 카드 리더 기록"
+            },
+            {
+              "id": "ev_maintenance_note",
+              "title": "수정된 정비 일정표"
+            },
+            {
+              "id": "ev_broken_seal",
+              "title": "파손된 보안 봉인"
+            }
+          ],
+          "image_source": "기존 CASE 001 현장 전체 이미지"
+        }
+      ],
+      "culprit": {
+        "id": "yoon-seojin",
+        "name": "윤서진",
+        "role": "선임 AI 연구원"
+      },
+      "source": "server_private_case_data",
+      "deterministic": true
+    }
+  },
+  "judge_analysis": {
+    "summary": "제출한 증거와 보고서의 추론 과정을 비점수 방식으로 검토했습니다.",
+    "strengths": [
+      {
+        "feedback": "발견한 증거를 보고서의 근거 목록에 포함했습니다.",
+        "fact_ids": [],
+        "evidence_ids": [
+          "ev_usb_case",
+          "ev_usb_log",
+          "ev_access_log",
+          "ev_maintenance_note",
+          "ev_broken_seal"
+        ]
+      }
+    ],
+    "improvements": [
+      {
+        "feedback": "카드와 계정 기록만으로 사용자를 단정하는 것은 한계가 있으므로, 이 점을 명확히 강조하는 것이 좋습니다.",
+        "fact_ids": [
+          "access-log.assignment",
+          "usb-log.account"
+        ],
+        "evidence_ids": [
+          "ev_access_log",
+          "ev_usb_log"
+        ]
+      },
+      {
+        "feedback": "다른 용의자에 대한 가능성을 제시할 때, 그들의 증거와 연결성을 명시하는 것이 더 명확합니다.",
+        "fact_ids": [
+          "maintenance.overwritten-time",
+          "seal.cut-direction"
+        ],
+        "evidence_ids": [
+          "ev_maintenance_note",
+          "ev_broken_seal"
+        ]
+      }
+    ],
+    "reasoning_issues": [
+      {
+        "category": "unsupported_conclusion",
+        "report_excerpt": "윤서진을 가장 유력한 용의자로 판단합니다.",
+        "explanation": "카드와 계정 기록만으로 사용자를 단정하는 것은 증거의 한계를 넘어서는 결론입니다.",
+        "fact_ids": [
+          "access-log.assignment",
+          "usb-log.account"
+        ],
+        "evidence_ids": [
+          "ev_access_log",
+          "ev_usb_log"
+        ]
+      }
+    ],
+    "practice_advice": "다른 용의자에 대한 가능성을 고려할 때, 그들의 증거와 연결성을 명시하고, 사용자 단정을 피하는 것이 좋습니다. 기록과 진술의 불일치를 분석할 때, 시간 순서와 행동의 인과 관계를 명확히 해야 합니다.",
+    "provider": "local_qwen",
+    "model": "Qwen3-8B-Q4_K_M.gguf",
+    "mode": "generative",
+    "validation_status": "VALIDATED",
+    "unscored": true,
+    "logical_score": null,
+    "logical_status": "NOT_EVALUATED",
+    "attempted_provider": null,
+    "attempted_model": null,
+    "fallback_reason": null,
+    "latency_ms": 7218,
+    "usage_metadata": {
+      "completion_tokens": 539,
+      "prompt_tokens": 2627,
+      "total_tokens": 3166
+    },
+    "finish_reason": "stop",
+    "diagnostics": {
+      "parse_success": true,
+      "adapter_scale": 0.0,
+      "unscored": true,
+      "grounded_report_policy": "v2",
+      "removed_unreliable_issues": 0,
+      "injection_detected": false,
+      "strengths_source": "verified_report_structure",
+      "judge_quality_version": "v4",
+      "addressed_limitations": [],
+      "removed_duplicate_feedback": 0,
+      "removed_duplicate_practice_advice": 0,
+      "practice_advice_reviewed": true,
+      "judge_context_optimized": true,
+      "judge_prompt_budget": {
+        "before_tokens": 2635,
+        "after_tokens": 2462,
+        "pre_final_compaction_tokens": 2707,
+        "actual_input_tokens": 2462,
+        "input_budget": 3000,
+        "status": "WITHIN_BUDGET"
+      },
+      "release_judge": true,
+      "practice_advice_compacted": true
+    }
+  },
+  "before": {
+    "configured_provider": "local_qwen",
+    "provider": "local_qwen",
+    "model": "Qwen3-8B-Q4_K_M.gguf",
+    "mode": "shadow",
+    "ready": true,
+    "actual_model": true,
+    "unscored": true,
+    "fallback_reason": null,
+    "remote": {
+      "ready": true,
+      "actual_model": true,
+      "successful_real_calls": 1,
+      "adapter_scale": 0.0,
+      "unscored": true,
+      "endpoint": "local-only",
+      "grounded_report_policy": "v2",
+      "judge_quality_version": "v3",
+      "reviewed_calls": 1,
+      "removed_feedback_count": 0,
+      "judge_prompt_budget": 3000,
+      "judge_context_optimized": true
+    }
+  },
+  "after": {
+    "configured_provider": "local_qwen",
+    "provider": "local_qwen",
+    "model": "Qwen3-8B-Q4_K_M.gguf",
+    "mode": "shadow",
+    "ready": true,
+    "actual_model": true,
+    "unscored": true,
+    "fallback_reason": null,
+    "remote": {
+      "ready": true,
+      "actual_model": true,
+      "successful_real_calls": 2,
+      "adapter_scale": 0.0,
+      "unscored": true,
+      "endpoint": "local-only",
+      "grounded_report_policy": "v2",
+      "judge_quality_version": "v3",
+      "reviewed_calls": 2,
+      "removed_feedback_count": 0,
+      "judge_prompt_budget": 3000,
+      "judge_context_optimized": true
+    }
+  }
+}
