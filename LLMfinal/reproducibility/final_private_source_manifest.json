@@ -1,0 +1,812 @@
+{
+  "source_commit": "e38e66340f1e83d237b55eefe46aa050c1ec7491",
+  "tracked_private_files": 161,
+  "hash_basis": "Committed Git file bytes",
+  "files": [
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/compact_actor_v4_r4.py",
+      "bytes": 12742,
+      "sha256": "24fe567fe6d54880683b0f1d881a77582d61e2dd2b31414187c553da31e5291a"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/exact_memory_v3.py",
+      "bytes": 7294,
+      "sha256": "c47fb54eb0d38c78471a00132525163a2a068734229f1ad32749a28cef0945f5"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/final_runtime_recovery_v1.py",
+      "bytes": 4550,
+      "sha256": "a458de6b8d52dde399b8178d5bf3c5a8c2f1142b720782c9c707e0d529775b1a"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_actor_v3.py",
+      "bytes": 9819,
+      "sha256": "6ecc553d152af6b94bcb2cadd3b449efa63b43e38c7e571e24f1b86ddfa33940"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_quality_v3_r3.py",
+      "bytes": 6596,
+      "sha256": "5400309c317bdc7ced477542761ff27b58db54f9bcf4f96281c29384f78fdd58"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_style_v3_r4.py",
+      "bytes": 13854,
+      "sha256": "440d9c34a233c073bbb35a45b945c528eca1c8a1573e052dd98f857470e19805"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_v5_game_app.py",
+      "bytes": 3033,
+      "sha256": "086fbc2e4388324beaa36e2ca36e5fd8748afbf2140f5c6d776661882f9d7f6b"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/social_router_v3.py",
+      "bytes": 3277,
+      "sha256": "c30c2a232bf6a1f090f97ed06413fd896b98af288c661c3287c22e966de1b5ce"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4.py",
+      "bytes": 20672,
+      "sha256": "c6496cda7e54ec4d75a2ac05f3c6f4e7725b72005774ae354e76c60a16fe9940"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4_before_r1.py",
+      "bytes": 19825,
+      "sha256": "6d85d4b3d1873394afac8a203ee68181b9eb670604632c90bb4553b63cfc6228"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4_before_r2.py",
+      "bytes": 20680,
+      "sha256": "e26e66b7429806df907bc37fba31fa13c5371150796620fd0d065a568267c54d"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4_r3.py",
+      "bytes": 9419,
+      "sha256": "c8d5bcf49c1a4342250a304253f81c29eebbc2d6f3177b7d2811b3c7577e7caa"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_app.py",
+      "bytes": 2700,
+      "sha256": "ac9c8b55ba96196565567c976dcc2a1c165ec7e21fa2eff70d9cdf3dfbd801f7"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r2_app.py",
+      "bytes": 3117,
+      "sha256": "331a9093a7cfab2fda1dcb5c5ed205258c9c163668a825dfbfcc49950ac94e7c"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r3_app.py",
+      "bytes": 3785,
+      "sha256": "e9f5eef9250e2d2166d404862b7a676e6d1e5b1b2492bf4e401392ab756ae6cc"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r3_memory_app.py",
+      "bytes": 4414,
+      "sha256": "c83c61632b0aab713d3fa4a0377b94c84cd2b496b8b14eff5b4ad1bd269c767c"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_r4_app.py",
+      "bytes": 5147,
+      "sha256": "6db3f925a315ad8403e91880d8e0ff4c1f602b5d80c7e93b216975aa264f559f"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_compact_actor_game_app.py",
+      "bytes": 750,
+      "sha256": "648a35dfa2118224db0c11d660f944993fdeb37ee46c90c0e3b6fb7c1a23cb23"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_final_recovery_game_app.py",
+      "bytes": 797,
+      "sha256": "1be0888e0f63469719d400736d3c22ce6d02f8ea38405aa8e69d1c07e4eaf877"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_unified_game_app.py",
+      "bytes": 1096,
+      "sha256": "032458dadd02483979c9da55bb2a8b9890026c7ba40ff5454b3aadc5401d813c"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_unified_r3_game_app.py",
+      "bytes": 803,
+      "sha256": "85f3691532cda064308e0e0ef58f0846c979ae65f51b56d5dee435af914b2c6f"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/train_v3_fast.py",
+      "bytes": 11895,
+      "sha256": "f5e69fc18f11037063d6c03653b89093e02ea9a644a85f4087415d0a0c0b680f"
+    },
+    {
+      "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step106.py",
+      "bytes": 10275,
+      "sha256": "76965d7af7b330cd966790f7913dfa401f2a504e1519f64102f8fced73f4113e"
+    },
+    {
+      "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step108.py",
+      "bytes": 10275,
+      "sha256": "2b61b1015a55b12bfe823042c068ce27df5d0617d306d578ae3a653afe028310"
+    },
+    {
+      "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step123.py",
+      "bytes": 13158,
+      "sha256": "4fb15f192c9510a039a658770756c0e1b8fe42ce3c9636a05d9bacac67e6cd63"
+    },
+    {
+      "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step99.py",
+      "bytes": 10271,
+      "sha256": "1908614b3e6825ceb6f095b4de81c49c007c6cbe78eee9ede09e97dc5a5ea14c"
+    },
+    {
+      "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_v2_step157.py",
+      "bytes": 13162,
+      "sha256": "8d981235f03d66c0053d9d4b03bfe7318267c0befbc662be66a27b93a3b10d61"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v2/build_dataset.py",
+      "bytes": 12279,
+      "sha256": "92d3384e652c25b1e733ffeca6367017e5161ce5af86b1c935fcd5b277f91f39"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v2/evaluate_qwen3_8b_persona.py",
+      "bytes": 10539,
+      "sha256": "be61e2abf0c1118dd915daeda449b68ebaeea6071858bf7ddebbac4ef7665254"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v2/prepare_tokens.py",
+      "bytes": 8217,
+      "sha256": "e324cea5edb9542f1a57eb115080d7a9fb4c464082776a5626dcd93c1e16dd32"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v2/prepare_tokens_8b.py",
+      "bytes": 8218,
+      "sha256": "8991f09719d2676d9d2b6a968dd352794dff12861a1e6eb51da29f2024b1d208"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v2/train_qwen3_8b_persona.py",
+      "bytes": 13502,
+      "sha256": "9ad483a80b9e05a6afd069dbced0aa404f1566ccdf8ef1480ef04f381fe09c04"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/audit_candidates.py",
+      "bytes": 5212,
+      "sha256": "89a9a11865ee869335eed788a1346633fe57eb9d4352be0e8a0d09a12480efc0"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/build_corpus_plan.py",
+      "bytes": 3322,
+      "sha256": "ad3180e76096938ea33be209c65c2ec0c634926bbc38a0ab96db1c7fdaff5585"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/build_training_messages.py",
+      "bytes": 7553,
+      "sha256": "41e7a91c9fa5eebf346446df03498ef8fa5166cd2c9dcf0f66fb0e0f74b9de8d"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/corpus_dialogues_batch01.py",
+      "bytes": 9987,
+      "sha256": "9429acc57d1877b1d57498017b68f147e334b322810fe36df75e926142d791eb"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/generate_pilot.py",
+      "bytes": 8521,
+      "sha256": "65e43b1c196ebebce49ae074c4d6cf2ca60cea090cb571b7d7e7ca58ee1ac626"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/multiturn_candidates.py",
+      "bytes": 10985,
+      "sha256": "598a8638532eba42d0d56fb5d21de3a6adf7fa10b0f93b9c40fe96678fb3b6ec"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/persona_seed.py",
+      "bytes": 6852,
+      "sha256": "ccdb032841bb9ead35a504c3da80065a93f22221e2ed970194c687fd657ae54b"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/persona_seed_extended.py",
+      "bytes": 10134,
+      "sha256": "709b0e0a7336da6ccc2e39273a7dd5b956f1332d9440509c74a24cdcc4ceba89"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/prepare_split_v1.py",
+      "bytes": 6475,
+      "sha256": "31dd80f11ed14a56c55880b7a8f855f8b5babcc237187393fb3d1fa416688150"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/review_dialogues_v2.py",
+      "bytes": 6009,
+      "sha256": "23bb95ada62ec404faeb1566565a26eac44da14e0eada845a9cfc64156502b2a"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/scenario_candidates.py",
+      "bytes": 9450,
+      "sha256": "53be6196ae82c351c5e93ee8589a038a0d87ed4005857160597932d30e165bc2"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dynamic_persona_v8/evaluate_scale_r1.py",
+      "bytes": 9808,
+      "sha256": "2b1991602454cd767837e6af0974dfa940f3e2f7bdad33aa21a7d52058a439c6"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dynamic_persona_v8/evaluate_v8.py",
+      "bytes": 7007,
+      "sha256": "39e5cdc0b39e22f5ad9ca02d4205f116a07c9003ef5e3328ac24a1f06b87ab08"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/train_qwen3_8b_persona_v2.py",
+      "bytes": 14247,
+      "sha256": "1103469e70c287f6a6b4551423e9418cddbffc989748fdb0cd1345835e5767aa"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/train_qwen3_8b_persona_v2_r1.py",
+      "bytes": 16151,
+      "sha256": "6dce7a85131999ace3587fa51edc95b218f22086762c4dce1ae78a444e99f812"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_cctv_final.py",
+      "bytes": 11494,
+      "sha256": "41130a9e3b00039246d4778b862617927cdd75d1427035d204a26692113cf6d3"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_hybrid_final.py",
+      "bytes": 10903,
+      "sha256": "d9fe273cd1f5b37e3ea02b226b0f0aa7d666af73c5ba01fc41b203a247a136b4"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_hybrid_v1.py",
+      "bytes": 9398,
+      "sha256": "6b2b35f17c2592262be81390426144c05638c9a7db1b1bfb70050a3615c76fff"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_two_stage.py",
+      "bytes": 16484,
+      "sha256": "02378c74766e777730d1ef8749848c422c51095833daf0cc2388bb2dac0040d5"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_two_stage_r1.py",
+      "bytes": 21545,
+      "sha256": "e3458278d38f6406050e39add9915a8960321f40f357aa61111981cb1ea69818"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/adaptive_rag.py",
+      "bytes": 3448,
+      "sha256": "ba4a65fa7c2a49a5262e5b69417de29598de744bf9140095f0372cae737a672b"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/alibi_grounding.py",
+      "bytes": 6123,
+      "sha256": "27eebda58a1477bbfd8c6e24a5e50472ddc6662a0d72a1416eed44b62e3ca10d"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/augmented_suspect_prompt.py",
+      "bytes": 3915,
+      "sha256": "a11e1cf1e6d2c102a796c5cec0c8310b4fb86b964348912eb43ace5fa096b79d"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/dense_retriever.py",
+      "bytes": 5689,
+      "sha256": "61b98b3f35b79178d6e6d3a26052cb9b72838146e5d91c8e5e7a53cdb80543cd"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/deployment_ultimate_9zsjq97z/backup/final_release_game_app.py",
+      "bytes": 3951,
+      "sha256": "4c516bf358394e3aed7015824b9bd0671175e37115e49efa05ad5a976777b148"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/detective_visual_reply.py",
+      "bytes": 3073,
+      "sha256": "2918da948bab17ae7fc789ccbe5e12c5d9a1aeaa613ec54090efb83bccdec7e9"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/distinct_suspect_personas.py",
+      "bytes": 9263,
+      "sha256": "f734e9eef123795312c30b026eb861d3efcaba0fdc6bc8033f9783ea804e2f79"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/dynamic_persona_v8.py",
+      "bytes": 13578,
+      "sha256": "edccd592b26c6d42ae182c34bc15298a1e895a4076441c5217a067425a474030"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/enhanced_detective_game_app.py",
+      "bytes": 862,
+      "sha256": "e08143ad8e88c14aa1311f799d3c7c5aee4001bd096e76f636f14eec45192cb3"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/enhanced_detective_v2.py",
+      "bytes": 5287,
+      "sha256": "dafb898a59174267696ca855cbaff23627de275334d5b56cd5fc5dbbe1a173d0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_grounded_game_app.py",
+      "bytes": 1042,
+      "sha256": "c562417be3d294afd1f437440e10c645f0284f410126e72dfe7bcfab81b5f7e2"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_grounded_transport.py",
+      "bytes": 6344,
+      "sha256": "479e7676da8dd866ae28772b29631056e1320c4f4e8383b3a3f28c6d4dab6ddb"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_grounding_v2.py",
+      "bytes": 10609,
+      "sha256": "b410024bfe9e7d2f0bb1a4ddcce4a0eead14eb472f28115190d2e8c0306b2bf7"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_observation_validator.py",
+      "bytes": 2095,
+      "sha256": "e971d95ea5a27c3e25d224b389e0d4dfecea6a8789bf86b952b5ba6b19e0030d"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_ocr_transport.py",
+      "bytes": 3543,
+      "sha256": "0068d848bf8b8996d060470a7b0c7c783e9b4c199788559977e3090af1e10dd1"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_ocr_transport_backup_20261201_185826.py",
+      "bytes": 4029,
+      "sha256": "9fc1f7b19596f3f3346806e53759c63ebe71aefa5a96c0719a91542e7d5b3752"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_ocr_transport_v3.py",
+      "bytes": 3549,
+      "sha256": "28b5597266b9f7b919b17051f6e2d13fe4ede21197f3aaa1355cac1f9668880b"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_safe_fallback.py",
+      "bytes": 5281,
+      "sha256": "6074608198f57cad51a4391a8b2e2b3f650a810b3fb36d7e6f61b7a176b0c9b0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_browser_game_app.py",
+      "bytes": 1500,
+      "sha256": "1243016c3a67deaef732ab1b1a3e253bd05ccd27ad8e5c1096992f6b29163af3"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_explanation_game_app.py",
+      "bytes": 5202,
+      "sha256": "b8e18f133f977d4bd5c04a6a4ca16f70ccf062c5b42282f33def478023bcb3c0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_integrated_game_app.py",
+      "bytes": 3009,
+      "sha256": "17d3d9b4a21bbe6b3ce34c2e5817b90707210b352a75a533bdb50048d81e20a9"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_judge_quality_v4.py",
+      "bytes": 1479,
+      "sha256": "2e80787cf4ec65c5cf1e7f70b6addac8a32f9be917c3a00f086d7a9620e58623"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_persona_v7.py",
+      "bytes": 1323,
+      "sha256": "3f7d56725a075682e3788bd0ad3b9ad9f5ab80e146d1645c076ee2f7eb20f8ac"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_release_game_app.py",
+      "bytes": 3951,
+      "sha256": "4c516bf358394e3aed7015824b9bd0671175e37115e49efa05ad5a976777b148"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_roles_game_app.py",
+      "bytes": 13349,
+      "sha256": "0738db8121ead7787626e0adf9c2e76fcfdb9812f6b9d3a10a1e236c21dd3811"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_submission_game_app.py",
+      "bytes": 301,
+      "sha256": "1154be1bb3a7a516d086eb3977605c2fc1062ad3a5be6f9601cb6e617b1590df"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_submission_policy.py",
+      "bytes": 4249,
+      "sha256": "805f594511f99e9a67eef6dfffd3ebd605d3c4ae1e4f678c43ea511402efa9bc"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_suspect_game_app.py",
+      "bytes": 636,
+      "sha256": "b1683f480aaa181f9f4992d03e6ebea4371e99ab5d31768006fda801672c81a1"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/final_vlm_game_app.py",
+      "bytes": 1148,
+      "sha256": "4b8992fea2db2ff52be57557cb7c07c1a8d2aaa36b990cbcaa20ee1179581531"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/finetuned_suspect_transport.py",
+      "bytes": 6482,
+      "sha256": "a3559fedc5d06d2a711948254d39f288455afc715647e8925c863d0baffb4d0a"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend/app.js",
+      "bytes": 33705,
+      "sha256": "58d8ad63021bc9308dd4b62430066b0b2b123b7f2618adf15b2a3656ca347028"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend/index.html",
+      "bytes": 9986,
+      "sha256": "36af9788669c1ebe6bb440dc7a5e2af54ef87113b4f560eda3e1253fac811f1a"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend/styles.css",
+      "bytes": 18901,
+      "sha256": "84887be6555029a0249fcf9a63e0f6a3ce2518ce4a39473f42e6861f3891adb5"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend_final/app.js",
+      "bytes": 37088,
+      "sha256": "660f3526b460419b71780b475d26bca1eede6d61b83fc40ba8d8222b3c14d55c"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend_final/index.html",
+      "bytes": 10396,
+      "sha256": "dcf11a03c178b80d0ecaca38c751dd2cdab10b3127cfca88e60d86bc41fb62fb"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend_final/styles.css",
+      "bytes": 20450,
+      "sha256": "79ee97b9aad83b534e1754b6b78ceb8fc7b371068b7f29b75ee5d2c27df7ba52"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend_release/app.js",
+      "bytes": 43723,
+      "sha256": "547d4a0cee6caea51fcc03971c6c52fce0f6fddd46d9d9049e4a66c0469b75ae"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend_release/index.html",
+      "bytes": 11086,
+      "sha256": "8c01566321d6e9f8002e45b6937bcb358a13abd7c5a678dd2ac0fd1d0415435c"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend_release/styles.css",
+      "bytes": 21800,
+      "sha256": "207d753e8182a21d8e70779af0fd24f4a3507c005e92e592721712ff8da28672"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/grounded_judge_game_app.py",
+      "bytes": 942,
+      "sha256": "f2940175c9fa6b43989c58ef64e37f41c926f6593f6c2a929911b36a87657eec"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/grounded_judge_v2.py",
+      "bytes": 6526,
+      "sha256": "e8b742c7280e93271c12e238449013f6d9e32257c5a9683da8da841181e1d28f"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hanbyeol_final_game_app.py",
+      "bytes": 695,
+      "sha256": "1a17d67590eb188813a2e2d08fdafa825ebf5dc5515b3cf4e3a22313822d6846"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hanbyeol_policy_v3.py",
+      "bytes": 1796,
+      "sha256": "3518f9205dd21434735b22fe05c63b4be8568d93da1838c34e7a503c1402689b"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hanbyeol_quality_v5.py",
+      "bytes": 9209,
+      "sha256": "7ae0fd299b932a0504f0d53de00203ae36f2f9062a2c3233994d75a372c933eb"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hanbyeol_safe_game_app.py",
+      "bytes": 1987,
+      "sha256": "592b7d7a5d7ec330f47486229c0802331a6d65e74b48206c95018991e8967de2"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hanbyeol_safety_v4.py",
+      "bytes": 2591,
+      "sha256": "937f051a9300661737de976fb626cf2b0ebd99157f317c4a020decbb12fb79ec"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hanbyeol_support_v3.py",
+      "bytes": 7689,
+      "sha256": "aa52d5548257a2d91a72c9d2257b457fa8e9b6d10de8474612101812b9d92960"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hanbyeol_v3_game_app.py",
+      "bytes": 5828,
+      "sha256": "fc27268480b37a0a1fb7c57b9e66f47f9a0ac9cd8c5b186cd68d0bfc58b6276d"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hybrid_persona_final.py",
+      "bytes": 10264,
+      "sha256": "5aaa28116ce55085861717c045b42985ae555f833e469133869616ece6893596"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hybrid_persona_v1.py",
+      "bytes": 12016,
+      "sha256": "f982c5aa0f8acfb5cac5755c630ea4e580d10c923cc447cf4bfb56223449b684"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/hybrid_persona_v2.py",
+      "bytes": 16893,
+      "sha256": "0b17701b5d2a25fa8aaa5916ae951f5e2105f099b7335be878ed963b8e872edd"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/integrated_game_app.py",
+      "bytes": 2057,
+      "sha256": "b144e74cd6851caee543b3d7c46db2b62a3a99719136cd1f6457163857816e6f"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/integrated_game_app_backup_20261201_185826.py",
+      "bytes": 2041,
+      "sha256": "b2c2e032da77df949f65f0649a193c70685b5d7f5ed5e28b1bfdb89388097c5c"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/investigation_memory.py",
+      "bytes": 5985,
+      "sha256": "0394fdddb596ff4d2ce94fb42d37f176ba60a8c66b0ff42307dcc5b372fd32ff"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/investigation_memory_api.py",
+      "bytes": 4631,
+      "sha256": "100deeb5627e302ebb92f80d91fb3a186951260c84a63855787452247634f46c"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/judge_prompt_budget_v1.py",
+      "bytes": 6249,
+      "sha256": "3fa220df4185281e48ad6de9b9710c8dc84081e04faa6c86a5db0e7ed4479db4"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/judge_quality_v3.py",
+      "bytes": 7974,
+      "sha256": "884328f4bab5a7aebe24a90497b50d4fcc246f9f6a0e69da88b432e03a0e3613"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/memory_roles_game_app.py",
+      "bytes": 931,
+      "sha256": "8980356276c85d8f142d9cf1c48c25b57cafefc2e0037fafca182977094df7af"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/observation_validator.py",
+      "bytes": 2764,
+      "sha256": "dd2c7d382cd715bfe2367dc20aadfbf19c6cc84fb85797c567c5c04671396664"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/optimized_persona_game_app.py",
+      "bytes": 882,
+      "sha256": "cb5ef964e8b350a5c963fd3e58cbad7305dbe2db4f4bae17f24f6c2c01bb2344"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/optimized_suspect_personas.py",
+      "bytes": 7629,
+      "sha256": "c562b52e18297c97f3147a43ea5c1e0afeeac7e35867b8320019bef2a28d549b"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_actor_r1.py",
+      "bytes": 13844,
+      "sha256": "6a9c9a82d2ab642ddb52c1bfa815dd804441840190ddb19dba5b825cbd82acab"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_quality_v6.py",
+      "bytes": 7828,
+      "sha256": "1d0611fc0df0d1043ce41943f1d2cc866f485d8b8f63a4af29427d54e4e1fb98"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_roles_game_app.py",
+      "bytes": 888,
+      "sha256": "f4fb52320e50b9c9b2dd3b5325cbfd366a489eaf498bcbb746f7651c8ad005f7"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_v2_transport.py",
+      "bytes": 6866,
+      "sha256": "65c80eed83e9c0c1ead6a0661a1471ae7d1b220a4ea770f718c624c9f2f4c671"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_v4.py",
+      "bytes": 5030,
+      "sha256": "1d4737a90f0aa06cc75e1404de00989095e7602ee8d2489c0a4003d6c24407c6"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_v5.py",
+      "bytes": 10243,
+      "sha256": "46763fab5e342a1c98b5e759bec68362919fe267184a6bf98131a6d9e0eaffa0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_v5_game_app.py",
+      "bytes": 2746,
+      "sha256": "fab228e3d5bc77febbecb0a190ba62b0626f3e2370e577807e38c2f6b41f53a3"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_v5_improved_game_app.py",
+      "bytes": 807,
+      "sha256": "61897fd9feb7c00b0dbeb2d36f0e2db6247e219a3bbafae7144ff2f299aeb6d0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_validation_v2.py",
+      "bytes": 11561,
+      "sha256": "c69318ca624a75e88a75ec7e1e769f5194f1e9c7fb012cc221fa1b668fb1bbdb"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/prompt_budget_v1.py",
+      "bytes": 9321,
+      "sha256": "08abc676635785fc1c41f62769bbb40babd9e61453610e08999bb253399d08ff"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/prompt_budget_v2.py",
+      "bytes": 4640,
+      "sha256": "277db539ef880e6755e8119f7be1f54febb83ef458188405e423cce61b220d09"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/public_judge_feedback.py",
+      "bytes": 5952,
+      "sha256": "8008d141d036cd546640a06f0a6ed343e0733503b74e71acaa49ba3ac759dcc6"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/public_judge_game_app.py",
+      "bytes": 594,
+      "sha256": "7724c4c184abbcb4321d257c13827468c077d2702e9b6a1f16c2f59ef3f228cc"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport.py",
+      "bytes": 6359,
+      "sha256": "e1af4b825257d026329e6cdd5d0bf88ec675995654584c198af2f5e18bc7ce4c"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_backup_20261201_182348.py",
+      "bytes": 5785,
+      "sha256": "2d69f39cbce2a6805d3c71532efa081ce43bdeda5ac551a0efbf752ca95f7bed"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_backup_20261201_185826.py",
+      "bytes": 5852,
+      "sha256": "3b81bf25c6b5c6acc9784db54e65b29609b0fe3f85a8b58a9baadf973d3f823b"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_recovery_v1.py",
+      "bytes": 6406,
+      "sha256": "fd7951a61f9bf992b31e0f9d71c7f3bc35aa12b3cb9840299d10aecea383d25f"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_v3.py",
+      "bytes": 6362,
+      "sha256": "c765f14dbb9e194694cdc2c319013876884af2c7a221ada69eecacc53eb93299"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker.py",
+      "bytes": 5946,
+      "sha256": "7c47f2d66c51d849dbd40fd604dea16afd166aadf8c364c0f36f871ee49bc5c0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_backup_20261201_182006.py",
+      "bytes": 5628,
+      "sha256": "8529be2de8e87687d961da17043f78d37d00bfc46fa940c8251ba4631f9f9d38"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_ocr_v2.py",
+      "bytes": 5949,
+      "sha256": "985692f96fc4f62201bb95444be3fe5cfb3bece15e2ccc679997ec000cdda5a3"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_ocr_v2_headroom6000_zzwn66v_.py",
+      "bytes": 5949,
+      "sha256": "a490e3ab369f022696b5218cee7ec22f8fda4f694329609913af6921b0510102"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v3.py",
+      "bytes": 6011,
+      "sha256": "c9147b23785b517bfc619f26b2981bc8255e06f0c0a32f6178bb4e784990e75f"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v3_headroom6000_mkyhg369.py",
+      "bytes": 6011,
+      "sha256": "878d185cbba9fb27049bc013a5889ad2139f22ef24e457c18aafec6baf8e93ce"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v4.py",
+      "bytes": 6391,
+      "sha256": "eea89ceed72b824d38fbe1c45ab109e0d270c87306b07d3ef964866d9e2d952f"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py",
+      "bytes": 6391,
+      "sha256": "d491f8feb409c0cc455af390018722dc963066f0d92c622ee49e124d3c834e39"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/rag_benchmark_ut974MBF/benchmark.py",
+      "bytes": 10233,
+      "sha256": "f0641ce6e5e678445f456baf4ea301fe6a6aa7af61cd0391b0c35b7c215f9fff"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/rag_new_eval_b84FtGz5/evaluate.py",
+      "bytes": 10076,
+      "sha256": "3c7bca98ec6b6c8bcd9e01f49329b82fae8c6b167812b32ab5b9e33b2b1bd74b"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/release_game_app.py",
+      "bytes": 2408,
+      "sha256": "03cd0755944b4b330db18953bf3820d3098f2903412a16255894672c9131d4cf"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/report_security_v2.py",
+      "bytes": 6690,
+      "sha256": "851d140f0ee5d87013e67a1034d2af67f9163d7939138de237525e08e072fb08"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/scene_final_game_app.py",
+      "bytes": 1221,
+      "sha256": "1c8df8d5a1a4cb4d100af2714996a8dba0e85a0291b4a8a3b7af39fa75225734"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/scene_observation_api.py",
+      "bytes": 3613,
+      "sha256": "caf791db95454501273789b31ad831c82458b348f7199b5d76c87926c45d6a37"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/scene_observation_api_backup_20261201_183341.py",
+      "bytes": 3410,
+      "sha256": "58ea0e8402333ade5ade707067fe51f28c5a626f5824134847e99b17417e5ed0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/scene_quality_validator_v4.py",
+      "bytes": 3207,
+      "sha256": "0949bcd6a431e5671036a16cc4408d696ec8ba346c4811c93072b0f79428cf80"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/scene_v4_transport.py",
+      "bytes": 4303,
+      "sha256": "e8b24b29c84c2b70d15202449aea5557ba12ab7240aa760a1757a0821f45a34f"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/secure_report_game_app.py",
+      "bytes": 463,
+      "sha256": "c07d9bb1c694beecd2e12f19693e2f66877c70f8f72a312923bb405ad8f0b4b2"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/secured_roles_game_app.py",
+      "bytes": 278,
+      "sha256": "10f0452f6cf554a60bcc3db015b616fdfc8121948219e10305e333f723ced120"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/story_v2_game_app.py",
+      "bytes": 5726,
+      "sha256": "8ea4c913e156f44a5d946325bcda21898d3d39bb94c6f151ef9469f79b83ca1a"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/suspect_knowledge_boundary.py",
+      "bytes": 7062,
+      "sha256": "ddfad987cdffcddeca23e342698106af5775ba784b5311f07eea64bb32dfab81"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/suspect_memory_improvement.py",
+      "bytes": 5312,
+      "sha256": "0dd1dacbdf31bafaa4a458cee960bf4d9fe912d72b591a3199ed3f830dbb4dfc"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/ultimate_release_game_app.py",
+      "bytes": 1280,
+      "sha256": "0b249b553a8fd4ad87b968458ee367204c808036255f2ebadb20dd4d5de92e27"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/usb_grounding_v3.py",
+      "bytes": 2928,
+      "sha256": "25054db21d9d2297d5a3407bf061d1e4aa1e4612da5653df8c7c4c32a87049ed"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/validated_persona_v5.py",
+      "bytes": 7457,
+      "sha256": "d174a2c9c98cf6fa3845280472018c27fe248d3091a36d20400f9e8bfbdd0a67"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/verdict_security.py",
+      "bytes": 4169,
+      "sha256": "7c7ef2b6b8e1d11e40bacd886158a7e68f8278b4e7dee34a90885b788e652f82"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/vision_roles_game_app.py",
+      "bytes": 793,
+      "sha256": "5e1addaeedc4c22fc7912c2a9dc61a10e49e71b83333e76cd7905b154eccda1c"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/visual_detective_game_app.py",
+      "bytes": 868,
+      "sha256": "f3f56ba2ad88a3a84b31401f989e5824964ab7dc13bdc79d61bd83c538489f39"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/visual_observation_retriever.py",
+      "bytes": 5668,
+      "sha256": "342c5f0ce174104bbdfde22156f7201c835afb8b1b4d51db8426850b3d78c924"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/vlm_test_app.py",
+      "bytes": 494,
+      "sha256": "6f6adb378d56ec39d7ebe5a1943b237d91d3ab5a777293aff604a746009e5e81"
+    }
+  ]
+}
