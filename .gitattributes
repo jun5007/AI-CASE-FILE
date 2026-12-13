@@ -1,2 +1,11 @@
 LLMfinal/datasets/v1_reviewed/** -text
 LLMfinal/datasets/v2_reviewed/** -text
+LLMfinal/models/**/*.safetensors filter=lfs diff=lfs merge=lfs -text
+LLMfinal/models/**/*.gguf filter=lfs diff=lfs merge=lfs -text
+LLMfinal/datasets/v1_tokenized/** -text
+LLMfinal/datasets/v2_tokenized/** -text
+LLMfinal/datasets/v3_tokenized/** -text
+LLMfinal/models/**/adapter_config.json -text
+LLMfinal/reproducibility/verified_originals/** -text
+LLMfinal/reproducibility/fast_sampling_map.json -text
+LLMfinal/reproducibility/original_example_ids.json -text

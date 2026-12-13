@@ -1,0 +1,47 @@
+{
+  "model": "private/models/Qwen3-8B-b968826d9c46dd6066d109eabc6255188de91218",
+  "template_sha256": "1907918feb7afcf18fac8db1a419985b4773ac434e353cfae91b1949dcbf592b",
+  "source_sha256": {
+    "train": "f75ad5ad30bcd039dc5b781bde555dd637097d1e23aadc7e3133eab115ba49ee",
+    "dev": "e167c9286095a1232286c00bc5e01f2c91a06359b31278322490efd356208538"
+  },
+  "max_sequence_length": 1024,
+  "assistant_only_loss": true,
+  "truncation_applied": false,
+  "mask_failures": 0,
+  "splits": {
+    "train": {
+      "examples": 159,
+      "persona_and_turn_counts": {
+        "analytical": 53,
+        "assistant_turns": 183,
+        "practical": 53,
+        "observant": 53
+      },
+      "min_tokens": 417,
+      "mean_tokens": 468.811,
+      "max_tokens": 639,
+      "total_tokens": 74541,
+      "supervised_tokens": 4877,
+      "supervised_ratio": 0.065427,
+      "sha256": "7d95e586d11bf7ee246c0914a5565252979396af6496e47760444fa75695624b"
+    },
+    "dev": {
+      "examples": 27,
+      "persona_and_turn_counts": {
+        "analytical": 9,
+        "assistant_turns": 39,
+        "practical": 9,
+        "observant": 9
+      },
+      "min_tokens": 425,
+      "mean_tokens": 494.704,
+      "max_tokens": 567,
+      "total_tokens": 13357,
+      "supervised_tokens": 955,
+      "supervised_ratio": 0.071498,
+      "sha256": "aa3e9ad4d6a2a0a21b683aa8370831b7bb97f85950bd48d1eb0b1e07ac1fba4b"
+    }
+  },
+  "training_authorized": false
+}

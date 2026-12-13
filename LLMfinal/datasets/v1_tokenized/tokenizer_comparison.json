@@ -1,0 +1,23 @@
+{
+  "train": {
+    "rows": 96,
+    "identical_input_ids": 96,
+    "identical_labels": 96,
+    "qwen3_8b_max_tokens": 369,
+    "qwen3_8b_supervised_tokens": 3011
+  },
+  "dev": {
+    "rows": 24,
+    "identical_input_ids": 24,
+    "identical_labels": 24,
+    "qwen3_8b_max_tokens": 367,
+    "qwen3_8b_supervised_tokens": 760
+  },
+  "test": {
+    "rows": 24,
+    "identical_input_ids": 24,
+    "identical_labels": 24,
+    "qwen3_8b_max_tokens": 371,
+    "qwen3_8b_supervised_tokens": 757
+  }
+}
