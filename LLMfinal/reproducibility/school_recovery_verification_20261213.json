@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-13",
+  "verification_source": "User-provided school server terminal output; not rerun by GitHub connector",
+  "tokenization": {
+    "status": "BYTE_EXACT_WITH_HISTORICAL_ID_MAP",
+    "original_script_recovered": false,
+    "original_id_generation_rule_recovered": false,
+    "id_map_required_for_exact_reproduction": true,
+    "id_map_uploaded": false,
+    "max_sequence_length": 384,
+    "model": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "train": {
+      "records": 1000,
+      "sha256": "eed2612806df211f250822fac8489715ec371993f02d7dda9b2cf792150be63d"
+    },
+    "dev": {
+      "records": 200,
+      "sha256": "5b1d923a976cbe4297dfde3b516b920ff32769620a7465390905a12a3c731683"
+    }
+  },
+  "archives": [
+    {
+      "filename": "01_training_artifacts.tar.gz",
+      "sha256": "0482928d34603b096df311c4c539268992406943bb909889cde369fd96cddcce",
+      "laptop_hash_check": "PASS",
+      "archive_uploaded": false
+    },
+    {
+      "filename": "02_source_code.tar.gz",
+      "sha256": "16dd5d418510d5a274d325a302593de9630c01640fee429d71cb9e88c7d50fab",
+      "laptop_hash_check": "PASS",
+      "archive_uploaded": false
+    },
+    {
+      "filename": "03_research_evidence_filtered.tar.gz",
+      "sha256": "d104d8aab360cf25fb32280329923209ece94bf2c7352bcdcef28be83920210a",
+      "laptop_hash_check": "PASS",
+      "archive_uploaded": false
+    },
+    {
+      "filename": "04_environment.tar.gz",
+      "sha256": "094ea22d4b8b112cb4a50caab7de51cb3c4f762c2629e62a7dcc260d9f75d818",
+      "laptop_hash_check": "PASS",
+      "archive_uploaded": false
+    }
+  ],
+  "runtime": {
+    "base_model_inference": "PASS",
+    "elapsed_seconds": 0.39,
+    "final_game_revision": "V4-R4-Final-Recovery-V1",
+    "final_game_http": 200,
+    "embedding_health_http": 200,
+    "mixed_adapter_inference_verified": false,
+    "vlm_inference_verified": false,
+    "full_integration_verified": false
+  },
+  "remaining": [
+    "Recover raw AI Hub preprocessing",
+    "Obtain historical ID mapping file",
+    "Review data and model redistribution rights",
+    "Compare archives against repository and upload eligible missing files",
+    "Run integration and test suite"
+  ]
+}
