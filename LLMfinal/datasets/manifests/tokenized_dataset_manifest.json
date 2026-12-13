@@ -1,0 +1,75 @@
+[
+  {
+    "path": "datasets/v1_tokenized/dev.jsonl",
+    "original_server_path": "private/persona_sft_v2/tokenized_8b_v1/dev.jsonl",
+    "sha256": "996b2c2d8515bac3945319786fd2ba64dbee458c0a1e644ad4e4e59ea15bdf5a",
+    "bytes": 120122,
+    "rows": 24
+  },
+  {
+    "path": "datasets/v1_tokenized/manifest.json",
+    "original_server_path": "private/persona_sft_v2/tokenized_8b_v1/manifest.json",
+    "sha256": "30596a1c97892332cbe48db748171e4d989771cb961db6b7cbeaad1638b868a8",
+    "bytes": 1281
+  },
+  {
+    "path": "datasets/v1_tokenized/test.jsonl",
+    "original_server_path": "private/persona_sft_v2/tokenized_8b_v1/test.jsonl",
+    "sha256": "7eb44c7bb3059a7e57d22352a0481c0dae6c97a8007119c623b79cf908cdbecc",
+    "bytes": 120996,
+    "rows": 24
+  },
+  {
+    "path": "datasets/v1_tokenized/tokenizer_comparison.json",
+    "original_server_path": "private/persona_sft_v2/tokenized_8b_v1/tokenizer_comparison.json",
+    "sha256": "a993d7a18f78aaedcd831a029adaa8e45144fadf26373feaca1edf92d1013e96",
+    "bytes": 489
+  },
+  {
+    "path": "datasets/v1_tokenized/train.jsonl",
+    "original_server_path": "private/persona_sft_v2/tokenized_8b_v1/train.jsonl",
+    "sha256": "3cecc639aab5c611036e606eb67353a2e94032d6555b63bd7ca63203b597c2b4",
+    "bytes": 478719,
+    "rows": 96
+  },
+  {
+    "path": "datasets/v2_tokenized/dev.jsonl",
+    "original_server_path": "private/persona_sft_v3/tokenized_pilot_v2/dev.jsonl",
+    "sha256": "aa3e9ad4d6a2a0a21b683aa8370831b7bb97f85950bd48d1eb0b1e07ac1fba4b",
+    "bytes": 214906,
+    "rows": 27
+  },
+  {
+    "path": "datasets/v2_tokenized/manifest.json",
+    "original_server_path": "private/persona_sft_v3/tokenized_pilot_v2/manifest.json",
+    "sha256": "4f9b2dcd6e0dd95eac37ea4d3b035c49fdff6fa446c24d87d3ff967e6e1c2687",
+    "bytes": 1426
+  },
+  {
+    "path": "datasets/v2_tokenized/train.jsonl",
+    "original_server_path": "private/persona_sft_v3/tokenized_pilot_v2/train.jsonl",
+    "sha256": "7d95e586d11bf7ee246c0914a5565252979396af6496e47760444fa75695624b",
+    "bytes": 1203939,
+    "rows": 159
+  },
+  {
+    "path": "datasets/v3_tokenized/dev.jsonl",
+    "original_server_path": "private/corpus_expansion_v3/tokenized_korean_fast_384_r1/dev.jsonl",
+    "sha256": "5b1d923a976cbe4297dfde3b516b920ff32769620a7465390905a12a3c731683",
+    "bytes": 860946,
+    "rows": 200
+  },
+  {
+    "path": "datasets/v3_tokenized/manifest.json",
+    "original_server_path": "private/corpus_expansion_v3/tokenized_korean_fast_384_r1/manifest.json",
+    "sha256": "e89cb4d3657ce4a374eb54c06ecf5d26a959a7f41b77c7af7f37bf0dc0587daf",
+    "bytes": 846
+  },
+  {
+    "path": "datasets/v3_tokenized/train.jsonl",
+    "original_server_path": "private/corpus_expansion_v3/tokenized_korean_fast_384_r1/train.jsonl",
+    "sha256": "eed2612806df211f250822fac8489715ec371993f02d7dda9b2cf792150be63d",
+    "bytes": 4218273,
+    "rows": 1000
+  }
+]

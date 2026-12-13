@@ -1,0 +1,58 @@
+﻿{
+  "verification_date": "2026-12-13",
+  "environment": {
+    "platform": "Windows laptop",
+    "python": "3.13.5",
+    "transformers": "5.22.1",
+    "school_server_required": false
+  },
+  "raw_zip_sha256": "838ffb93edabff8497745fdbbd08615015e8e6e7f2c391cf2db8922e302e1581",
+  "raw_zip_verified": true,
+  "results": [
+    {
+      "file": "processed/full_train.jsonl",
+      "rows": 50902,
+      "sha256": "446dd3439402fcf9e2dc8629bc53e335a254dc3def78d92207e861a3792deb94",
+      "exact_match": true
+    },
+    {
+      "file": "processed/full_dev.jsonl",
+      "rows": 6390,
+      "sha256": "b1d2d9c672039d776f21a6ce428bc45819e6ed8bc2f72fa8536a4810b22c03ee",
+      "exact_match": true
+    },
+    {
+      "file": "processed/fast_train.jsonl",
+      "rows": 1000,
+      "sha256": "63c322d3008890ff12899b1683e1ce72592d9378c680d7d97b4b9bf7f0f24816",
+      "exact_match": true
+    },
+    {
+      "file": "processed/fast_dev.jsonl",
+      "rows": 200,
+      "sha256": "8d6f51f2dd72ed325019080f272595bb84328a7659f89b3489fa577f10064c54",
+      "exact_match": true
+    },
+    {
+      "file": "tokenized/train.jsonl",
+      "rows": 1000,
+      "sha256": "eed2612806df211f250822fac8489715ec371993f02d7dda9b2cf792150be63d",
+      "exact_match": true
+    },
+    {
+      "file": "tokenized/dev.jsonl",
+      "rows": 200,
+      "sha256": "5b1d923a976cbe4297dfde3b516b920ff32769620a7465390905a12a3c731683",
+      "exact_match": true
+    }
+  ],
+  "verified_files": 6,
+  "expected_files": 6,
+  "status": "PASS",
+  "limitations": [
+    "Historical sampling and example ID maps are required.",
+    "Original random sampling algorithm was not recovered.",
+    "This test verifies dataset reproduction, not model retraining.",
+    "Independent final game runtime verification remains pending."
+  ]
+}
