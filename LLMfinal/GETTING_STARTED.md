@@ -1,3 +1,50 @@
+# 시작하기 — AI CASE FILE 최종 제출본
+
+2026-12-14 기준. 최신 제출 자료는 `LLMfinal/`을 기준으로 검토한다.
+[전체 제출 안내](README.md) · [최종 발표자료](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [학습 재현 가이드](training/TRAINING_REPRODUCTION.md)
+
+## 1. 무엇을 먼저 확인할까?
+
+- 게임 소스: `source/`, 최종 런타임: `private/`
+- 실제 학습 데이터: `datasets/`, V1/V2/V3 학습 모델: `models/` (Git LFS)
+- 실험 원본 증빙: `research/verified_originals/`
+- 최신 발표자료: 49장 고화질 및 경량본
+
+AI Hub 원본 ZIP 및 전처리된 대화 원문은 포함하지 않는다. V3 토큰화 데이터와 매핑의 공유 허가는 별도 확인이 필요하다. 이미 학습한 모델로 게임을 실행할 때는 이 외부 학습 데이터가 필요하지 않다.
+
+## 2. 최종 게임 실행 (Linux GPU)
+
+원래 실험 환경: Ubuntu 24.04.3, Python 3.12.3, RTX 4070 12GB. CUDA Toolkit, CMake, C++ 컴파일러, Git LFS, curl, ss 등 시스템 도구가 필요하다. 새 실행 폴더와 모델 다운로드를 위한 충분한 저장 공간이 필요하다. 비공개 저장소 열람 권한도 필요하다.
+
+```bash
+git clone https://github.com/jun5007/AI-CASE-FILE.git
+cd AI-CASE-FILE
+git lfs pull
+cd LLMfinal
+export RUNTIME="$HOME/AI_CASE_FILE_RUNTIME"
+python3.12 reproducibility/prepare_runtime.py --runtime-root "$RUNTIME"
+bash reproducibility/setup_linux_runtime.sh "$RUNTIME"
+bash reproducibility/launch_final_game.sh "$RUNTIME"
+```
+
+브라우저에서 http://127.0.0.1:8785 접속. Ctrl+C로 종료.
+기존 연구 폴더를 덮어쓰지 않는다. GPU 재학습은 게임 실행의 전제 조건이 아니다.
+
+위 설치·실행 경로는 재현용으로 구성했으나 독립 Linux GPU 환경에서 전체 실행을 검증하지 않았다. 시작 실패 시 실행 폴더의 `runtime_logs/`를 확인한다.
+
+## 3. 최신 검증 결과
+
+- 2026-12-13 학교 서버: source/tests pytest 434개 통과 (40.68초)
+- 실제 LLM 응답, VLM 증거 이미지 5개 실행, 임베딩, Judge 검증
+- Windows: 독립 실행 폴더 준비 및 어댑터 배치, V3 데이터 복원 SHA-256 6/6 일치
+- 신규 Linux 설치·전체 GPU 게임 실행 및 GPU 재학습은 미검증
+
+[실제 학교 서버 검증 증빙](research/verified_originals/final_runtime/) 참고. 과거 복원 사본의 실패 수치와 학교 서버 최신 결과는 서로 다른 환경 및 검사 범위이며, 동일 테스트의 재실행 결과로 해석하지 않는다.
+
+## 4. 이전 시작 가이드 (역사적 기록)
+
+아래는 12월 11~12일 복원 과정의 기록이다. 당시 누락 상태 및 실패 결과는 최신 제출 자료의 상태를 나타내지 않는다. 규칙 기반 MVP와 최종 V4 게임을 구분한다.
+
 # 시작하기 — 검토용 소스
 
 이 저장소는 현재 **비공개 연구 검토본**이다. 자체 제작 사건 JSON 5개와 원본 이미지 5개는 등록되어 있으나, 토큰화 데이터·V3 가공 데이터·모델 가중치 및 일부 검증 리소스가 누락되어 완성된 게임을 즉시 실행할 수 있는 배포본이 아니다.
