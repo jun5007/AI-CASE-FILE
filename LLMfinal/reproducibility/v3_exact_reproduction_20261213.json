@@ -1,0 +1,60 @@
+{
+  "verified_date": "2026-12-13",
+  "evidence": "User-executed local PowerShell and school SSH reconstruction outputs",
+  "status": "PASS_WITH_HISTORICAL_MAPPING_FILES",
+  "source": {
+    "name": "AIHUB_PERSONA_044",
+    "official_url": "https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71302",
+    "sha256": "838ffb93edabff8497745fdbbd08615015e8e6e7f2c391cf2db8922e302e1581",
+    "bytes": 108720319
+  },
+  "preprocessing": {
+    "raw_train_dialogues": 25572,
+    "raw_dev_dialogues": 3196,
+    "accepted_train_dialogues": 25451,
+    "accepted_dev_dialogues": 3195,
+    "minimum_rating": 4,
+    "sequences_per_dialogue": 2,
+    "line_ending": "CRLF",
+    "encoding": "UTF-8 without BOM",
+    "full_train": {
+      "records": 50902,
+      "sha256": "446dd3439402fcf9e2dc8629bc53e335a254dc3def78d92207e861a3792deb94"
+    },
+    "full_dev": {
+      "records": 6390,
+      "sha256": "b1d2d9c672039d776f21a6ce428bc45819e6ed8bc2f72fa8536a4810b22c03ee"
+    },
+    "fast_train": {
+      "records": 1000,
+      "sha256": "63c322d3008890ff12899b1683e1ce72592d9378c680d7d97b4b9bf7f0f24816"
+    },
+    "fast_dev": {
+      "records": 200,
+      "sha256": "8d6f51f2dd72ed325019080f272595bb84328a7659f89b3489fa577f10064c54"
+    },
+    "sha256_matches": "4/4"
+  },
+  "tokenization": {
+    "max_sequence_length": 384,
+    "assistant_only_loss": true,
+    "line_ending": "LF",
+    "train": {
+      "records": 1000,
+      "sha256": "eed2612806df211f250822fac8489715ec371993f02d7dda9b2cf792150be63d"
+    },
+    "dev": {
+      "records": 200,
+      "sha256": "5b1d923a976cbe4297dfde3b516b920ff32769620a7465390905a12a3c731683"
+    },
+    "sha256_matches": "2/2"
+  },
+  "limitations": [
+    "Original preprocessing and tokenization source scripts were reconstructed, not recovered verbatim.",
+    "Original random sampling algorithm and original example ID generation algorithm remain unknown.",
+    "Exact reproduction requires fast_sampling_map.json and original_example_ids.json, derived from historical datasets; these mapping files have not yet been uploaded.",
+    "GitHub copies preserve the tested processing logic with formatting edits; the connector has not executed these copies.",
+    "No fresh end-to-end model retraining or bitwise reproduction of model weights was performed.",
+    "Third-party data redistribution and privacy review are pending."
+  ]
+}
