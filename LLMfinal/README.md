@@ -1,4 +1,4 @@
-# AI CASE FILE — LLM 기말 프로젝트
+﻿# AI CASE FILE — LLM 기말 프로젝트
 
 LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트.
 
@@ -9,7 +9,8 @@ LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트.
 
 ## 1. 주요 제출 자료
 
-- [발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)
+- [고화질 최종 발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation.pptx)
+- [경량 발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)
 - [연구보고서 PDF](docs/report/AI_CASE_FILE_Final_Report.pdf)
 - [연구보고서 Word](docs/report/AI_CASE_FILE_Final_Report.docx)
 - [게임 소스코드](source/)
@@ -211,4 +212,5 @@ Multi-LoRA 혼합 비율의 최적성은 입증하지 않았다.
 기존 보고서 및 일부 하위 문서에는 이전 개발 단계의
 미확보 상태와 역사적 실험 결과가 기록되어 있다.
 현재 제출 파일의 상태는 이 문서와 최신 해시 매니페스트를 기준으로 한다.
+
 
