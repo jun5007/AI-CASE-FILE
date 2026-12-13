@@ -142,6 +142,24 @@ wait_ready() {
     return 1
 }
 
+
+echo "===== LLAMA.CPP OPTION COMPATIBILITY ====="
+
+LLAMA_HELP="$("$LLAMA" --help 2>&1)"
+
+LORA_HELP="$(printf '%s\\n' "$LLAMA_HELP" | grep -m 1 -- '--lora-scaled' || true)"
+
+echo "$LORA_HELP"
+
+if [[ "$LORA_HELP" == *FNAME*SCALE* && "$LORA_HELP" != *:* ]]; then
+    LORA_ARGS=(--lora-scaled "$V1" 0.0 --lora-scaled "$V2" 0.0 --lora-scaled "$V3" 0.0)
+elif [[ "$LORA_HELP" == *:* ]]; then
+    LORA_ARGS=(--lora-scaled "$V1:0.0" --lora-scaled "$V2:0.0" --lora-scaled "$V3:0.0")
+else
+    echo "Unsupported or unrecognized LoRA option syntax."
+    exit 1
+fi
+
 echo "===== START LLM SERVER ====="
 
 "$LLAMA" \
@@ -153,9 +171,7 @@ echo "===== START LLM SERVER ====="
     --n-gpu-layers 99 \
     --threads 4 \
     --api-key-file "$LLM_KEY" \
-    --lora-scaled "$V1" 0.0 \
-    --lora-scaled "$V2" 0.0 \
-    --lora-scaled "$V3" 0.0 \
+    "${LORA_ARGS[@]}" \
     >"$LOG/llm.log" 2>&1 &
 
 LLM_PID=$!

@@ -1,5 +1,19 @@
 # 데이터 다운로드 및 재현 안내
 
+## Current submission status (2026-12-13)
+
+- V1/V2 reviewed datasets: included, 330 records.
+- V1/V2 tokenized datasets: included.
+- V3 raw, processed and tokenized data: preserved locally.
+- V3 independent Windows reproduction: 6/6 SHA256 matches.
+- V3 sampling and example ID maps: sharing permission pending.
+- See [current submission guide](../README.md).
+
+> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
+
+
 ## 1. 제출 데이터와 외부 데이터
 
 | 데이터 | 확보 방법 | 연구 사용 범위 |

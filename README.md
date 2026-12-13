@@ -1,101 +1,26 @@
-# AI CASE FILE
+﻿# AI CASE FILE
 
-> **LLM 과목 기말 제출 폴더: [LLMfinal/](LLMfinal/)** (대소문자 포함 교수님 지정 이름). 기존 루트 자료는 보존하며 기말 제출용 추가 자료는 `LLMfinal/` 기준으로 관리한다. 현재 비공개이며 데이터 및 전체 재현 미완료 사항은 제출 폴더에 명시한다.
+LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트.
 
-LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트
+## LLM 기말 제출
 
-> **비공개 검토용 — 공개 및 실행 재현 승인 전.** 2026-12-09 백업 리비전 `V4-R4-Final-Recovery-V1` 기준. 실제 소스와 보존된 실험 로그에서 확인한 결과를 정리했다. 모델 가중치·원본 학습 데이터·사건 정답·원본 이미지·비공개 응답 및 환경 설정은 이 검토 저장소에 포함하지 않는다. 전체 게임 실행은 검증되지 않았다.
+**[LLMfinal — 최종 제출 자료 및 실행 안내](LLMfinal/README.md)**
 
-## 최종 연구개발 보고서
+교수님 지정 제출 폴더명은 LLMfinal이다.
+최신 코드, 학습 데이터, 학습 모델, 연구 증빙 및
+실행 재현 안내는 LLMfinal을 기준으로 확인한다.
 
-[PDF 보고서 (14쪽)](docs/report/AI_CASE_FILE_Final_Report.pdf) · [Word 원본](docs/report/AI_CASE_FILE_Final_Report.docx) · [보고서 작성 및 재현 안내](docs/report/README.md)
+- [발표자료](LLMfinal/presentation/)
+- [연구보고서](LLMfinal/docs/report/)
+- [게임 코드](LLMfinal/source/)
+- [모델](LLMfinal/models/)
+- [실험 증빙](LLMfinal/research/verified_originals/)
+- [재현 가이드](LLMfinal/reproducibility/)
 
-2026년 12월 11일 작성. 연구 배경, 데이터 구축, QLoRA 학습, Adaptive RAG 실험, 실패 및 개선, 최종 통합 검증, 실제 화면과 향후 과제를 정리한 비공개 검토용 보고서입니다.
+2026-12-13 갱신.
 
-## 연구 재현 및 증빙 자료
+비공개 교수님 채점 및 연구 검토용 저장소이다.
+외부 데이터 이용권한과 독립 GPU 재현의 한계는
+LLMfinal의 최신 제출 안내에 명시한다.
 
-- [시작하기](GETTING_STARTED.md) — 기본 API 확인 및 제한 사항
-- [개발 환경](docs/DEVELOPMENT_ENVIRONMENT.md) · [데이터 구성 및 이용 범위](docs/DATASET.md)
-- [QLoRA 실제 학습 코드 (V1·V2·V3)](training/README.md) — 서버 경로만 일반화한 검토 사본
-- [연구 증빙](research/README.md) — 보존된 원본 로그에서 추출한 15개 집계/설정 파일과 7개 선별 런타임 모듈
-
-2026-12-11 작업 환경에서 기본 API HTTP 200 확인. 관련 테스트 11개 중 8개 통과, 원본 사건 파일이 필요한 3개는 실패했다. 최신 런타임·모델·전체 실행 재현은 미완료다. 원본 학습 데이터 및 가중치는 미포함이다.
-
-## 데이터·모델 및 재현성
-
-- [Data Card](datasets/DATA_CARD.md) · [데이터 접근 안내](datasets/README.md) · [Model Card](models/MODEL_CARD.md)
-- [V1 초기 합성 후보 데이터](datasets/v1_initial_candidate) — 생성기 재실행으로 학습/검증/시험 96/24/24개, 3개 원래 파일 SHA-256 일치 확인. **실제 학습에 사용한 최종 검수본과 구분한다.**
-- [원본 전처리 코드 8개](training/preprocessing/README.md) · [학습 패키지 버전 기록](training/requirements.txt)
-- [재현 가이드 및 자동 데이터·환경 검증](reproducibility/README.md) · [실제 검증 결과](reproducibility/validation.json)
-
-V1 초기 후보 재생성과 V2 초기 후보 생성기 실행은 검증했으나 최종 검수·토큰화 데이터, V3 전처리 전체 코드 및 어댑터 원본은 미확보 상태다. 전체 GPU 재학습은 수행하지 않았다. AI Hub 원문·가공본은 재배포하지 않는다.
-
-## 실제 게임 화면
-
-다음 이미지는 실제 게임을 다시 생성한 것이 아니라 기존 발표 PPT에 삽입된 화면을 추출한 것이다. 일부는 증거·정답 노출을 피하도록 잘랐다. Ultimate 화면이며 V4-R4의 신규 시연으로 해석하지 않는다. 비공개 검토용이며 자산 공개 권한 미확인.
-
-![게임 시작 화면](docs/images/01_game_intro.png)
-
-| 현장 조사 | 용의자 심문 |
-|---|---|
-| ![현장 조사](docs/images/02_scene.png) | ![심문](docs/images/03_interrogation.png) |
-
-![AI 수사 파트너](docs/images/04_investigation_partner.png)
-
-## 연구 문제
-
-자유로운 자연어 심문에서 용의자별 말투와 지식 경계를 유지하고, 발견한 증거만 활용하게 하며, 생성 모델의 오류를 통제하는 추리 게임을 구현했다. 초기 규칙 기반 MVP를 시작으로 로컬 LLM, 검색, 페르소나 파인튜닝, 시각 관찰, 보고서 평가를 단계적으로 결합했다.
-
-## 주요 구성
-
-- FastAPI 기반 게임 API와 HTML/CSS/JavaScript UI
-- Qwen3-8B 로컬 추론 및 QLoRA V1·V2·V3 학습 실험
-- 한국어 문자 n-gram 희소 검색, Qwen3-Embedding-0.6B 밀집 검색, RRF 및 Adaptive RAG
-- 역할별 지식 경계, 증거 기반 답변, 세션별 대화 메모리
-- Qwen3-VL-2B-Instruct 기반 시각 관찰 및 OCR; 관찰 결과와 검증된 증거는 구분
-- 최종 보고서 규칙 검증 및 LLM Judge 보조 분석
-
-## 데이터 및 학습
-
-- [C.R.I.M.E. Corpus](https://research.birmingham.ac.uk/en/datasets/crime-the-corpus-of-recorded-investigative-media-and-evidence-bas/): 영어 법과학 대화 코퍼스의 13개 대화 특징을 분석했다. 화자 역할·학습 이용권한 미확인으로 원문 직접 학습하지 않았다. V2 합성 데이터 159개 중 특징 참고 33개(20.8%), 검증 27개.
-- [AI Hub 044. 페르소나 대화(71302)](https://aihub.or.kr/aihubdata/data/view.do?aihubDataSe=&currMenu=115&dataSetSn=71302&topMenu=100): 발표 기록상 원본 대화 28,768개, 발화 519,072개. V3 학습 1,000개 및 검증 200개로 선정. 검증 정량 결과 미확보. 원본·가공 데이터 공개 권한 미검증.
-- 공식 출처, 데이터 접근 방법 및 프로젝트 가공 범위: [데이터 출처 및 이용 안내](docs/DATASET.md#공식-데이터-출처-및-접근-방법). 원문은 별도 권리 확인 없이 재배포하지 않는다.
-- 아래는 발표 자료에 포함된 V2-R1 실제 step별 학습 Loss 그래프.
-
-![V2 학습 Loss](docs/images/05_training_loss.png)
-
-## 실험 결과 요약
-
-| 실험 | 보존 기록의 결과 | 해석 제한 |
-|---|---|---|
-| QLoRA V1 | 96개 학습, 48 steps; assistant NLL 3.171 → 0.659 | 의미 품질 검토 미완료 |
-| QLoRA V2 | 159개 학습, 80 steps; 3조건 × 45개 = 135 추론 | 독립 블라인드 검토 미완료 |
-| QLoRA V3 fast | 1,000개 학습, 250 steps | 타 버전과 학습 loss 직접 비교 불가 |
-| Adaptive RAG | 신규 20문항에서 Recall@3 0.84375, MRR@3 0.82292 | 양성 16·음성 4, 일반화 보장 아님 |
-| 최종 복구 | 기능 검사 24/24, 배포 14/14, 통합 자동 검사 31/31 | 의미적 품질 검토 미완료 |
-| Judge | 자동 검사 23/23, 보고서 제출 및 중복 차단 확인 | Judge 의미 검토 미완료 |
-
-## 발표 이후 최종 리비전
-
-발표 PPT의 V3-R2 질문별 라우팅과 12/9 V4-R4 최종 복구는 서로 다른 시스템 버전이다. V4는 동일 Base의 V2/V3 어댑터 가중치 0.7/0.3 혼합, Compact Actor 및 메모리·VLM 복구로 개선했다. 선택 조합이 사람 평가에서 최상임을 입증하지 않았다. 최신 검증은 실제 로그 기준이며 사람 의미 검토는 미완료다.
-
-## 구조
-
-`source/` — 기본 게임 코드 및 테스트 원본, `training/` — 실제 학습 코드 검토 사본, `research/` — 집계 로그 및 선별 런타임 코드, `docs/` — 연구 보고서와 문서.
-
-## 문서
-
-- [개발 이력](docs/DEVELOPMENT_HISTORY.md)
-- [학습 및 평가](docs/EXPERIMENTS.md)
-- [아키텍처](docs/ARCHITECTURE.md)
-- [상담·발표 피드백](docs/PRESENTATION.md)
-- [재현성 및 공개 점검](docs/RELEASE_REVIEW.md)
-- [수치 CSV](docs/metrics.csv)
-- [PPT 이미지 출처 및 공개 범위](docs/IMAGE_PROVENANCE.md)
-
-## 실행 관련 안내
-
-이 패키지는 실행 배포본이 아니다. 원본 `source/requirements*.txt`는 그대로 유지했으나 패키지 설치 및 실서비스 실행을 재검증하지 않았다. 최종 런타임과 기존 MVP는 별도 진입점을 사용한다. 누락된 사건 리소스, 모델/어댑터, 런타임 설정, 데이터 사용 권한을 검토한 후 실행 안내를 확정해야 한다.
-
-
-비공개 학습·실험 원본 및 민감한 파일은 별도 로컬 연구 백업으로 보존한다. 이 저장소는 전체 실행 가능한 배포본이 아니다.
+기존 루트 자료와 이전 개발 기록은 보존한다.

@@ -65,6 +65,13 @@ echo "===== TRAINING AND VLM DEPENDENCIES ====="
 "$RUNTIME/.venv-train/bin/python" -c \
     'import torch; assert torch.cuda.is_available(); print(torch.__version__); print(torch.cuda.get_device_name(0))'
 
+
+echo "===== VLM IMAGE DEPENDENCY ====="
+
+"$RUNTIME/.venv-train/bin/python" -m pip install pillow==11.3.0
+"$RUNTIME/.venv-train/bin/python" -m pip check
+"$RUNTIME/.venv-train/bin/python" -c 'from PIL import Image; print("Pillow import: PASS")'
+
 echo "===== LLAMA.CPP SOURCE ====="
 
 LLAMA="$RUNTIME/private/llama_runtime"

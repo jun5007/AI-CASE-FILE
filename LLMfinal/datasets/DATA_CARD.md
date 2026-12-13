@@ -1,5 +1,18 @@
 # Data Card — Korean Persona SFT
 
+## Current submission status (2026-12-13)
+
+V1/V2 final reviewed and tokenized datasets are included.
+V3 reconstruction scripts are included.
+Exact V3 data reproduction was verified locally using
+the historical mapping files, which remain withheld
+pending sharing permission.
+
+> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
+
+
 ## 연구 목적 및 구성
 가상의 심문 상황에서 인물별 말투, 근거와 관찰 구분, 미확인 사실의 단정 방지, 대화 일관성을 학습하는 한국어 데이터다. 실제 범죄 피해자·용의자의 개인정보를 포함하는 수사 데이터셋으로 사용하지 않는다.
 

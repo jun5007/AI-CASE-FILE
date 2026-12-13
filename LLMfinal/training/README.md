@@ -1,5 +1,21 @@
 # QLoRA 학습 재현 기록
 
+## Current submission status (2026-12-13)
+
+V1/V2 tokenized datasets and V1/V2/V3 trained adapters
+are now included in the repository.
+All seven local tokenized dataset files passed SHA256 checks.
+V1/V2 trainer preflight passed.
+V3 trainer syntax and dataset integrity passed.
+
+See [training reproduction guide](TRAINING_REPRODUCTION.md).
+Independent GPU retraining has not been performed.
+
+> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
+
+
 V1, V2 R1, V3 fast 학습에 사용한 실제 스크립트의 검토 사본이다. 알고리즘과 설정은 그대로 유지하고 학번 포함 서버 절대 경로만 `AI_CASE_PROJECT_ROOT` 환경변수로 일반화했다. [원본/사본 해시](../research/source_manifest.json).
 
 | 버전 | 스크립트 | 학습 개수 | steps |

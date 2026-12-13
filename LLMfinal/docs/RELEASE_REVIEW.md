@@ -1,5 +1,20 @@
 # 재현성 및 공개 점검
 
+## Current submission status (2026-12-13)
+
+This document preserves historical release review records.
+The private submission now contains recovered source,
+fictional case resources, trained adapters, V1/V2 datasets,
+and original experiment evidence.
+
+Public release is not approved.
+See [current submission guide](../README.md).
+
+> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
+
+
 - 원본 백업 분류: PRIVATE_RESEARCH_BACKUP. `public_release_approved=false`, 모델 가중치 미포함.
 - ZIP 5개 SHA256과 CRC 재검증 통과. 424개 ZIP 항목(디렉터리 포함 가능), 총 10,284,016 bytes.
 - 소스 스냅샷의 Python 231개를 AST parse: 오류 0. 실행 테스트가 아니다.

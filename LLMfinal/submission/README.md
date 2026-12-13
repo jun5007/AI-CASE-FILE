@@ -1,5 +1,23 @@
 # LLMfinal 기말 제출 점검 (2026-12-12)
 
+## Current submission status (2026-12-13)
+
+The 2026-12-13 recovery added the original trained adapters,
+V1/V2 tokenized datasets, runtime source files,
+reproduction scripts and original experiment evidence.
+
+The school server pytest result was 434 passed.
+Previously missing test resources were recovered.
+The original source ZIP is a historical snapshot.
+
+See [current submission guide](../README.md)
+for the latest submission inventory and remaining limitations.
+
+> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
+
+
 교수님 지정 폴더는 대소문자까지 정확히 LLMfinal이다. 이 저장소는 비공개 채점 검토용이며, 공개 배포 승인을 의미하지 않는다. 다른 사람에게 무단으로 공유하지 않는다.
 
 ## 코드 및 데이터

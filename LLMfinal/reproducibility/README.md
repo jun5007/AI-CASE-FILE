@@ -1,5 +1,26 @@
 # 연구 재현 안내 (2026-12-11)
 
+## Current submission status (2026-12-13)
+
+Current reproduction entry points:
+- prepare_runtime.py
+- setup_linux_runtime.sh
+- launch_final_game.sh
+- download_base_models.py
+- download_training_model.py
+- prepare_training.py
+- reproduce_v3_dataset.py
+
+Windows runtime preparation and training data checks passed.
+Both shell scripts passed Bash syntax checks.
+Independent Linux installation and GPU execution remain unverified.
+See [current submission guide](../README.md).
+
+> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
+
+
 **현 상태: V1 초기 후보 재현 성공; 전체 학습 재현 미완료.** 원본 연구 기록과 새로 수행한 확인을 구분한다.
 
 ## 1. 바로 확인할 수 있는 것

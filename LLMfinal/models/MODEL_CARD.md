@@ -1,5 +1,17 @@
 # Model Card — AI CASE FILE Persona Adapters
 
+## Current submission status (2026-12-13)
+
+Original V1/V2/V3 trained adapters and GGUF files
+are included through Git LFS.
+Original artifact integrity was verified.
+Independent GPU retraining remains unverified.
+
+> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
+
+
 ## 목적
 가상 추리 게임의 한국어 인물 역할 대화를 개선하는 QLoRA 연구. 일반 질의응답, 실제 수사 판단 및 범죄자 특정 용도로 검증하지 않았다.
 
