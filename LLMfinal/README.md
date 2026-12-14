@@ -254,9 +254,9 @@ AI Hub 원본 ZIP, 전처리된 대화 원문, 토큰화 데이터 및 복원 �
 
 플레이어의 질문과 증거 탐색은 FastAPI 세션으로 들어간다. 규칙 코드가 사건 상태와 공개 가능한 증거를 관리하고, 검색·대화 메모리·페르소나 어댑터가 생성 모델의 답변을 보조한다. VLM의 이미지 관찰은 확정 증거와 구분하며, 보고서 판정에는 결정론적 검증과 LLM Judge를 별도로 사용한다. [모듈별 구조](docs/ARCHITECTURE.md)와 [개발 이력](docs/DEVELOPMENT_HISTORY.md)을 참고한다.
 
-저장소에서 작성자 구현으로 제출한 범위는 게임 API·UI, 증거 및 대화 정책, 검색·평가 코드, 데이터 생성·전처리와 QLoRA 학습 스크립트다. 다만 커밋 기록만으로 개인이 독자적으로 작성한 정확한 범위를 증명할 수는 없으며, 최종 저자 확인이 필요하다. 외부 기반 모델은 Qwen3-8B, Qwen3-Embedding-0.6B, Qwen3-VL-2B-Instruct이고 주요 라이브러리는 FastAPI, PyTorch, Transformers, PEFT, BitsAndBytes다. 버전은 [실행 의존성](source/requirements.txt)과 [학습 환경](reproducibility/environment/training_requirements.txt)에 기록했다.
+작성자는 프로젝트 주제와 서비스 방향을 정하고, 데이터 활용 및 모델 학습 전략, 시스템 요구사항을 결정했다. AI 도구와 함께 코드 개발·개선을 진행하고 실험 결과와 개선 방향을 검토했으며, 최종 결과물과 제출 자료를 구성했다. 저장소에는 게임 API·UI, 증거 및 대화 정책, 검색·평가, 데이터 생성·전처리, QLoRA 학습 코드가 포함된다. 이는 작성자가 모든 코드를 직접 작성했다는 뜻이 아니다. 외부 기반 모델은 Qwen3-8B, Qwen3-Embedding-0.6B, Qwen3-VL-2B-Instruct이고 주요 라이브러리는 FastAPI, PyTorch, Transformers, PEFT, BitsAndBytes다. 버전은 [실행 의존성](source/requirements.txt)과 [학습 환경](reproducibility/environment/training_requirements.txt)에 기록했다.
 
-AI 코딩·문서 작성 도구를 사용한 범위는 현재 보존 기록만으로 확인할 수 없다. 교수님 제출 시 작성자가 사용 도구와 기여 범위를 직접 명시해야 한다. 게임의 실제 AI 모델 사용 기록은 위 연구 실험 기록과 구분한다.
+AI 도구를 활용한 공동 개발 방식이다. 작성자 진술에 따르면 ChatGPT는 프로젝트 기획, 기술 조사, 모델링 전략 검토, 문제 해결 및 보고서 작성을 보조했다. Codex는 코드 구현, 디버깅, 데이터 전처리, 모델 학습·평가 코드 개발, GitHub 관리와 문서 작성을 보조했다. 개별 파일의 사람·도구별 기여율은 커밋 기록만으로 산정할 수 없다. 게임의 실제 AI 모델 사용 기록은 위 연구 실험 기록과 구분한다.
 
 ### 공식 데이터 다운로드
 
