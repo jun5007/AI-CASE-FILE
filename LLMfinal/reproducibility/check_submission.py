@@ -37,8 +37,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--metadata-only", action="store_true",
                         help="Check committed LFS pointer metadata, not weight bytes")
-    parser.add_argument("--include-v3", action="store_true",
-                        help="Check AI Hub-derived inputs only where access is authorized")
+    parser.add_argument("--v3-tokenized", type=Path,
+                        help="Authorized local historical tokenized data (not included)")
+    parser.add_argument("--sampling-map", type=Path)
+    parser.add_argument("--id-map", type=Path)
     args = parser.parse_args()
     failed = []
 
@@ -78,13 +80,14 @@ def main():
     print("=== Dataset bytes and row counts ===")
     groups = load(ROOT / "datasets/manifests/expected_datasets.json")["groups"]
     stages = ["v1_reviewed", "v2_reviewed", "v1_tokenized", "v2_tokenized"]
-    if args.include_v3:
+    if args.v3_tokenized:
         stages.append("v3_tokenized")
     else:
         print("SKIP V3: authorized data access must be established separately")
     for stage in stages:
         for name, meta in groups[stage]["files"].items():
-            path = ROOT / "datasets" / stage / name
+            path = (args.v3_tokenized / name if stage == "v3_tokenized"
+                    else ROOT / "datasets" / stage / name)
             try:
                 with path.open("rb") as stream:
                     count = sum(1 for line in stream if line.strip() and json.loads(line) is not None)
@@ -92,12 +95,14 @@ def main():
             except (OSError, ValueError):
                 ok = False
             check(stage + "/" + name, ok)
-    if args.include_v3:
+    if args.sampling_map or args.id_map:
+        if not (args.sampling_map and args.id_map):
+            parser.error("Supply both maps or neither.")
         for name, expected in {
             "fast_sampling_map.json": "90f8bffcfe739fe009173a873099b4bb95fb1c5ac1cd03c11ed8494819d66061",
             "original_example_ids.json": "5fedda53d0bd4e187b86457f84175b9f59b325acb4c7fb9b2c832a3ac916b18a",
         }.items():
-            path = ROOT / "reproducibility" / name
+            path = args.sampling_map if name == "fast_sampling_map.json" else args.id_map
             check(name, path.is_file() and digest(path) == expected)
 
     print("=== Trained model files ===")
