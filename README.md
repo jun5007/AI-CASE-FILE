@@ -32,9 +32,10 @@
 ## 어떻게 확인하는가
 
 - GPU 없이 파일·기록 확인: `python LLMfinal/reproducibility/check_submission.py --metadata-only` (Git 복제 및 Python 3.9 이상 필요; V3 유래 데이터 검사는 허가된 환경에서만 별도 옵션 사용).
+- GPU 없는 체험: [CPU 규칙 기반 데모 및 독립 설치 검사](LLMfinal/GETTING_STARTED.md). 실제 LLM/VLM 추론은 하지 않는다.
 - 게임 실행: [시작 가이드](LLMfinal/GETTING_STARTED.md) 참조. 이미 학습한 어댑터를 사용하며 재학습은 필요하지 않다.
 - GPU 재학습: [학습 재현 가이드](LLMfinal/training/TRAINING_REPRODUCTION.md) 참조.
 
-파일 검사는 새 모델 추론이 아니다. 독립 Linux GPU 설치 및 전체 재실행은 미검증이다. 외부 기반 모델과 원본 데이터는 공식 다운로드 경로를 안내한다. AI Hub 유래 토큰화 데이터·매핑의 공유 허가는 아직 확인되지 않았으므로 비공개 검토 범위를 유지하고 제3자 제공 전 권리를 확인한다.
+파일 검사는 새 모델 추론이 아니다. 독립 Linux GPU 설치 및 전체 재실행은 미검증이다. 외부 기반 모델과 원본 데이터는 공식 다운로드 경로를 안내한다. AI Hub 원본 및 유래 토큰화 데이터·매핑은 최신 제출 트리에서 제외하고 공식 다운로드 경로를 제공한다. 과거 커밋 및 다른 자산의 공개 권리 검토 전까지 저장소는 비공개로 유지한다.
 
 기존 루트 자료와 이전 개발 기록은 보존한다. 채점 기준 경로는 **LLMfinal/**이다.
