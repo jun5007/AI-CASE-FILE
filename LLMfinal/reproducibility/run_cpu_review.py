@@ -44,9 +44,12 @@ def main():
     if a.mode in ("test", "both"):
         tests = "tests" if a.full else "tests/test_stage014a_end_to_end.py"
         run([python, "-m", "pytest", tests, "-q", "-ra", "-p", "no:cacheprovider",
+             "--basetemp", work / "pytest-temp",
              "--junitxml", work / "cpu-tests.xml"], source)
         print("CPU_RULES_TEST: PASS (" + tests + ")", flush=True)
         print("This is not a real LLM/VLM or GPU test.", flush=True)
+        if os.name == "nt":
+            print("POSIX-only permission test is skipped; Windows ACL security is not verified.", flush=True)
     if a.mode in ("demo", "both"):
         env.update(AI_CASE_LLM_PROVIDER="rules", AI_CASE_MENTOR_PROVIDER="rules",
                    AI_CASE_FEEDBACK_PROVIDER="rules", AI_CASE_SUSPECT_PROVIDER="rules",
