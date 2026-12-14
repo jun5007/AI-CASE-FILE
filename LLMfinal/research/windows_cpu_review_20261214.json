@@ -37,7 +37,27 @@
   "limits": [
     "CPU source tests only; no actual LLM/VLM inference or GPU training",
     "Windows ACL security not verified",
-    "Browser manual review not yet verified",
     "Raw console and JUnit retained locally; this file is a summary"
-  ]
+  ],
+  "browser_review": {
+    "date": "2026-12-14",
+    "commit": "c8ef94898c1360d8ca6696ec304e190c0514da7e",
+    "source": "User-provided Uvicorn console and six browser screenshots; manually inspected",
+    "server_startup": "Application startup complete",
+    "local_url": "http://127.0.0.1:8000",
+    "observed": [
+      "Scene image displayed",
+      "Evidence records 01–05 visible",
+      "Clicked evidence crop and metadata description displayed",
+      "Three suspect characters selected and returned distinct scripted alibi responses",
+      "Detective dialogue and hint output displayed"
+    ],
+    "limitations": [
+      "Rules-based suspect and detective responses; not learned persona quality",
+      "Metadata image observation explicitly marked NOT_RUN",
+      "Follow-up suspect reply generic; detective hint about broken seal in response to USB case question not directly relevant",
+      "Manual final verdict submission not observed; covered only by earlier automated tests"
+    ],
+    "status": "PASS for observed UI interactions only"
+  }
 }
