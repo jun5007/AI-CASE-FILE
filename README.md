@@ -14,9 +14,22 @@
 
 정해진 선택지가 아닌 자연어 질문을 받아 용의자가 답하는 추리 게임이다. 자유로운 대화는 Qwen3-8B가 담당하고, 사건의 사실·증거 공개·최종 판정은 Python으로 통제한다. VLM 관찰은 확정 증거와 구분한다.
 
-![현장 조사 화면](LLMfinal/docs/images/02_scene.png)
+공개본의 기존 시연 이미지·영상은 권리 미확인으로 대체되었다. 실제 실행 여부는 아래 실험 기록과 원본 로그로 확인할 수 있으며, 대체 화면을 실제 시연 증거로 해석하지 않는다.
 
-*기존 Ultimate 버전의 실제 발표 화면. 최종 복구 버전의 신규 촬영은 아니다.*
+## 시스템 구성
+
+```mermaid
+flowchart TD
+    A[플레이어 질문과 증거 조사] --> B[FastAPI 세션]
+    B --> C[사건 상태 및 증거 공개 규칙]
+    B --> D[대화 메모리와 근거 검색]
+    D --> E[Qwen3-8B 및 V2/V3 어댑터]
+    E --> F[응답 검증]
+    B --> G[VLM 관찰: 미검증 정보]
+    B --> H[Python 최종 판정 및 LLM Judge 의견]
+```
+
+[상세 시스템 구조](LLMfinal/docs/ARCHITECTURE.md) · [전체 구현과 개발 기록](LLMfinal/README.md)
 
 ## 실험으로 확인한 것
 
@@ -29,6 +42,17 @@
 | 독립 Windows CPU 재현 | 새 환경 433 통과 / 1 제외 / 0 실패; 브라우저 현장·증거·심문·탐정 대화 확인 | 규칙 기반 기능 검증, POSIX 전용 권한 검사 제외 |
 
 [실험 기록 및 한계](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [원본 로그](LLMfinal/research/verified_originals/)
+
+## 검토 목적별 빠른 안내
+
+| 확인할 내용 | 자료 |
+|---|---|
+| 프로젝트 목적과 결과 | [최신 결과보고서](LLMfinal/docs/report/FINAL_REPORT_20261214.md) |
+| 실제 학습·실험 근거 | [원본 기록](LLMfinal/research/verified_originals/) |
+| 데이터와 공개 범위 | [Data Card](LLMfinal/datasets/DATA_CARD.md) |
+| 모델 어댑터 및 해시 | [모델 매니페스트](LLMfinal/models/trained_model_manifest.json) |
+| 실행과 CPU 체험 | [시작 가이드](LLMfinal/GETTING_STARTED.md) |
+| GPU 학습 | [학습 재현 가이드](LLMfinal/training/TRAINING_REPRODUCTION.md) |
 
 ## 어떻게 확인하는가
 
