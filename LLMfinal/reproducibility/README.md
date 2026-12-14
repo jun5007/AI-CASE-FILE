@@ -1,6 +1,8 @@
 # 연구 재현 안내 (2026-12-11)
 
-## Current submission status (2026-12-13)
+## Current submission status (2026-12-14)
+
+Quick file-only inspection: `python reproducibility/check_submission.py --metadata-only` from LLMfinal. This new script has not yet been run in a fresh clone. It does not execute models. V3 data may be inspected with `--include-v3` only where permitted. V1/V2/V3 dataset verification defaults now resolve the submitted datasets/ directories; `--directory` can override them. See GETTING_STARTED.md for scope.
 
 Current reproduction entry points:
 - prepare_runtime.py
