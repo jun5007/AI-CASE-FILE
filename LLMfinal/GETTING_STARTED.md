@@ -12,6 +12,18 @@
 
 AI Hub 원본 ZIP 및 전처리된 대화 원문은 포함하지 않는다. V3 토큰화 데이터와 매핑의 공유 허가는 별도 확인이 필요하다. 이미 학습한 모델로 게임을 실행할 때는 이 외부 학습 데이터가 필요하지 않다.
 
+## GPU 없이 먼저 점검하기
+
+Git으로 복제한 저장소에서 Python 3.9 이상을 사용한다. 저장소 루트에서는 다음 명령을 실행한다.
+
+```bash
+python LLMfinal/reproducibility/check_submission.py --metadata-only
+```
+
+`LLMfinal` 폴더 안이라면 `python reproducibility/check_submission.py --metadata-only`를 사용한다. 모델의 Git LFS 포인터·해시 매니페스트, 필수 소스·문법, 등록된 V1/V2 입력, 보존된 RAG 원시 순위에서 재계산한 지표, JUnit 기록, PPT 구조를 점검한다. `--metadata-only` 없이 실행하면 실제 모델 파일 바이트를 검사하므로 Git LFS 다운로드가 필요하다. V3 토큰화 파일과 매핑은 접근 및 이용이 허용된 환경에서만 `--include-v3`를 추가한다.
+
+`SUBMISSION_FILE_CHECK: PASS`는 위 파일 및 기록 확인의 성공이며, 새 게임 실행이나 GPU 학습, 내용 품질 및 미디어 재생 검증을 의미하지 않는다. 12월 14일 추가한 이 통합 검사기는 아직 새 로컬 복제본에서 실행 확인하지 않았다. 원격 RAG 원시 순위 재계산 및 모델 포인터 검증은 별도로 완료했다.
+
 ## 2. 최종 게임 실행 (Linux GPU)
 
 원래 실험 환경: Ubuntu 24.04.3, Python 3.12.3, RTX 4070 12GB. CUDA Toolkit, CMake, C++ 컴파일러, Git LFS, curl, ss 등 시스템 도구가 필요하다. 새 실행 폴더와 모델 다운로드를 위한 충분한 저장 공간이 필요하다. 비공개 저장소 열람 권한도 필요하다.
