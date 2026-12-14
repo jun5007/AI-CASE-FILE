@@ -38,7 +38,17 @@ def main():
     parser.add_argument("--directory", type=Path, help="Local authorized data directory; defaults to repository-relative path")
     args = parser.parse_args()
     group = groups[args.stage]
-    directory = args.directory or MANIFEST.parents[2] / group["relative_directory"]
+    # Historical manifest paths describe the school-server layout.
+    # The submission stores reviewed/tokenized files under datasets/.
+    local_groups = {
+        "v1_initial_candidate", "v1_reviewed", "v1_tokenized",
+        "v2_reviewed", "v2_tokenized", "v3_tokenized",
+    }
+    root = MANIFEST.parents[2]
+    default = (root / "datasets" / args.stage
+               if args.stage in local_groups
+               else root / group["relative_directory"])
+    directory = args.directory or default
     return 0 if check(directory, group["files"]) else 1
 
 if __name__ == "__main__":
