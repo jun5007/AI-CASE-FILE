@@ -1,0 +1,185 @@
+"""Read-only submission inspection: no GPU, network, training or dataset text output."""
+import argparse
+import ast
+import hashlib
+import json
+import re
+import subprocess
+import sys
+import xml.etree.ElementTree as ET
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+EVIDENCE = ROOT / "research/verified_originals"
+
+def load(path):
+    return json.loads(path.read_text(encoding="utf-8-sig"))
+
+def digest(path):
+    h = hashlib.sha256()
+    with path.open("rb") as stream:
+        for block in iter(lambda: stream.read(1048576), b""):
+            h.update(block)
+    return h.hexdigest()
+
+def verify_file(path, expected):
+    if not path.is_file():
+        return False
+    return (path.stat().st_size == expected.get("bytes", path.stat().st_size)
+            and digest(path) == expected["sha256"])
+
+def committed(path):
+    return subprocess.check_output(
+        ["git", "-C", str(ROOT.parent), "show", "HEAD:LLMfinal/" + path])
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--metadata-only", action="store_true",
+                        help="Check committed LFS pointer metadata, not weight bytes")
+    parser.add_argument("--include-v3", action="store_true",
+                        help="Check AI Hub-derived inputs only where access is authorized")
+    args = parser.parse_args()
+    failed = []
+
+    def check(label, condition):
+        print(("PASS " if condition else "FAIL ") + label)
+        if not condition:
+            failed.append(label)
+
+    print("=== Required submission files ===")
+    required = [
+        "README.md", "GETTING_STARTED.md", "docs/report/FINAL_REPORT_20261214.md",
+        "docs/report/AI_CASE_FILE_Final_Report.pdf",
+        "docs/report/AI_CASE_FILE_Final_Report.docx",
+        "training/TRAINING_REPRODUCTION.md",
+        "training/v1/train_qwen3_8b_persona.py",
+        "training/v2/train_qwen3_8b_persona_v2_r1.py",
+        "training/v3/train_v3_fast.py",
+        "source/src/ai_case_file/main.py",
+        "source/cases/private/ai-lab-secret.logical-validation.json",
+        "source/artifacts/stage013b_gemini_results.json",
+        "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_final_recovery_game_app.py",
+        "reproducibility/prepare_runtime.py", "reproducibility/setup_linux_runtime.sh",
+        "reproducibility/launch_final_game.sh", "reproducibility/reproduce_v3_dataset.py",
+        "reproducibility/verified_originals/rebuild_v3_preprocessing.py",
+        "reproducibility/verified_originals/rebuild_v3_tokenization.py",
+    ]
+    for name in required:
+        check(name, (ROOT / name).is_file())
+    for name in required:
+        if name.endswith(".py"):
+            try:
+                ast.parse((ROOT / name).read_text(encoding="utf-8-sig"))
+                check("Python syntax: " + name, True)
+            except (OSError, SyntaxError, UnicodeError):
+                check("Python syntax: " + name, False)
+
+    print("=== Dataset bytes and row counts ===")
+    groups = load(ROOT / "datasets/manifests/expected_datasets.json")["groups"]
+    stages = ["v1_reviewed", "v2_reviewed", "v1_tokenized", "v2_tokenized"]
+    if args.include_v3:
+        stages.append("v3_tokenized")
+    else:
+        print("SKIP V3: authorized data access must be established separately")
+    for stage in stages:
+        for name, meta in groups[stage]["files"].items():
+            path = ROOT / "datasets" / stage / name
+            try:
+                with path.open("rb") as stream:
+                    count = sum(1 for line in stream if line.strip() and json.loads(line) is not None)
+                ok = verify_file(path, meta) and count == meta["records"]
+            except (OSError, ValueError):
+                ok = False
+            check(stage + "/" + name, ok)
+    if args.include_v3:
+        for name, expected in {
+            "fast_sampling_map.json": "90f8bffcfe739fe009173a873099b4bb95fb1c5ac1cd03c11ed8494819d66061",
+            "original_example_ids.json": "5fedda53d0bd4e187b86457f84175b9f59b325acb4c7fb9b2c832a3ac916b18a",
+        }.items():
+            path = ROOT / "reproducibility" / name
+            check(name, path.is_file() and digest(path) == expected)
+
+    print("=== Trained model files ===")
+    for meta in load(ROOT / "models/trained_model_manifest.json"):
+        name = meta["path"]
+        path = ROOT / name
+        if args.metadata_only and name.endswith((".safetensors", ".gguf")):
+            pointer = committed(name).decode("ascii")
+            ok = ("oid sha256:" + meta["sha256"] in pointer
+                  and "size " + str(meta["bytes"]) in pointer)
+            check("LFS pointer: " + name, ok)
+        else:
+            check("Weight/config bytes: " + name, verify_file(path, meta))
+
+    print("=== Archived experiment evidence ===")
+    for meta in load(EVIDENCE / "manifest.json"):
+        check(meta["path"], verify_file(ROOT / meta["path"], meta))
+    for meta in load(ROOT / "reproducibility/final_private_source_manifest.json")["files"]:
+        path = meta["path"].removeprefix("LLMfinal/")
+        data = committed(path)
+        check("Committed runtime: " + path, len(data) == meta["bytes"]
+              and hashlib.sha256(data).hexdigest() == meta["sha256"])
+
+    suite = ET.parse(EVIDENCE / "final_runtime/pytest_results_retry.xml").getroot()
+    suites = [suite] if suite.tag == "testsuite" else suite.findall("testsuite")
+    tests = sum(int(s.get("tests", 0)) for s in suites)
+    errors = sum(int(s.get("errors", 0)) + int(s.get("failures", 0)) for s in suites)
+    skipped = sum(int(s.get("skipped", 0)) for s in suites)
+    check("Recorded pytest: 434 tests, zero failures/errors/skips",
+          tests == 434 and errors == 0 and skipped == 0)
+
+    print("=== Recompute saved RAG results (not new inference) ===")
+    rows = load(EVIDENCE / "rag/evaluation_result.json")["results"]
+    positives = [r for r in rows if r["expected"]]
+    check("20 queries: 16 relevant, 4 irrelevant", len(rows) == 20 and len(positives) == 16)
+    expected_metrics = {
+        "sparse": (0.625, 0.6145833333333333),
+        "dense": (0.6875, 0.6041666666666666),
+        "hybrid": (0.8125, 0.7291666666666666),
+        "adaptive": (0.84375, 0.8229166666666666),
+    }
+    for method, (want_recall, want_mrr) in expected_metrics.items():
+        recalls, reciprocal = [], []
+        for row in positives:
+            relevant = set(row["expected"])
+            ranks = row["rankings"][method][:3]
+            recalls.append(len(relevant.intersection(ranks)) / len(relevant))
+            reciprocal.append(next((1 / i for i, fact in enumerate(ranks, 1)
+                                    if fact in relevant), 0))
+        recall = sum(recalls) / len(recalls)
+        mrr = sum(reciprocal) / len(reciprocal)
+        check(f"{method}: Recall@3={recall:.5f}, MRR@3={mrr:.5f}",
+              abs(recall - want_recall) < 1e-9 and abs(mrr - want_mrr) < 1e-9)
+
+    print("=== Presentation and report structure ===")
+    slidesets = []
+    for name, sha in {
+        "AI_CASE_FILE_Final_Presentation.pptx": "43d7a43f57640959219d61d3790cbcaf9a7df57fde3a12050fbbf29f55e1557d",
+        "AI_CASE_FILE_Final_Presentation_compact.pptx": "37d48a05ad67a34634e60869c4b9f174af08d2237ef102c0f8f50d27dad58d1e",
+    }.items():
+        path = ROOT / "presentation" / name
+        with zipfile.ZipFile(path) as archive:
+            slides = {n: archive.read(n) for n in archive.namelist()
+                      if re.fullmatch(r"ppt/slides/slide\d+\.xml", n)}
+            hidden = sum(b'show="0"' in raw for raw in slides.values())
+            videos = sum(n.lower().endswith(".mp4") for n in archive.namelist())
+            ok = archive.testzip() is None and len(slides) == 49 and hidden == 21 and videos == 1
+            slidesets.append(slides)
+        check(name, ok and digest(path) == sha)
+    check("Both PPTs have identical slide XML", slidesets[0] == slidesets[1])
+    report = ROOT / "docs/report"
+    with (report / "AI_CASE_FILE_Final_Report.pdf").open("rb") as stream:
+        check("Historical PDF signature", stream.read(5) == b"%PDF-")
+    with zipfile.ZipFile(report / "AI_CASE_FILE_Final_Report.docx") as archive:
+        check("Historical DOCX structure", archive.testzip() is None
+              and "word/document.xml" in archive.namelist())
+
+    print("Scope: file integrity, syntax and archived metrics only.")
+    print("No new game execution, GPU training, semantic evaluation or media playback.")
+    print("No data redistribution permission is established by this check.")
+    print("SUBMISSION_FILE_CHECK: " + ("FAIL" if failed else "PASS"))
+    return int(bool(failed))
+
+if __name__ == "__main__":
+    sys.exit(main())
