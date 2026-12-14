@@ -26,7 +26,7 @@
 | 근거 검색 방식 | 신규 질문 Recall@3: Sparse 62.5% → Adaptive 84.375% | 관련 질문 16개 기준, 한 사건의 검색 성능 |
 | 인물 성격 표현 | Base/V1/V2 사람 판별 5/15, 4/15, 6/15 | 추가 학습만으로는 부족했음 |
 | 서비스 검증 | 학교 서버 pytest 434개 통과, VLM 증거 이미지 5/5 실행 | 소프트웨어 검사와 모델 의미 품질은 별개 |
-| 독립 Windows CPU 재현 | 새 환경 433 통과 / 1 제외 / 0 실패 | 규칙 기반 기능 검증, POSIX 전용 권한 검사 제외 |
+| 독립 Windows CPU 재현 | 새 환경 433 통과 / 1 제외 / 0 실패; 브라우저 현장·증거·심문·탐정 대화 확인 | 규칙 기반 기능 검증, POSIX 전용 권한 검사 제외 |
 
 [실험 기록 및 한계](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [원본 로그](LLMfinal/research/verified_originals/)
 
