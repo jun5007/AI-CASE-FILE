@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "edition": "10-page final report, student identifier omitted",
-  "registration_status": "expected local files; remote binary registration pending until verified and index updated",
+  "registration_status": "Exact report bytes verified in the registration working tree; remote registration requires git commit and push.",
   "files": [
     {
       "name": "AI_CASE_FILE_Report_20261214_Public_Final.pdf",
