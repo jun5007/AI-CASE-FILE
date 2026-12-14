@@ -44,8 +44,8 @@
   {
     "path": "research/verified_originals/final_runtime/pytest_full_results_retry.txt",
     "bytes": 676,
-    "sha256": "89fe150072ce8bdd13b963c262e0f622471b39c019217a47930c080e726cf9cd",
-    "original_bytes_preserved": true
+    "sha256": "561f8da6625fb611e1d581eb60d814c9685eeed5de473cc295ffe46d828c193b",
+    "original_bytes_preserved": false
   },
   {
     "path": "research/verified_originals/final_runtime/pytest_results_retry.xml",
@@ -56,8 +56,8 @@
   {
     "path": "research/verified_originals/final_runtime/runtime_configuration_sanitized.json",
     "bytes": 6798,
-    "sha256": "044f31f7997dbee39f6493d028ef3e17324e4339dd7326dc9079d70c80de8109",
-    "original_bytes_preserved": true
+    "sha256": "115a3277b546f6982b89b0582a9fbdfe61e91c706f1e7fb0fadd54536d17f5e6",
+    "original_bytes_preserved": false
   },
   {
     "path": "research/verified_originals/final_runtime/reproduction_configuration/model_runtime_fingerprints.json",

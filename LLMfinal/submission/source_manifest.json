@@ -1,6 +1,6 @@
 {
-  "scope": "Private grading source snapshot: original authored source bytes plus fictional case resources; not a complete deployable or training dataset package.",
-  "source_archive_sha256": "0388b8d87d14a9e42030cb7f4b2bdc8a2aa01c0699c7a5c90eb4729f14e4512d",
+  "scope": "Public-review source snapshot with cover identifier redacted; original retained in local restricted backup.",
+  "source_archive_sha256": "90eeb711b5dd946828e3586b2eafd98cfac8d7f3665bc299e8bbc33fb2592f16",
   "files": [
     {
       "path": "private/ai-lab-secret.evaluation.json",
@@ -34,7 +34,7 @@
     },
     {
       "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/final_runtime_recovery_manifest.json",
-      "sha256": "fc954007d76d721730f0a6c05931f5892d2e85542891862d67e29b2917015476",
+      "sha256": "2718cfa68db658358b3ef0422e18665fad36d49fa6bfec5e56f450f4e26f3cae",
       "bytes": 1754
     },
     {
@@ -59,7 +59,7 @@
     },
     {
       "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_v5_game_app.py",
-      "sha256": "086fbc2e4388324beaa36e2ca36e5fd8748afbf2140f5c6d776661882f9d7f6b",
+      "sha256": "93af1f8a315edb41f9995ebe16ba4441bcdc2ea6979c1bd1f92f3add1a068ea4",
       "bytes": 3033
     },
     {
@@ -124,12 +124,12 @@
     },
     {
       "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/train_v3_fast.py",
-      "sha256": "f5e69fc18f11037063d6c03653b89093e02ea9a644a85f4087415d0a0c0b680f",
+      "sha256": "c0bb829ddd6e84e7e5518315096319db2be7e690b449854fbb1abc04106aa01a",
       "bytes": 11895
     },
     {
       "path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/training_runs/qwen3_8b_persona_v3_fast/adapter/adapter_config.json",
-      "sha256": "78490699109e98deaab1196d74136d13cf427ecc64e57d50a7de9b5d4fb0684f",
+      "sha256": "6e4d4dfbb75910533b2823fa205c074878aa0c4734adab088b1cc7b1c088d5d9",
       "bytes": 1271
     },
     {
@@ -139,7 +139,7 @@
     },
     {
       "path": "private/persona_sft_v2/evaluate_qwen3_8b_persona.py",
-      "sha256": "be61e2abf0c1118dd915daeda449b68ebaeea6071858bf7ddebbac4ef7665254",
+      "sha256": "40f0441048a99925ce704bb004a79da5c2c9d549acdd0f38064d77d6af0b8cf2",
       "bytes": 10539
     },
     {
@@ -154,12 +154,12 @@
     },
     {
       "path": "private/persona_sft_v2/train_qwen3_8b_persona.py",
-      "sha256": "9ad483a80b9e05a6afd069dbced0aa404f1566ccdf8ef1480ef04f381fe09c04",
+      "sha256": "785a690b77d6f04daefc3ab4638ccac9b36e80d995f6e3b5dc724fba38d5a9a2",
       "bytes": 13502
     },
     {
       "path": "private/persona_sft_v2/training_runs/qwen3_8b_persona_v1/adapter/adapter_config.json",
-      "sha256": "7936953c0b28ba67f2ff63445305ef390b47f9f90102abd78b740092caf46151",
+      "sha256": "acb42e21218d78ee8a117eac584f69ad4de7dfae1f9c2c4fe5ffe74d9afe0a0e",
       "bytes": 1271
     },
     {
@@ -229,17 +229,17 @@
     },
     {
       "path": "private/persona_sft_v3/train_qwen3_8b_persona_v2.py",
-      "sha256": "1103469e70c287f6a6b4551423e9418cddbffc989748fdb0cd1345835e5767aa",
+      "sha256": "1fe2dcc0837fbd8a6b23304d615d21161c7f282c20aa22a6ce415b7c74bdd9d6",
       "bytes": 14247
     },
     {
       "path": "private/persona_sft_v3/train_qwen3_8b_persona_v2_r1.py",
-      "sha256": "6dce7a85131999ace3587fa51edc95b218f22086762c4dce1ae78a444e99f812",
+      "sha256": "68bfd37a0f8338584097ce8f4c39eed583b43eedd87df0f897b8105eab6724d0",
       "bytes": 16151
     },
     {
       "path": "private/persona_sft_v3/training_runs/qwen3_8b_persona_v2_r1/adapter/adapter_config.json",
-      "sha256": "a89971e1f3a1f7545bb92e3d705f5f77a8052855dc00e929c69be699738b1fc5",
+      "sha256": "9d6b0843c4b5ddf9186c62cd656865ac6d52faba53b24f9130bc7237a79a3fe3",
       "bytes": 1271
     },
     {
@@ -304,7 +304,7 @@
     },
     {
       "path": "private/vlm_integration/case_explanation_v3_run.txt",
-      "sha256": "5f83e4191b9c50b21c395e4b086832149b4ad38c77c6ccc0e15bdc4463f389fa",
+      "sha256": "596b75e7e5a7f29fb315a3738276bbc67623382be5ded4dd18e10317436277e4",
       "bytes": 81
     },
     {
@@ -324,7 +324,7 @@
     },
     {
       "path": "private/vlm_integration/case_story_v2_run.txt",
-      "sha256": "52c88d4fae20cc423487a42ea023bb1608dbe179658b58014dbc2ed7e433b6c3",
+      "sha256": "812055db789b714ddabfb6874761f30376634a66a53ebbb7567fe564020a4458",
       "bytes": 75
     },
     {

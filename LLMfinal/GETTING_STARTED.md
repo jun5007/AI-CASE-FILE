@@ -54,7 +54,7 @@ python3.12 LLMfinal/reproducibility/run_cpu_review.py --work-dir "$HOME/AI_CASE_
 
 ## 2. 최종 게임 실행 (Linux GPU)
 
-원래 실험 환경: Ubuntu 24.04.3, Python 3.12.3, RTX 4070 12GB. CUDA Toolkit, CMake, C++ 컴파일러, Git LFS, curl, ss 등 시스템 도구가 필요하다. 새 실행 폴더와 모델 다운로드를 위한 충분한 저장 공간이 필요하다. 비공개 저장소 열람 권한도 필요하다.
+원래 실험 환경: Ubuntu 24.04.3, Python 3.12.3, RTX 4070 12GB. CUDA Toolkit, CMake, C++ 컴파일러, Git LFS, curl, ss 등 시스템 도구가 필요하다. 새 실행 폴더와 모델 다운로드를 위한 충분한 저장 공간이 필요하다.
 
 ```bash
 git clone https://github.com/jun5007/AI-CASE-FILE.git

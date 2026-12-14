@@ -4,7 +4,7 @@
     "path": "models/v1/adapter_config.json",
     "original_server_path": "private/persona_sft_v2/training_runs/qwen3_8b_persona_v1/adapter/adapter_config.json",
     "bytes": 1271,
-    "sha256": "7936953c0b28ba67f2ff63445305ef390b47f9f90102abd78b740092caf46151"
+    "sha256": "acb42e21218d78ee8a117eac584f69ad4de7dfae1f9c2c4fe5ffe74d9afe0a0e"
   },
   {
     "version": "v1",
@@ -25,7 +25,7 @@
     "path": "models/v2/adapter_config.json",
     "original_server_path": "private/persona_sft_v3/training_runs/qwen3_8b_persona_v2_r1/adapter/adapter_config.json",
     "bytes": 1271,
-    "sha256": "a89971e1f3a1f7545bb92e3d705f5f77a8052855dc00e929c69be699738b1fc5"
+    "sha256": "9d6b0843c4b5ddf9186c62cd656865ac6d52faba53b24f9130bc7237a79a3fe3"
   },
   {
     "version": "v2",
@@ -46,7 +46,7 @@
     "path": "models/v3/adapter_config.json",
     "original_server_path": "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/training_runs/qwen3_8b_persona_v3_fast/adapter/adapter_config.json",
     "bytes": 1271,
-    "sha256": "78490699109e98deaab1196d74136d13cf427ecc64e57d50a7de9b5d4fb0684f"
+    "sha256": "6e4d4dfbb75910533b2823fa205c074878aa0c4734adab088b1cc7b1c088d5d9"
   },
   {
     "version": "v3",

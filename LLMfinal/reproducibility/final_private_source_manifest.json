@@ -1,7 +1,6 @@
 {
-  "source_commit": "e38e66340f1e83d237b55eefe46aa050c1ec7491",
   "tracked_private_files": 161,
-  "hash_basis": "Committed Git file bytes",
+  "hash_basis": "Current redacted Git file bytes; original bytes remain in local restricted backup",
   "files": [
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/compact_actor_v4_r4.py",
@@ -36,7 +35,7 @@
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_v5_game_app.py",
       "bytes": 3033,
-      "sha256": "086fbc2e4388324beaa36e2ca36e5fd8748afbf2140f5c6d776661882f9d7f6b"
+      "sha256": "93af1f8a315edb41f9995ebe16ba4441bcdc2ea6979c1bd1f92f3add1a068ea4"
     },
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/social_router_v3.py",
@@ -111,32 +110,32 @@
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/train_v3_fast.py",
       "bytes": 11895,
-      "sha256": "f5e69fc18f11037063d6c03653b89093e02ea9a644a85f4087415d0a0c0b680f"
+      "sha256": "c0bb829ddd6e84e7e5518315096319db2be7e690b449854fbb1abc04106aa01a"
     },
     {
       "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step106.py",
       "bytes": 10275,
-      "sha256": "76965d7af7b330cd966790f7913dfa401f2a504e1519f64102f8fced73f4113e"
+      "sha256": "c11d67854ee3d996aad9a238d57880180601fd67f89578e8735666e989ed18ba"
     },
     {
       "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step108.py",
       "bytes": 10275,
-      "sha256": "2b61b1015a55b12bfe823042c068ce27df5d0617d306d578ae3a653afe028310"
+      "sha256": "133c4e935770eea0e56b5d837079a1afd2164316d814fa74451ac653e8547f8f"
     },
     {
       "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step123.py",
       "bytes": 13158,
-      "sha256": "4fb15f192c9510a039a658770756c0e1b8fe42ce3c9636a05d9bacac67e6cd63"
+      "sha256": "7f757757824c63c92944e165097fa2a180ad212a448bced1f685e52d7cb00d12"
     },
     {
       "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_step99.py",
       "bytes": 10271,
-      "sha256": "1908614b3e6825ceb6f095b4de81c49c007c6cbe78eee9ede09e97dc5a5ea14c"
+      "sha256": "8031e03e7d6f0b05356a4f68758a87ccea8695a2284046be40ca668d4cfcf72a"
     },
     {
       "path": "LLMfinal/private/llm_sft_v1/train_qwen3_8b_v2_step157.py",
       "bytes": 13162,
-      "sha256": "8d981235f03d66c0053d9d4b03bfe7318267c0befbc662be66a27b93a3b10d61"
+      "sha256": "36edcd9762b5272141952bb8ecb876dd077ab1e369647c9d157f894ee5ce9d44"
     },
     {
       "path": "LLMfinal/private/persona_sft_v2/build_dataset.py",
@@ -146,7 +145,7 @@
     {
       "path": "LLMfinal/private/persona_sft_v2/evaluate_qwen3_8b_persona.py",
       "bytes": 10539,
-      "sha256": "be61e2abf0c1118dd915daeda449b68ebaeea6071858bf7ddebbac4ef7665254"
+      "sha256": "40f0441048a99925ce704bb004a79da5c2c9d549acdd0f38064d77d6af0b8cf2"
     },
     {
       "path": "LLMfinal/private/persona_sft_v2/prepare_tokens.py",
@@ -161,7 +160,7 @@
     {
       "path": "LLMfinal/private/persona_sft_v2/train_qwen3_8b_persona.py",
       "bytes": 13502,
-      "sha256": "9ad483a80b9e05a6afd069dbced0aa404f1566ccdf8ef1480ef04f381fe09c04"
+      "sha256": "785a690b77d6f04daefc3ab4638ccac9b36e80d995f6e3b5dc724fba38d5a9a2"
     },
     {
       "path": "LLMfinal/private/persona_sft_v3/dataset/audit_candidates.py",
@@ -231,12 +230,12 @@
     {
       "path": "LLMfinal/private/persona_sft_v3/train_qwen3_8b_persona_v2.py",
       "bytes": 14247,
-      "sha256": "1103469e70c287f6a6b4551423e9418cddbffc989748fdb0cd1345835e5767aa"
+      "sha256": "1fe2dcc0837fbd8a6b23304d615d21161c7f282c20aa22a6ce415b7c74bdd9d6"
     },
     {
       "path": "LLMfinal/private/persona_sft_v3/train_qwen3_8b_persona_v2_r1.py",
       "bytes": 16151,
-      "sha256": "6dce7a85131999ace3587fa51edc95b218f22086762c4dce1ae78a444e99f812"
+      "sha256": "68bfd37a0f8338584097ce8f4c39eed583b43eedd87df0f897b8105eab6724d0"
     },
     {
       "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_cctv_final.py",
@@ -808,5 +807,6 @@
       "bytes": 494,
       "sha256": "6f6adb378d56ec39d7ebe5a1943b237d91d3ab5a777293aff604a746009e5e81"
     }
-  ]
+  ],
+  "source_commit_before_redaction": "e38e66340f1e83d237b55eefe46aa050c1ec7491"
 }
