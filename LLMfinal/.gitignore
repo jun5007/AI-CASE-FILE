@@ -21,3 +21,8 @@ source/static/assets/
 !datasets/v1_initial_candidate/train.jsonl
 !datasets/v1_initial_candidate/dev.jsonl
 !datasets/v1_initial_candidate/test.jsonl
+
+# AI Hub-derived data: do not commit
+/datasets/v3_tokenized/
+/reproducibility/fast_sampling_map.json
+/reproducibility/original_example_ids.json
