@@ -84,25 +84,24 @@ V1 and V2:
       reproducibility/prepare_training.py \
       --training-root "$TRAIN_ROOT"
 
-V3 tokenized train/dev files and their manifest are registered in
-`datasets/v3_tokenized/`. Their presence does not establish AI Hub
-redistribution permission. Confirm permitted access and use before
-providing or using these files. In an authorized environment, from
-LLMfinal, use the following path directly:
+Historical V3 tokenized data and sampling maps are not included in the current tree. Obtain authorized local inputs before attempting exact historical reproduction. For the original training script:
 
     "$TRAIN_ROOT/.venv-train/bin/python" \
       reproducibility/prepare_training.py \
       --training-root "$TRAIN_ROOT" \
-      --v3-tokenized "$PWD/datasets/v3_tokenized"
+      --v3-tokenized /path/to/authorized/tokenized
 
-Alternatively, obtain the original data through AI Hub and reconstruct
-the tokenized files using `reproducibility/reproduce_v3_dataset.py`.
-Exact reconstruction requires the original ZIP and historical sampling
-and example ID maps, subject to permitted access and use. See the main
-README for the verified Windows preprocessing environment. The original
-ZIP and processed dialogue text are not included in this repository.
-Training does not require reconstruction if authorized tokenized files
-are already available.
+Historical reconstruction requires the original ZIP and both original maps, supplied locally via --sampling-map and --id-map to reproduce_v3_dataset.py.
+
+For a NEW V3-style experiment from independently authorized AI Hub data (not the historical selection or model), use Python with Transformers 5.22.1 for preprocessing:
+
+    python reproducibility/prepare_v3_from_aihub.py --raw-zip /path/to/original.zip --output-dir /path/to/new_data
+
+Then, using a dedicated GPU training root and its pinned model and training environment, run preflight:
+
+    "$TRAIN_ROOT/.venv-train/bin/python" training/v3/train_new_v3.py --tokenized /path/to/new_data/tokenized --training-root "$TRAIN_ROOT"
+
+Only on an authorized dedicated GPU, after preflight, append --train to start the new experiment. It calls the original training function with separately checked data, keeps historical results separate, and refuses to overwrite an existing run. The new dataset and training path have not been run on the actual AI Hub ZIP or GPU. Keep all generated data outside the repository.
 
 Official dataset:
 https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71302
