@@ -6,7 +6,7 @@
 - V1/V2 tokenized datasets: included.
 - V3 raw, processed and tokenized data: preserved locally.
 - V3 independent Windows reproduction: 6/6 SHA256 matches.
-- V3 sampling and example ID maps: sharing permission pending.
+- V3 tokenized files and historical maps: excluded from current tree; preserve authorized originals locally. New map-free preprocessing is available in ../reproducibility/prepare_v3_from_aihub.py.
 - See [current submission guide](../README.md).
 
 > The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
