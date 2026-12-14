@@ -1,22 +1,21 @@
 {
   "date": "2026-12-14",
   "edition": "10-page final report, student identifier omitted",
-  "registration_status": "Exact report bytes verified in the registration working tree; remote registration requires git commit and push.",
+  "registration_status": "Local rights-safe candidate; remote registration pending",
   "files": [
     {
       "name": "AI_CASE_FILE_Report_20261214_Public_Final.pdf",
-      "bytes": 1528708,
-      "sha256": "ce73a263aedfa21c4525c2d75cfa83c4ded1ae2a78a34889c8d9aa181c257713"
+      "bytes": 378239,
+      "sha256": "12b5114a539d21fc675599b8443a08801d7598923fd1c519a9c82b82e1cf483f"
     },
     {
       "name": "AI_CASE_FILE_Report_20261214_Public_Final.docx",
-      "bytes": 2660470,
-      "sha256": "237b507028ea5a60745f08b70343c15ded5e55dbdd10b868ee33772b89c0970b"
+      "bytes": 90389,
+      "sha256": "22d2472327a933f4522d449ad60115352d88c5c9dd290bc230d1c0a98a74fa7a"
     }
   ],
   "notes": [
-    "PDF has 10 pages. Student identifier absent in extracted PDF text and DOCX XML/relationships.",
-    "This is not a clearance of asset rights or repository history.",
-    "Submission copies with student identifier remain local. Historical December 11 reports are preserved in private repository."
+    "Original text and reported metrics retained; embedded visuals replaced pending rights clearance.",
+    "Original reports preserved in local backup."
   ]
 }

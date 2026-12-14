@@ -29,6 +29,7 @@ V1 초기 후보의 원본 생성기 재실행 결과를 `v1_initial_candidate/`
 - [AI Hub 페르소나 대화](https://aihub.or.kr/aihubdata/data/view.do?dataSetSn=71302) / [FAQ](https://aihub.or.kr/aihubnews/faq/list.do) / [이용정책](https://aihub.or.kr/intrcn/guid/usagepolicy.do). 이 연구는 과학기술정보통신부 재원과 한국지능정보사회진흥원 지원으로 구축된 AI Hub 페르소나 대화 데이터를 활용하였다. 신청 및 재배포 조건 준수 필요.
 - [C.R.I.M.E. 연구기관 레코드](https://research.birmingham.ac.uk/en/datasets/crime-the-corpus-of-recorded-investigative-media-and-evidence-bas/) — 특징 참고 자료, 직접 학습 원문 아님.
 - 자체 합성 V1 후보는 원본 스크립트의 `synthetic_fictional` 표기 및 실제 사건 정답 미사용 선언을 확인했다. 선택한 파일에 대한 민감 패턴 검사 통과; 개인정보 및 외부 권리의 포괄적 법적 검증을 의미하지 않는다. 공개 승인은 별도 필요.
+- 2026-12-15 공개 후보 점검: V1 `build_dataset.py`와 V2 `dataset/*.py`의 확인한 생성 경로는 저장소에 적힌 한국어 시나리오·페르소나·답변 템플릿을 로컬에서 조합하며 외부 모델 API 호출은 없다. V2의 C.R.I.M.E.는 특징 참고로 기록되어 있고 원문 직접 학습은 확인되지 않았다. 최종 검수본의 모든 문장이 생성 코드에서 그대로 나왔는지는 입증하지 못했다. 작성자는 ChatGPT·Codex의 공동 개발 보조를 밝혔다. [OpenAI 이용약관](https://openai.com/policies/terms-of-use/)은 이용자에게 출력물 권리를 부여하는 동시에 입력 및 제3자 권리 준수 책임을 둔다. 이 코드·자료를 외부 원문의 재배포 허락으로 해석하지 않는다.
 
 ## 품질·누출 검토
 V1 초기 후보의 시나리오/질문 정확 일치 기준 분리 검사가 통과했다. V3 R1 토큰화는 원본 기록상 그룹 중복 0, 학습·검증 1,000/200 수용, assistant-only loss 적용. 최초 시도에서 마스킹 실패(학습 873, 검증 175)가 발생해 R1에서 수정했다. BASIC_REGEX_ONLY는 익명화 보증이 아니며 의미 중복·독립적 사람 평가 및 전체 학습 재실행은 미완료다.
