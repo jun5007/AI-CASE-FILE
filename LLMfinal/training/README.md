@@ -31,7 +31,7 @@ V1, V2 R1, V3 fast 학습에 사용한 실제 스크립트의 검토 사본이�
 - 원본 서버와 동일한 Qwen3-8B 모델 및 토크나이저 스냅샷, 승인된 전처리 데이터와 manifest.
 - 루트 경로 `AI_CASE_PROJECT_ROOT` 지정. 스크립트는 원본의 `private/` 데이터/출력 구조를 기대한다.
 - GPU 및 패키지 버전: [개발 환경](../docs/DEVELOPMENT_ENVIRONMENT.md).
-- 원본 학습 데이터·어댑터 가중치 미포함. 배포 및 학습 이용권한 별도 확인 필요.
+- 이 절은 당시 준비 조건 기록이다. 현재 V1/V2 토큰화 데이터와 V1/V2/V3 어댑터는 포함되며, V3 학습 데이터는 이용자가 별도 승인받아야 한다. 배포 및 학습 이용권한은 자료별로 확인해야 한다.
 
 사본 3개는 AST 문법 검사 통과. 학습 재실행 및 동일 결과 재현은 미검증. 원본의 step별 로그는 [V1](../research/evidence/training_v1.json), [V2](../research/evidence/training_v2.json), [V3](../research/evidence/training_v3.json)에 보존된 필드를 확인할 수 있다.
 

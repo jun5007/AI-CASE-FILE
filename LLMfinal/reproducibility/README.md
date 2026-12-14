@@ -1,8 +1,8 @@
 # 연구 재현 안내 (2026-12-11)
 
-## Current submission status (2026-12-14)
+## Current submission status (2026-12-15)
 
-Quick file-only inspection: `python reproducibility/check_submission.py --metadata-only` from LLMfinal. This new script has not yet been run in a fresh clone. It does not execute models. V3 inputs and maps are excluded from the current tree. V1/V2 verification defaults resolve submitted datasets/ directories; for authorized historical V3 input use `verify_dataset.py v3_tokenized --directory /path/to/authorized/tokenized`. A new map-free pipeline is available in prepare_v3_from_aihub.py. See the main guide. See GETTING_STARTED.md for scope.
+Quick file-only inspection: `python reproducibility/check_submission.py --metadata-only` from LLMfinal. The full submission checker passed 236 checks in an anonymous fresh clone of the original public tree and in the locally redacted candidate. It does not execute models. V3 inputs and maps are excluded from the candidate history. V1/V2 verification defaults resolve submitted datasets/ directories; for authorized historical V3 input use `verify_dataset.py v3_tokenized --directory /path/to/authorized/tokenized`. A new map-free pipeline is available in prepare_v3_from_aihub.py. See the main guide and GETTING_STARTED.md for scope.
 
 Current reproduction entry points:
 - prepare_runtime.py
@@ -55,7 +55,7 @@ python reproducibility/verify_dataset.py v2_reviewed --directory datasets/v2_rev
 [기대 설정·학습 결과](expected_metrics.json)와 새 실행의 데이터 개수, steps, loss, GPU 메모리 및 어댑터 해시를 비교한다. 동일 시드라도 GPU·라이브러리의 비결정성 때문에 동일 바이트 가중치가 보장되지 않는다. 새 응답의 독립적 의미 품질 평가는 별도로 수행한다.
 
 ## 6. 검증 기록
-[validation.json](validation.json) — 실제 로컬 후보 재생성, 해시 검사, 실패 경로 테스트 및 소스 문법 검사 결과. 원본 데이터 공개 권리와 전체 학습/배포 재현은 미완료이며 저장소는 비공개 검토용이다.
+[validation.json](validation.json) — 당시 로컬 후보 재생성, 해시 검사, 실패 경로 테스트 및 소스 문법 검사 결과를 기록한 역사적 문서다. 전체 학습/배포 재현은 현재도 미검증이다. 최신 공개 검토 범위는 [공개 제출 안전성 점검](../docs/PUBLIC_RELEASE_AUDIT_20261215.md)을 따른다.
 
 ## 7. 벤치마크 복원 검증 (2026-12-12)
 
