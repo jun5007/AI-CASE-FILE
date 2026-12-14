@@ -9,7 +9,7 @@ LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트.
 
 ## 1. 주요 제출 자료
 
-**[최신 결과보고서 (2026-12-14)](docs/report/FINAL_REPORT_20261214.md)** — 기존 보고서와 12월 13일 실측 결과를 통합한 최신 본문.
+**[최신 결과보고서 (2026-12-14)](docs/report/README.md)** — 학교 서버 실제 모델 실행과 12월 14일 독립 Windows CPU 검증을 구분한 최신 보고서. [Markdown 본문](docs/report/FINAL_REPORT_20261214.md).
 
 ![기존 게임의 실제 현장 화면](docs/images/02_scene.png)
 
@@ -188,6 +188,8 @@ GPU 학습은 별도 사용 승인 및 안전 조건을 충족해야 한다.
 | Adaptive RAG Recall@3 | 0.84375 |
 | Adaptive RAG MRR@3 | 0.82292 |
 | Final server pytest | 434 passed, 40.68 seconds |
+| Independent Windows CPU tests | 433 passed, 1 POSIX-only skip, 0 failed; 26.27 seconds |
+| Independent Windows browser | Rule-based scene, evidence, three suspects, detective UI observed |
 | VLM evidence analysis | 5/5 actual model execution |
 | Embedding | 1024-dimensional vectors |
 | Judge | Deterministic rubric and LLM review verified |
