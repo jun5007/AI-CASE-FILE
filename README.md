@@ -8,7 +8,7 @@
 
 **[LLMfinal — 교수님 검토용 전체 제출 폴더](LLMfinal/)**
 
-[최신 결과보고서 (2026.12.14)](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [최종 PPT 49장](LLMfinal/presentation/AI_CASE_FILE_Final_Presentation.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
+[최신 결과보고서 (2026.12.14)](LLMfinal/docs/report/README.md) · [Markdown 본문](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [최종 PPT 49장](LLMfinal/presentation/AI_CASE_FILE_Final_Presentation.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
 
 ## 무엇을 만들었는가
 
