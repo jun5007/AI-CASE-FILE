@@ -2,7 +2,7 @@
 
 ## Current submission status (2026-12-14)
 
-Quick file-only inspection: `python reproducibility/check_submission.py --metadata-only` from LLMfinal. This new script has not yet been run in a fresh clone. It does not execute models. V3 data may be inspected with `--include-v3` only where permitted. V1/V2/V3 dataset verification defaults now resolve the submitted datasets/ directories; `--directory` can override them. See GETTING_STARTED.md for scope.
+Quick file-only inspection: `python reproducibility/check_submission.py --metadata-only` from LLMfinal. This new script has not yet been run in a fresh clone. It does not execute models. V3 inputs and maps are excluded from the current tree. V1/V2 verification defaults resolve submitted datasets/ directories; for authorized historical V3 input use `verify_dataset.py v3_tokenized --directory /path/to/authorized/tokenized`. A new map-free pipeline is available in prepare_v3_from_aihub.py. See the main guide. See GETTING_STARTED.md for scope.
 
 Current reproduction entry points:
 - prepare_runtime.py
