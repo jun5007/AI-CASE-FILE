@@ -9,13 +9,21 @@ LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트.
 
 ## 1. 주요 제출 자료
 
+**[최신 결과보고서 (2026-12-14)](docs/report/FINAL_REPORT_20261214.md)** — 기존 보고서와 12월 13일 실측 결과를 통합한 최신 본문.
+
+![기존 게임의 실제 현장 화면](docs/images/02_scene.png)
+
+*발표에 사용한 Ultimate 버전 화면이며, 최신 버전 신규 촬영은 아니다.*
+
+GPU 없이 파일·기록을 점검하려면 저장소 루트에서 `python LLMfinal/reproducibility/check_submission.py --metadata-only`를 실행한다. 이 검사는 실제 게임 실행이나 GPU 재학습이 아니다.
+
 처음 검토하는 경우 [시작 가이드](GETTING_STARTED.md)를 먼저 참고한다.
 게임 실행은 이미 학습한 모델을 사용하며, 재학습은 별도 선택 사항이다.
 
 - [고화질 최종 발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation.pptx)
 - [경량 발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)
-- [연구보고서 PDF](docs/report/AI_CASE_FILE_Final_Report.pdf)
-- [연구보고서 Word](docs/report/AI_CASE_FILE_Final_Report.docx)
+- [기존 연구보고서 PDF (12월 11일)](docs/report/AI_CASE_FILE_Final_Report.pdf)
+- [기존 연구보고서 Word (12월 11일)](docs/report/AI_CASE_FILE_Final_Report.docx)
 - [게임 소스코드](source/)
 - [최종 런타임 코드](private/)
 - [학습 데이터](datasets/)
