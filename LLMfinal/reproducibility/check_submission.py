@@ -160,8 +160,8 @@ def main():
     print("=== Presentation and report structure ===")
     slidesets = []
     for name, sha in {
-        "AI_CASE_FILE_Final_Presentation.pptx": "9d080e2d16d7b08aabb348090e1ab3b672c9d80a6b452ae23f98a04eeb5a7736",
-        "AI_CASE_FILE_Final_Presentation_compact.pptx": "4cc74cf0037bac599ceb4850615f114f7f483efa4fae8de726fda06e7c9e3741",
+        "AI_CASE_FILE_Final_Presentation.pptx": "0955d81e786f8721186e5f683115864a28e09cfed89fd8f1df06324741484b92",
+        "AI_CASE_FILE_Final_Presentation_compact.pptx": "59e0d53a8926f810c09ad2c5bdabb94b536578f389ba373eaf78350a3e5992dd",
     }.items():
         path = ROOT / "presentation" / name
         with zipfile.ZipFile(path) as archive:
