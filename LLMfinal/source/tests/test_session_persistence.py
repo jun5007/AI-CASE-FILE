@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 import pytest
@@ -56,6 +57,10 @@ def test_invalid_session_id_rejected(tmp_path: Path):
         store.load("../../outside")
 
 
+@pytest.mark.skipif(
+    os.name != "posix",
+    reason="POSIX permission bits are not Windows ACLs; Windows ACL security is not verified",
+)
 def test_private_file_permissions(tmp_path: Path):
     store = SessionSnapshotStore(tmp_path / "sessions")
     session = SessionState(id="c" * 32, case_id="ai-lab-secret")
