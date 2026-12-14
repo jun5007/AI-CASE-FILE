@@ -113,6 +113,10 @@ Adaptive가 이 질문군에서 더 높은 평균 회수율을 보였지만 표�
 
 근거: [서버 검증 기록](../../research/verified_originals/final_runtime/), [JUnit XML](../../research/verified_originals/final_runtime/pytest_results_retry.xml), [V3 복원 기록](../../reproducibility/v3_windows_reproduction_result.json).
 
+### 독립 Windows CPU 재현 검증 (12월 14일)
+
+새 저장소 복제본과 Python 3.12.16 가상환경에서 패키지 설치 및 pip check가 성공했다. 최초 전체 테스트는 433 통과, 1 실패(27.62초)였다. 실패 원인은 POSIX 파일 권한 비트 검사였다. 해당 검사를 POSIX 전용으로 한정하고 새로운 복제본과 가상환경에서 다시 실행한 결과, 433 통과 / 1 제외 / 0 실패(26.27초), 종료 코드 0을 확인했다. Linux 보안 검사는 유지했다. Windows ACL 보안과 실제 LLM·VLM GPU 추론은 별도 검증이 필요하다. [실행 결과 요약](../../research/windows_cpu_review_20261214.json)은 제공된 콘솔 기록을 정리한 것이며 원본 JUnit 파일은 로컬에 보관한다.
+
 ## 7. 제출 자료와 재현
 
 - [빠른 시작](../../GETTING_STARTED.md), [전체 구성·실행 명령](../../README.md).
