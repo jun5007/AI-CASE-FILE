@@ -22,7 +22,7 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 
 `LLMfinal` 폴더 안이라면 `python reproducibility/check_submission.py --metadata-only`를 사용한다. 모델의 Git LFS 포인터·해시 매니페스트, 필수 소스·문법, 등록된 V1/V2 입력, 보존된 RAG 원시 순위에서 재계산한 지표, JUnit 기록, PPT 구조를 점검한다. `--metadata-only` 없이 실행하면 실제 모델 파일 바이트를 검사하므로 Git LFS 다운로드가 필요하다. V3 역사적 입력은 기본 검사에서 제외하며, 승인된 외부 로컬 토큰화 경로를 이용해 별도로 검증한다.
 
-`SUBMISSION_FILE_CHECK: PASS`는 위 파일 및 기록 확인의 성공이며, 새 게임 실행이나 GPU 학습, 내용 품질 및 미디어 재생 검증을 의미하지 않는다. 12월 14일 추가한 이 통합 검사기는 아직 새 로컬 복제본에서 실행 확인하지 않았다. 원격 RAG 원시 순위 재계산 및 모델 포인터 검증은 별도로 완료했다.
+`SUBMISSION_FILE_CHECK: PASS`는 위 파일 및 기록 확인의 성공이며, 새 게임 실행이나 GPU 학습, 내용 품질 및 미디어 재생 검증을 의미하지 않는다. 12월 14일 Windows 로컬 저장소에서 통합 검사기와 보존 실험 재계산을 실행하여 모두 종료 코드 0을 확인했고 Git LFS fsck도 통과했다. 이는 당시 커밋 5271c6a의 결과이다.
 
 ## CPU 전용 체험 및 독립 환경 검사 (Windows/Linux)
 
@@ -32,6 +32,14 @@ Windows PowerShell:
 
 ```powershell
 py -3.12 LLMfinal/reproducibility/run_cpu_review.py --work-dir "$env:USERPROFILE\AI_CASE_FILE_CPU_REVIEW" --mode both --full
+```
+
+`py` 실행기가 없는 Anaconda 환경에서는 다음을 사용할 수 있다(이미 생성한 환경이면 첫 명령 생략).
+
+```powershell
+conda create -n ai_case_review312 python=3.12 pip -y
+$work = Join-Path $env:USERPROFILE ("AI_CASE_FILE_CPU_REVIEW_" + (Get-Date -Format yyyyMMdd_HHmmss))
+conda run --no-capture-output -n ai_case_review312 python LLMfinal/reproducibility/run_cpu_review.py --work-dir "$work" --mode both --full
 ```
 
 Linux:
