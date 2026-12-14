@@ -59,11 +59,21 @@ def main():
 
     parser.add_argument("--raw-zip", type=Path, required=True)
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument("--sampling-map", type=Path, required=True,
+                        help="Locally authorized historical sampling map")
+    parser.add_argument("--id-map", type=Path, required=True,
+                        help="Locally authorized historical example ID map")
 
     args = parser.parse_args()
 
     raw_zip = args.raw_zip.resolve()
     output = args.output_dir.resolve()
+    if output.is_relative_to(ROOT.parent):
+        raise SystemExit("Output must be outside the repository.")
+    for path, digest in [(args.sampling_map, "90f8bffcfe739fe009173a873099b4bb95fb1c5ac1cd03c11ed8494819d66061"),
+                         (args.id_map, "5fedda53d0bd4e187b86457f84175b9f59b325acb4c7fb9b2c832a3ac916b18a")]:
+        if sha256(path) != digest:
+            raise SystemExit("Historical mapping hash mismatch")
 
     if output.exists() and any(output.iterdir()):
         raise SystemExit(
@@ -117,7 +127,7 @@ def main():
     run(
         SCRIPTS / "rebuild_v3_preprocessing.py",
         "--raw-root", raw_root,
-        "--sampling-map", REPRO / "fast_sampling_map.json",
+        "--sampling-map", args.sampling_map.resolve(),
         "--output-dir", output / "processed",
     )
 
@@ -128,7 +138,7 @@ def main():
         "--input-dir", output / "processed",
         "--model-dir", MODEL,
         "--output-dir", output / "tokenized",
-        "--id-map", REPRO / "original_example_ids.json",
+        "--id-map", args.id_map.resolve(),
     )
 
     print("\n===== EXACT REPRODUCTION CHECK =====", flush=True)
