@@ -1,6 +1,8 @@
 # 재현성 및 공개 점검
 
-## Current submission status (2026-12-13)
+## Current submission status (2026-12-14)
+
+The V3 tokenized data and maps were added in commit f16ef73. This does not establish redistribution permission. The provider's official FAQ restricts redistribution of original and simply processed data: https://aihub.or.kr/aihubnews/faq/list.do . A separate permission review for tokenized data and maps is required. Do not make the repository public before this review and review of personal information, images, private source and all Git history. Deleting files in a new commit alone does not remove them from history.
 
 This document preserves historical release review records.
 The private submission now contains recovered source,
