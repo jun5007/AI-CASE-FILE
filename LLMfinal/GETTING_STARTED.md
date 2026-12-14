@@ -10,7 +10,7 @@
 - 실험 원본 증빙: `research/verified_originals/`
 - 최신 발표자료: 49장 고화질 및 경량본
 
-AI Hub 원본 ZIP 및 전처리된 대화 원문은 포함하지 않는다. V3 토큰화 데이터와 매핑의 공유 허가는 별도 확인이 필요하다. 이미 학습한 모델로 게임을 실행할 때는 이 외부 학습 데이터가 필요하지 않다.
+AI Hub 원본 ZIP, 전처리된 대화, V3 토큰화 데이터와 매핑은 최신 트리에 포함하지 않는다. 공식 다운로드 링크 및 코드만 제공한다. 이미 학습한 모델로 게임을 실행할 때는 이 외부 학습 데이터가 필요하지 않다.
 
 ## GPU 없이 먼저 점검하기
 
@@ -20,9 +20,29 @@ Git으로 복제한 저장소에서 Python 3.9 이상을 사용한다. 저장소
 python LLMfinal/reproducibility/check_submission.py --metadata-only
 ```
 
-`LLMfinal` 폴더 안이라면 `python reproducibility/check_submission.py --metadata-only`를 사용한다. 모델의 Git LFS 포인터·해시 매니페스트, 필수 소스·문법, 등록된 V1/V2 입력, 보존된 RAG 원시 순위에서 재계산한 지표, JUnit 기록, PPT 구조를 점검한다. `--metadata-only` 없이 실행하면 실제 모델 파일 바이트를 검사하므로 Git LFS 다운로드가 필요하다. V3 토큰화 파일과 매핑은 접근 및 이용이 허용된 환경에서만 `--include-v3`를 추가한다.
+`LLMfinal` 폴더 안이라면 `python reproducibility/check_submission.py --metadata-only`를 사용한다. 모델의 Git LFS 포인터·해시 매니페스트, 필수 소스·문법, 등록된 V1/V2 입력, 보존된 RAG 원시 순위에서 재계산한 지표, JUnit 기록, PPT 구조를 점검한다. `--metadata-only` 없이 실행하면 실제 모델 파일 바이트를 검사하므로 Git LFS 다운로드가 필요하다. V3 역사적 입력은 기본 검사에서 제외하며, 승인된 외부 로컬 토큰화 경로를 이용해 별도로 검증한다.
 
 `SUBMISSION_FILE_CHECK: PASS`는 위 파일 및 기록 확인의 성공이며, 새 게임 실행이나 GPU 학습, 내용 품질 및 미디어 재생 검증을 의미하지 않는다. 12월 14일 추가한 이 통합 검사기는 아직 새 로컬 복제본에서 실행 확인하지 않았다. 원격 RAG 원시 순위 재계산 및 모델 포인터 검증은 별도로 완료했다.
+
+## CPU 전용 체험 및 독립 환경 검사 (Windows/Linux)
+
+저장소 루트에서 Python 3.12를 이용한다. Git과 패키지 설치를 위한 인터넷 연결이 필요하다. GPU, API 키, 기반 모델 및 외부 학습 데이터는 필요하지 않다.
+
+Windows PowerShell:
+
+```powershell
+py -3.12 LLMfinal/reproducibility/run_cpu_review.py --work-dir "$env:USERPROFILE\AI_CASE_FILE_CPU_REVIEW" --mode both --full
+```
+
+Linux:
+
+```bash
+python3.12 LLMfinal/reproducibility/run_cpu_review.py --work-dir "$HOME/AI_CASE_FILE_CPU_REVIEW" --mode both --full
+```
+
+새 디렉터리에 현재 커밋을 별도 복제하고 새로운 가상환경을 설치한다. `--full`을 생략하면 기존 end-to-end 규칙 기반 시험만 실행한다. 성공 후 http://127.0.0.1:8000 에서 규칙 기반 게임을 체험할 수 있다(Ctrl+C 종료). `--mode test`는 테스트만, `--mode demo`는 체험만 수행한다. 이미 존재하는 폴더를 덮어쓰지 않는다.
+
+이 체험은 실제 LLM/VLM 추론을 하지 않는 기본 게임이며, 메타데이터 사진 설명을 사용한다. 새 환경에서의 CPU 시험 결과는 아직 확보하지 않았다. GPU 최종 버전과 별개로 검증한다.
 
 ## 2. 최종 게임 실행 (Linux GPU)
 
