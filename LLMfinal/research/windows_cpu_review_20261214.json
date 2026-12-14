@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-14",
+  "source": "User-provided PowerShell execution transcript; summarized, not original JUnit XML",
+  "environment": {
+    "os": "Windows",
+    "python": "3.12.16",
+    "fresh_checkout": true,
+    "new_venv": true,
+    "pip_check": "No broken requirements found",
+    "fastapi": "0.163.1",
+    "pydantic": "2.10.3",
+    "uvicorn": "0.54.0",
+    "pillow": "11.3.0",
+    "httpx": "0.28.1",
+    "pytest": "8.3.4"
+  },
+  "first_run": {
+    "commit": "5271c6affdb39fb4238b6ed8e286d7e0a928b41b",
+    "passed": 433,
+    "failed": 1,
+    "skipped": 0,
+    "seconds": 27.62,
+    "exit_code": 1,
+    "failure": "POSIX permission-bit assertion on Windows"
+  },
+  "second_run": {
+    "commit": "c8ef94898c1360d8ca6696ec304e190c0514da7e",
+    "passed": 433,
+    "failed": 0,
+    "skipped": 1,
+    "warnings": 1,
+    "seconds": 26.27,
+    "exit_code": 0,
+    "skip_reason": "POSIX permission bits are not Windows ACLs; Windows ACL security is not verified",
+    "marker": "CPU_RULES_TEST: PASS (tests)"
+  },
+  "limits": [
+    "CPU source tests only; no actual LLM/VLM inference or GPU training",
+    "Windows ACL security not verified",
+    "Browser manual review not yet verified",
+    "Raw console and JUnit retained locally; this file is a summary"
+  ]
+}
