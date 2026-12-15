@@ -2,7 +2,7 @@
 
 ## 최신 공개 제출본 (2026-12-15)
 
-최신 Markdown을 원본으로 삼아 Word와 PDF를 다시 생성했다. 세 파일은 동일한 보고서 본문과 작성자 기여 설명, 플레이스홀더 캡션을 반영한다.
+최신 Markdown을 원본으로 삼아 Word와 PDF를 다시 생성했다. 세 파일은 동일한 보고서 본문과 작성자 기여 설명, 플레이스홀더 캡션을 반영한다. Word 파일의 표는 편집 가능한 기본 Word 표로 구성했다.
 
 - [최종 결과보고서 PDF · 5쪽](AI_CASE_FILE_Report_20261215_Public_Final.pdf)
 - [최종 결과보고서 Word](AI_CASE_FILE_Report_20261215_Public_Final.docx)

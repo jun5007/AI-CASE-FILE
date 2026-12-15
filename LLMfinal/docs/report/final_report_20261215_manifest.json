@@ -11,13 +11,14 @@
     },
     {
       "name": "AI_CASE_FILE_Report_20261215_Public_Final.docx",
-      "bytes": 46490,
-      "sha256": "529927595028551f246fa7e2f6bf0b70ae8977da146424f7849b6318488dcde4"
+      "bytes": 83791,
+      "sha256": "c87c156dbf4708796cec2eae3ec5a51588e8fa3c101a1aec13f3bbabc82b37e0"
     }
   ],
   "notes": [
     "Word and PDF were regenerated from the current Markdown report, including author-contribution details and accurate placeholder captions.",
     "No new model training, inference experiment, or independent Linux GPU run was performed.",
-    "The older 2026-12-14 PDF and DOCX are retained as historical versions."
+    "The older 2026-12-14 PDF and DOCX are retained as historical versions.",
+    "Word report regenerated with 6 native editable Word tables. The Markdown source remains authoritative."
   ]
 }
