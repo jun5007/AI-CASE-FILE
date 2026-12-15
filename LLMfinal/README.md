@@ -10,7 +10,7 @@
 
 | 확인 순서 | 자료 | 무엇을 볼 수 있나 |
 |---|---|---|
-| 1. 프로젝트 결과 | [최종 결과보고서 PDF · 5쪽](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.pdf) · [Word](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) · [Markdown](docs/report/FINAL_REPORT_20261214.md) | 목적, 구현, 실험, 실패 사례와 한계 |
+| 1. 프로젝트 결과 | [최종 결과보고서 Word](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) | 목적, 구현, 실험, 실패 사례와 한계 |
 | 2. 발표 | [최종 PPT · 49장 고화질 (12/15 공개본)](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [49장 경량본 (12/15 공개본)](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx) | 발표 본문 28장과 숨김 부록 21장 |
 | 3. 실행 | [시작 가이드](GETTING_STARTED.md) | 파일 점검, CPU 규칙 기반 체험, 실제 GPU 게임 실행 경로 |
 | 4. 코드 | [게임 소스](source/) · [최종 런타임](private/) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
@@ -55,7 +55,7 @@ flowchart TD
 | 학교 서버 검증 | 소스 테스트 434개 통과, 실제 VLM 분석 5/5 | 실행 성공과 의미적 정확도는 별개 |
 | 독립 Windows CPU 검증 | 433개 통과, POSIX 전용 1개 제외, 실패 0개 | 규칙 기반 데모이며 Qwen 추론이 아님 |
 
-검색 방식별 수치와 원본 순위는 [실험 보고서](docs/report/FINAL_REPORT_20261214.md)와 [보존된 RAG 결과](research/verified_originals/rag/evaluation_result.json)를 참고한다. 관련 질문 16개의 탐색적 질문별 비교에서 Adaptive−Sparse sign-flip p=0.125, Adaptive−Dense p=0.250, Adaptive−Hybrid p=1.000이었다. 표본이 작고 독립 시험군이 아니므로 통계적 우월성을 입증한 결과로 해석하지 않는다.
+검색 방식별 수치와 원본 순위는 [최종 결과보고서 Word](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx)와 [보존된 RAG 결과](research/verified_originals/rag/evaluation_result.json)를 참고한다. 관련 질문 16개의 탐색적 질문별 비교에서 Adaptive−Sparse sign-flip p=0.125, Adaptive−Dense p=0.250, Adaptive−Hybrid p=1.000이었다. 표본이 작고 독립 시험군이 아니므로 통계적 우월성을 입증한 결과로 해석하지 않는다.
 
 ## 공개 데이터와 재현 범위 — 반드시 확인
 
