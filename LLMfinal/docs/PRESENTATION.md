@@ -9,7 +9,7 @@
 - 28장에 작성자 기여 및 ChatGPT·Codex 활용 범위를 추가하고 Q&A 표시는 하단에 유지했다.
 - 49장 부록의 기반 모델·V3 데이터 공개 제한·미검증 항목을 최신 공개 상태에 맞췄다.
 - PPTX 내부 구조와 슬라이드 수, 영상 미디어 제거를 검사했다. 실제 PowerPoint 앱에서 전체 슬라이드 렌더링은 별도 검증하지 않았다.
-- 최신 결과보고서는 [PDF](report/AI_CASE_FILE_Report_20261215_Public_Final.pdf), [Word](report/AI_CASE_FILE_Report_20261215_Public_Final.docx), [Markdown](report/FINAL_REPORT_20261214.md)이다.
+- 최신 결과보고서는 [Word 최종보고서](report/AI_CASE_FILE_Report_20261215_Public_Final.docx) 한 개만 제공한다.
 
 아래 상담 기록과 과거 슬라이드 번호는 개발·발표 과정의 역사적 기록이다. 41장·45장 구성, 초기 발표본의 공개 여부 및 학번 관련 언급은 현재 공개 49장 제출본의 상태를 설명하는 내용이 아니다.
 
@@ -47,4 +47,4 @@
 
 ## 최종 제출 PPT (2026-12-15 공개본)
 
-[고화질 49장](../presentation/AI_CASE_FILE_Final_Presentation.pptx) · [경량 49장](../presentation/AI_CASE_FILE_Final_Presentation_compact.pptx). 본문 28장, 숨김 부록 21장. 27장의 권리 미확인 MP4와 썸네일은 공개본에서 제거했고, 28장에는 작성자 기여와 AI 도구 활용을 추가했다. 49장 부록은 현재 공개 재현 범위와 V3 이용 제한을 반영한다. PPTX 구조·49장 구성·미디어 제거를 확인했으며, 실제 PowerPoint 앱에서 전체 렌더링은 별도 검증하지 않았다. 최신 보고서는 [PDF](report/AI_CASE_FILE_Report_20261215_Public_Final.pdf), [Word](report/AI_CASE_FILE_Report_20261215_Public_Final.docx), [Markdown](report/FINAL_REPORT_20261214.md)이다.
+[고화질 49장](../presentation/AI_CASE_FILE_Final_Presentation.pptx) · [경량 49장](../presentation/AI_CASE_FILE_Final_Presentation_compact.pptx). 본문 28장, 숨김 부록 21장. 27장의 권리 미확인 MP4와 썸네일은 공개본에서 제거했고, 28장에는 작성자 기여와 AI 도구 활용을 추가했다. 49장 부록은 현재 공개 재현 범위와 V3 이용 제한을 반영한다. PPTX 구조·49장 구성·미디어 제거를 확인했으며, 실제 PowerPoint 앱에서 전체 렌더링은 별도 검증하지 않았다. 최신 보고서는 [Word 최종보고서](report/AI_CASE_FILE_Report_20261215_Public_Final.docx) 한 개만 제공한다.
