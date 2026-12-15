@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-15",
+  "edition": "Public final report synchronized from Markdown; student identifier omitted; rights-unverified visuals represented by neutral placeholders.",
+  "source_markdown": "FINAL_REPORT_20261214.md",
+  "pdf_pages": 5,
+  "files": [
+    {
+      "name": "AI_CASE_FILE_Report_20261215_Public_Final.pdf",
+      "bytes": 52200,
+      "sha256": "63fe01ce4aa9e06fe92818a450ccf65abdc741bc53563baf38cc949a6c860979"
+    },
+    {
+      "name": "AI_CASE_FILE_Report_20261215_Public_Final.docx",
+      "bytes": 46490,
+      "sha256": "529927595028551f246fa7e2f6bf0b70ae8977da146424f7849b6318488dcde4"
+    }
+  ],
+  "notes": [
+    "Word and PDF were regenerated from the current Markdown report, including author-contribution details and accurate placeholder captions.",
+    "No new model training, inference experiment, or independent Linux GPU run was performed.",
+    "The older 2026-12-14 PDF and DOCX are retained as historical versions."
+  ]
+}

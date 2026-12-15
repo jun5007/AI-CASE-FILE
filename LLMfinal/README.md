@@ -10,8 +10,8 @@
 
 | 확인 순서 | 자료 | 무엇을 볼 수 있나 |
 |---|---|---|
-| 1. 프로젝트 결과 | [결과보고서 PDF · 10쪽 (12/14 편집본)](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.pdf) · [Word (12/14 편집본)](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.docx) · [Markdown (12/15 업데이트)](docs/report/FINAL_REPORT_20261214.md) | 목적, 구현, 실험, 실패 사례와 한계 |
-| 2. 발표 | [최종 PPT · 49장 고화질 (12/13 공개본)](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [49장 경량본](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx) | 발표 본문 28장과 숨김 부록 21장 |
+| 1. 프로젝트 결과 | [최종 결과보고서 PDF · 5쪽](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.pdf) · [Word](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) · [Markdown](docs/report/FINAL_REPORT_20261214.md) | 목적, 구현, 실험, 실패 사례와 한계 |
+| 2. 발표 | [최종 PPT · 49장 고화질 (12/15 공개본)](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [49장 경량본 (12/15 공개본)](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx) | 발표 본문 28장과 숨김 부록 21장 |
 | 3. 실행 | [시작 가이드](GETTING_STARTED.md) | 파일 점검, CPU 규칙 기반 체험, 실제 GPU 게임 실행 경로 |
 | 4. 코드 | [게임 소스](source/) · [최종 런타임](private/) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
 | 5. 데이터·모델 | [Data Card](datasets/DATA_CARD.md) · [모델 카드](models/MODEL_CARD.md) · [모델 해시](models/trained_model_manifest.json) | 데이터 출처·공개 범위, 어댑터 구성과 무결성 |
@@ -67,7 +67,7 @@ flowchart TD
 
 ## 작성자 기여 및 AI 도구 활용
 
-작성자는 프로젝트 기획과 시스템·데이터·모델 방향 결정, 모델·시스템 평가 결과 검토 및 개선 방향 결정, 발표 PPT·최종 결과보고서·프로젝트 문서의 구성·작성·편집과 최종 검토를 담당했다. ChatGPT는 기술 조사, 모델·실험 전략 검토, 문제 해결, 평가 결과 해석, PPT·보고서·문서의 초안 및 문장 수정을 보조했다. Codex는 코드 구현·디버깅, 데이터 전처리, 학습·평가 스크립트, 테스트 실행, GitHub 관리 및 기술 문서 수정을 보조했다. 세부 역할과 협업 원칙은 [작성자 기여 및 AI 도구 활용 문서](docs/AI_USAGE_AND_CONTRIBUTIONS.md)를 참고한다.
+작성자는 프로젝트 기획과 요구사항을 결정하고, 모델 응답·정량 지표·검색 결과·테스트 기록을 평가해 오류와 한계를 파악했다. 개선 요구사항과 우선순위를 정하고 수정 결과를 다시 검토했으며, 최종 PPT·결과보고서·기술 문서의 구성·작성·편집과 최종 검토를 담당했다. ChatGPT는 기술 조사·전략 검토·평가 결과 해석·문서 초안 및 문장 수정을, Codex는 코드 구현·디버깅·전처리·학습 및 평가 스크립트·테스트·GitHub 관리를 보조했다. [상세 기여 범위](docs/AI_USAGE_AND_CONTRIBUTIONS.md).
 
 ### 재현 목적에 따른 모델 필요 여부
 

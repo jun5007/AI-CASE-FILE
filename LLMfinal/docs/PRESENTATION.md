@@ -5,10 +5,11 @@
 현재 공개 제출 자료는 [최종 발표자료 49장 고화질 PPTX](../presentation/AI_CASE_FILE_Final_Presentation.pptx)와 [49장 경량 PPTX](../presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)다.
 
 - 본문 28장, 숨김 부록 21장으로 구성한다.
-- 공개본은 학번 등 식별정보를 제거한 사본이다.
-- 출처 또는 공개 권리를 확인하지 못한 화면·영상은 중립 플레이스홀더로 대체했다. 플레이스홀더는 실제 게임 시연 증거가 아니다.
-- PPTX 구조와 파일 무결성은 검사했으나, 실제 PowerPoint에서 영상 재생은 검증하지 않았다.
-- 최신 결과보고서는 [10쪽 PDF](report/AI_CASE_FILE_Report_20261214_Public_Final.pdf), [Word](report/AI_CASE_FILE_Report_20261214_Public_Final.docx), [Markdown](report/FINAL_REPORT_20261214.md)이다.
+- 27장에 남아 있던 권리 미확인 MP4 영상과 썸네일을 2026-12-15 공개본에서 제거하고 중립 안내로 대체했다.
+- 28장에 작성자 기여 및 ChatGPT·Codex 활용 범위를 추가하고 Q&A 표시는 하단에 유지했다.
+- 49장 부록의 기반 모델·V3 데이터 공개 제한·미검증 항목을 최신 공개 상태에 맞췄다.
+- PPTX 내부 구조와 슬라이드 수, 영상 미디어 제거를 검사했다. 실제 PowerPoint 앱에서 전체 슬라이드 렌더링은 별도 검증하지 않았다.
+- 최신 결과보고서는 [PDF](report/AI_CASE_FILE_Report_20261215_Public_Final.pdf), [Word](report/AI_CASE_FILE_Report_20261215_Public_Final.docx), [Markdown](report/FINAL_REPORT_20261214.md)이다.
 
 아래 상담 기록과 과거 슬라이드 번호는 개발·발표 과정의 역사적 기록이다. 41장·45장 구성, 초기 발표본의 공개 여부 및 학번 관련 언급은 현재 공개 49장 제출본의 상태를 설명하는 내용이 아니다.
 
@@ -44,6 +45,6 @@
 시연 영상과 PPT 이미지들은 기존 버전 증빙이다. 후속 버전의 영상이라고 표기하지 않는다. 발표에서 추가 부록을 실제로 발표했다고 주장하지 않는다. 이 문장은 초기 발표본에 관한 역사적 메모다. 현재 공개 49장 사본은 식별정보를 제거하고 권리 미확인 시각 자료를 플레이스홀더로 대체했다.
 
 
-## 최종 제출 PPT (2026-12-13)
+## 최종 제출 PPT (2026-12-15 공개본)
 
-[고화질 49장](../presentation/AI_CASE_FILE_Final_Presentation.pptx) · [경량 49장](../presentation/AI_CASE_FILE_Final_Presentation_compact.pptx). 본문 28장, 숨김 부록 21장. 기존 45장 구성에 46–49장을 추가하고 일부 안내를 갱신했다. 추가 부록은 실제 V1~V3 학습 기록, 학교 서버 실측, V3 데이터 복원, 제출 범위와 한계를 설명한다. 구조 및 미디어 포함 검사는 완료했으나 실제 PowerPoint 영상 재생은 미검증이다. 12월 14일 최신 결과보고서는 [별도 본문](report/FINAL_REPORT_20261214.md)을 참고한다. 기존 PPT 공개 범위 및 권리 제한은 그대로 적용한다.
+[고화질 49장](../presentation/AI_CASE_FILE_Final_Presentation.pptx) · [경량 49장](../presentation/AI_CASE_FILE_Final_Presentation_compact.pptx). 본문 28장, 숨김 부록 21장. 27장의 권리 미확인 MP4와 썸네일은 공개본에서 제거했고, 28장에는 작성자 기여와 AI 도구 활용을 추가했다. 49장 부록은 현재 공개 재현 범위와 V3 이용 제한을 반영한다. PPTX 구조·49장 구성·미디어 제거를 확인했으며, 실제 PowerPoint 앱에서 전체 렌더링은 별도 검증하지 않았다. 최신 보고서는 [PDF](report/AI_CASE_FILE_Report_20261215_Public_Final.pdf), [Word](report/AI_CASE_FILE_Report_20261215_Public_Final.docx), [Markdown](report/FINAL_REPORT_20261214.md)이다.
