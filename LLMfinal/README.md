@@ -1,36 +1,85 @@
-﻿# AI CASE FILE — LLM 기말 프로젝트
+# AI CASE FILE — LLM 기말 프로젝트
 
-LLM·VLM·RAG 기반 한국어 대화형 추리 게임 연구 프로젝트.
+**LLM·VLM·RAG 기반 한국어 대화형 추리 게임**  
+순천향대학교 AI빅데이터학과 | 작성자: 이석준  
+최종 시스템: `V4-R4-Final-Recovery-V1` | 제출 폴더: `LLMfinal/`
 
-- 최종 시스템: V4-R4-Final-Recovery-V1
-- 제출 자료 갱신일: 2026-12-14
-- 지정 제출 폴더: LLMfinal
-- 공개 제출본. 제한 데이터·학번·출처 미확인 시각 자료의 Git 이력 정리를 2026-12-15 원격 `main`에 반영했다. V3 데이터 접근과 전체 학습 재현은 아래 한계를 따른다.
+이 저장소는 플레이어가 자연어로 용의자를 심문하고 증거를 조사하는 추리 게임 프로젝트의 코드, 공개 가능한 데이터, 학습 어댑터, 실험 기록, 보고서와 발표자료를 제공한다.
 
-## 1. 주요 제출 자료
+## 교수님 빠른 검토
 
-**[최신 결과보고서 (2026-12-14)](docs/report/README.md)** — 학교 서버 실제 모델 실행과 12월 14일 독립 Windows CPU 검증을 구분한 최신 보고서. [Markdown 본문](docs/report/FINAL_REPORT_20261214.md).
+| 확인 순서 | 자료 | 무엇을 볼 수 있나 |
+|---|---|---|
+| 1. 프로젝트 결과 | [최종 결과보고서 PDF · 10쪽](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.pdf) · [Word](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.docx) · [Markdown](docs/report/FINAL_REPORT_20261214.md) | 목적, 구현, 실험, 실패 사례와 한계 |
+| 2. 발표 | [최종 PPT · 49장 고화질](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [49장 경량본](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx) | 발표 본문 28장과 숨김 부록 21장 |
+| 3. 실행 | [시작 가이드](GETTING_STARTED.md) | 파일 점검, CPU 규칙 기반 체험, 실제 GPU 게임 실행 경로 |
+| 4. 코드 | [게임 소스](source/) · [최종 런타임](private/) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
+| 5. 데이터·모델 | [Data Card](datasets/DATA_CARD.md) · [모델 카드](models/MODEL_CARD.md) · [모델 해시](models/trained_model_manifest.json) | 데이터 출처·공개 범위, 어댑터 구성과 무결성 |
+| 6. 검증 근거 | [원본 실험 기록](research/verified_originals/) · [공개 감사 기록](docs/PUBLIC_RELEASE_AUDIT_20261215.md) | 보존된 실험 근거, 공개 범위와 미검증 항목 |
 
-![기존 게임의 실제 현장 화면](docs/images/02_scene.png)
+문서와 발표자료는 설치 없이 GitHub에서 열람할 수 있다. 실제 게임 실행은 별도 환경 구성이 필요하다.
 
-*발표에 사용한 Ultimate 버전 화면이며, 최신 버전 신규 촬영은 아니다.*
+## 프로젝트 한눈에 보기
 
-GPU 없이 파일·기록을 점검하려면 저장소 루트에서 `python LLMfinal/reproducibility/check_submission.py --metadata-only`를 실행한다. 이 검사는 실제 게임 실행이나 GPU 재학습이 아니다.
+| 구성 | 적용 기술 및 역할 |
+|---|---|
+| 용의자 자유 심문 | Qwen3-8B, QLoRA 페르소나 어댑터, V2/V3 혼합 추론 |
+| 증거 검색 | Sparse Retrieval, Adaptive Dense RAG, Qwen3-Embedding-0.6B |
+| 이미지 관찰 | Qwen3-VL-2B-Instruct; 관찰 정보와 확정 사건 사실을 분리 |
+| 대화 맥락 | 대화·조사 메모리, 응답 검증 |
+| 최종 판정 | Python 결정론적 채점, LLM Judge의 별도 의견 |
+| 서비스 | FastAPI 및 웹 인터페이스 |
 
-처음 검토하는 경우 [시작 가이드](GETTING_STARTED.md)를 먼저 참고한다.
-게임 실행은 이미 학습한 모델을 사용하며, 재학습은 별도 선택 사항이다.
+```mermaid
+flowchart TD
+    A["플레이어 질문 · 증거 조사"] --> B["FastAPI 세션 및 사건 상태"]
+    B --> C["증거 공개 규칙 · 지식 경계"]
+    B --> D["대화 메모리 · Adaptive RAG"]
+    D --> E["Qwen3-8B · 페르소나 어댑터"]
+    E --> F["응답 검증"]
+    B --> G["Qwen3-VL 이미지 관찰"]
+    B --> H["보고서 평가"]
+    H --> I["Python 객관 채점"]
+    H --> J["LLM Judge 별도 의견"]
+```
 
-- [고화질 최종 발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation.pptx)
-- [경량 발표자료 PPTX](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)
-- [기존 연구보고서 PDF (12월 11일)](docs/report/AI_CASE_FILE_Final_Report.pdf)
-- [기존 연구보고서 Word (12월 11일)](docs/report/AI_CASE_FILE_Final_Report.docx)
-- [게임 소스코드](source/)
-- [최종 런타임 코드](private/)
-- [학습 데이터](datasets/)
-- [실제 학습 코드](training/)
-- [학습 모델](models/)
-- [실제 연구 증빙](research/verified_originals/)
-- [재현 스크립트](reproducibility/)
+[상세 아키텍처](docs/ARCHITECTURE.md) · [개발 이력](docs/DEVELOPMENT_HISTORY.md)
+
+## 핵심 실험 결과
+
+| 실험 | 기록된 결과 | 해석상 주의 |
+|---|---|---|
+| V1 파인튜닝 | 별도 시험 24개에서 Assistant NLL 3.171 → 0.659 | 참조 답변 예측 개선이며 추리 정확도 증명은 아님 |
+| Adaptive RAG | Recall@3 84.375%, MRR@3 82.29% | 한 사건의 관련 질문 16개 기준 |
+| 인물 구분 | Base/V1/V2 판별 5/15, 4/15, 6/15 | 파인튜닝만으로 충분한 구분을 달성하지 못함 |
+| 학교 서버 검증 | 소스 테스트 434개 통과, 실제 VLM 분석 5/5 | 실행 성공과 의미적 정확도는 별개 |
+| 독립 Windows CPU 검증 | 433개 통과, POSIX 전용 1개 제외, 실패 0개 | 규칙 기반 데모이며 Qwen 추론이 아님 |
+
+검색 방식별 수치와 원본 순위는 [실험 보고서](docs/report/FINAL_REPORT_20261214.md)와 [보존된 RAG 결과](research/verified_originals/rag/evaluation_result.json)를 참고한다. 표본이 작은 실험 결과를 전체 상황에 일반화하지 않는다.
+
+## 공개 데이터와 재현 범위 — 반드시 확인
+
+- **V1/V2:** 최종 검수 데이터와 공개 가능한 토큰화 파일을 포함한다. 다만 모든 최종 검수 문장의 출처를 전수 확인한 것은 아니므로 [Data Card](datasets/DATA_CARD.md)의 검토 범위를 함께 확인한다.
+- **V3:** AI Hub 페르소나 대화(044, 데이터셋 ID 71302)를 사용했다. 이용 승인 및 재배포 조건 때문에 원본 ZIP, 가공 대화, 토큰화 파일과 복원 매핑은 공개 저장소에 포함하지 않는다. 승인된 원본 확보 방법과 전처리·학습 코드는 제공하지만, 비로그인 사용자가 V3의 역사적 학습 입력 전체를 즉시 내려받아 그대로 재현할 수는 없다.
+- **모델:** V1/V2/V3 학습 어댑터와 GGUF 변환본은 Git LFS로 제공한다. 기반 Qwen 모델은 별도 다운로드가 필요하다.
+- **실행:** 독립 Windows 환경의 CPU 규칙 기반 체험과 파일 검사는 확인했다. 학교 서버에서 실제 LLM/VLM 실행 기록도 보존했다. 새 Linux GPU 환경에서 전체 게임을 처음부터 설치·실행하는 과정과 GPU 재학습은 독립 검증하지 않았다.
+- **시각 자료:** 출처·공개 권리가 확인되지 않은 게임 화면과 PPT/보고서 이미지는 공개본에서 중립 플레이스홀더로 대체했다. 플레이스홀더는 실제 게임 화면이나 시연 증거가 아니다. [시각 자료 공개 범위](docs/IMAGE_PROVENANCE.md)를 참고한다.
+
+## 작성자 기여 및 AI 도구 활용
+
+작성자는 프로젝트 기획, 데이터 활용 및 모델 학습 전략, 시스템 요구사항 결정, 실험 결과 검토와 개선 방향, 최종 결과물 구성을 담당했다. ChatGPT는 기획·기술 조사·전략 검토·문제 해결·문서 작성을 보조했고, Codex는 코드 구현·디버깅·전처리·학습 및 평가 코드·GitHub 관리·문서 작성을 보조했다. AI 도구와 공동 개발한 범위를 숨기거나 모든 코드를 단독 작성했다고 주장하지 않는다.
+
+## 문서와 실행 안내
+
+- [GPU 없이 파일·실험 기록 점검 및 CPU 체험](GETTING_STARTED.md)
+- [QLoRA 학습 재현 가이드](training/TRAINING_REPRODUCTION.md)
+- [전체 재현 범위와 검증 상태](reproducibility/README.md)
+- [데이터 출처 및 품질 검토](datasets/DATA_CARD.md)
+- [모델 구성 및 출처](models/MODEL_CARD.md)
+- [PPT 구성 및 공개본 차이](presentation/README.md)
+- [최종 제출 안전성 감사](docs/PUBLIC_RELEASE_AUDIT_20261215.md)
+
+---
 
 ## 2. 연구 목적
 
