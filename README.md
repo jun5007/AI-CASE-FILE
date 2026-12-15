@@ -13,7 +13,7 @@ LLM · VLM · RAG 기반 대화형 추리 시스템
 
 **[LLMfinal — 교수님 검토용 전체 제출 폴더](LLMfinal/)**
 
-[최종 결과보고서 PDF · 5쪽](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.pdf) · [Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) · [Markdown](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [최종 PPT · 49장 (12/15 공개본)](LLMfinal/presentation/AI_CASE_FILE_Final_Presentation.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
+[최종 결과보고서 Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) · [최종 PPT · 49장 (12/15 공개본)](LLMfinal/presentation/AI_CASE_FILE_Final_Presentation.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
 
 작성자는 모델 응답과 실험 결과를 검토하고 문제점을 찾아 개선 방향을 결정했으며, 최종 PPT·보고서·프로젝트 문서의 구성과 편집을 담당했다. ChatGPT는 조사·분석·문서 초안을, Codex는 코드 구현·테스트·저장소 관리를 보조했다. [상세 기여 범위](LLMfinal/docs/AI_USAGE_AND_CONTRIBUTIONS.md).
 
@@ -59,7 +59,7 @@ flowchart TD
 | 서비스 검증 | 학교 서버 pytest 434개 통과, VLM 증거 이미지 5/5 실행 | 소프트웨어 검사와 모델 의미 품질은 별개 |
 | 독립 Windows CPU 재현 | 새 환경 433 통과 / 1 제외 / 0 실패; 브라우저 현장·증거·심문·탐정 대화 확인 | 규칙 기반 기능 검증, POSIX 전용 권한 검사 제외 |
 
-[실험 기록 및 한계](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [원본 로그](LLMfinal/research/verified_originals/)
+[최종 결과보고서 Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) · [원본 로그](LLMfinal/research/verified_originals/)
 
 ### 파인튜닝 비교
 
@@ -123,7 +123,7 @@ Base/V1/V2 인물 판별 결과는 5/15, 4/15, 6/15로, 학습만으로 충분�
 
 | 확인할 내용 | 자료 |
 |---|---|
-| 프로젝트 목적과 결과 | [최신 결과보고서](LLMfinal/docs/report/FINAL_REPORT_20261214.md) |
+| 프로젝트 목적과 결과 | [최종 결과보고서 Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) |
 | 실제 학습·실험 근거 | [원본 기록](LLMfinal/research/verified_originals/) |
 | 데이터와 공개 범위 | [Data Card](LLMfinal/datasets/DATA_CARD.md) |
 | 모델 어댑터 및 해시 | [모델 매니페스트](LLMfinal/models/trained_model_manifest.json) |
