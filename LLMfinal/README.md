@@ -15,7 +15,7 @@
 | 1. 프로젝트 결과 | [최종 결과보고서 Word](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) | 목적, 구현, 실험, 실패 사례와 한계 |
 | 2. 발표 | [최종 발표자료 · 48장](presentation/AI_CASE_FILE_최종.pptx) | 시연 페이지를 제외한 최종 발표자료 48장 |
 | 3. 실행 | [시작 가이드](GETTING_STARTED.md) | 파일 점검, CPU 규칙 기반 체험, 실제 GPU 게임 실행 경로 |
-| 4. 코드 | [게임 소스](source/) · [최종 런타임·개발 이력](private/) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
+| 4. 코드 | [게임 소스](source/) · [런타임 코드 구성표](private/RUNTIME_FILE_MAP.md) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
 | 5. 데이터·모델 | [Data Card](datasets/DATA_CARD.md) · [모델 카드](models/MODEL_CARD.md) · [모델 해시](models/trained_model_manifest.json) | 데이터 출처·공개 범위, 어댑터 구성과 무결성 |
 | 6. 검증 근거 | [원본 실험 기록](research/verified_originals/) · [공개 감사 기록](docs/PUBLIC_RELEASE_AUDIT_20261215.md) | 보존된 실험 근거, 공개 범위와 미검증 항목 |
 
@@ -94,6 +94,7 @@ flowchart TD
 - [GPU 없이 파일·실험 기록 점검 및 CPU 체험](GETTING_STARTED.md)
 - [QLoRA 학습 재현 가이드](training/TRAINING_REPRODUCTION.md)
 - [전체 재현 범위와 검증 상태](reproducibility/README.md)
+- [최종 런타임 파일 구성표](private/RUNTIME_FILE_MAP.md)
 - [데이터 출처 및 품질 검토](datasets/DATA_CARD.md)
 - [모델 구성 및 출처](models/MODEL_CARD.md)
 - [PPT 구성 및 공개본 차이](presentation/README.md)

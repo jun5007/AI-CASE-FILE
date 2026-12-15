@@ -73,3 +73,16 @@ python reproducibility/verify_dataset.py v2_reviewed --directory datasets/v2_rev
 2026-12-12: 11월 26일 백업의 원본 벤치마크 JSON 7개 복원 후 임시 복원 사본에서 전체 pytest 429개 재실행 결과 427 통과 / 2 실패(28.16초). 이전 실패 중 벤치마크 누락 관련 33개는 별도 재실행에서도 모두 통과(13.30초). 남은 실패 원인은 원본 파일 2개 누락이며 전체 최신 LLM 게임 실행 및 GPU 재학습 성공을 의미하지 않는다.
 
 [원본 파일 및 검증 결과](recovered_benchmarks_manifest.json) · [미등록 평가 원본 인벤토리](../research/evaluation_backup_inventory.json). 기존 validation.json은 12월 11일 역사적 기록으로 유지한다.
+
+
+## CPU 소스 테스트
+
+GitHub Actions는 정적 제출 검사와 별도로 Ubuntu/Python 3.12 환경에서 전체 CPU 소스 테스트를 실행한다. 로컬에서도 다음처럼 실행할 수 있다.
+
+```bash
+cd LLMfinal/source
+python -m pip install -r requirements-dev.txt
+python -m pytest tests -q
+```
+
+이 테스트는 Python 규칙 엔진·API·검증 로직의 소프트웨어 테스트다. 실제 Qwen LLM/VLM 추론, GPU 학습 또는 전체 GPU 런타임 플레이를 대신하지 않는다.

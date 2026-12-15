@@ -155,7 +155,7 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 | 경로 | 내용 |
 |---|---|
 | [source/](LLMfinal/source/) | 게임 엔진, API, 웹 UI, 테스트 |
-| [private/](LLMfinal/private/) | 최종 런타임 소스 (공개 제출본에 포함된 폴더명) |
+| [private/](LLMfinal/private/) | 런타임 및 보존된 개발 이력 ([파일 구성표](LLMfinal/private/RUNTIME_FILE_MAP.md)) |
 | [datasets/](LLMfinal/datasets/) | 데이터 및 출처 |
 | [models/](LLMfinal/models/) | 모델 어댑터 및 해시 |
 | [training/](LLMfinal/training/) | 학습 코드 및 재현 안내 |
