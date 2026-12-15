@@ -162,8 +162,8 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 | [docs/](LLMfinal/docs/) | 보고서 및 설계 문서 |
 | [presentation/](LLMfinal/presentation/) | 최종 발표자료 |
 
-## 작성자와 AI 활용
+## 작성자 기여 및 AI 도구 활용
 
-작성자는 프로젝트 기획, 데이터 활용 및 학습 전략, 요구사항 결정, 실험 결과 검토와 개선 방향을 담당했다. ChatGPT와 Codex를 기술 조사, 코드 개발, 디버깅, 학습·평가 코드 및 문서 작성 보조에 활용했다. 모든 코드를 단독 작성했다는 의미는 아니다. 자세한 범위는 [제출 README](LLMfinal/README.md)에 기록되어 있다.
+작성자는 프로젝트 기획과 주요 의사결정, 모델·시스템 평가 결과 검토 및 개선 방향 결정, 최종 PPT·보고서·프로젝트 문서의 구성·작성·편집을 담당했다. ChatGPT는 기술 조사·전략 검토·평가 결과 해석·문서 초안 및 문장 수정을, Codex는 코드 구현·디버깅·전처리·학습 및 평가 스크립트·테스트·GitHub 관리를 보조했다. [기여 범위와 AI 활용 상세](LLMfinal/docs/AI_USAGE_AND_CONTRIBUTIONS.md).
 
 기존 루트 자료와 이전 개발 기록은 보존한다. 채점 기준 경로는 **LLMfinal/**이다.
