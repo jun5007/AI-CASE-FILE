@@ -13,7 +13,7 @@ LLM · VLM · RAG 기반 대화형 추리 시스템
 
 **[LLMfinal — 교수님 검토용 전체 제출 폴더](LLMfinal/)**
 
-[최종 결과보고서 Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) · [최종 PPT · 49장 (12/15 공개본)](LLMfinal/presentation/AI_CASE_FILE_Final_Presentation.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
+[최종 결과보고서 Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) · [최종 발표자료 · 48장](LLMfinal/presentation/AI_CASE_FILE_최종.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
 
 작성자는 모델 응답과 실험 결과를 검토하고 문제점을 찾아 개선 방향을 결정했으며, 최종 PPT·보고서·프로젝트 문서의 구성과 편집을 담당했다. ChatGPT는 조사·분석·문서 초안을, Codex는 코드 구현·테스트·저장소 관리를 보조했다. [상세 기여 범위](LLMfinal/docs/AI_USAGE_AND_CONTRIBUTIONS.md).
 
