@@ -55,7 +55,7 @@ flowchart TD
 | 학교 서버 검증 | 소스 테스트 434개 통과, 실제 VLM 분석 5/5 | 실행 성공과 의미적 정확도는 별개 |
 | 독립 Windows CPU 검증 | 433개 통과, POSIX 전용 1개 제외, 실패 0개 | 규칙 기반 데모이며 Qwen 추론이 아님 |
 
-검색 방식별 수치와 원본 순위는 [실험 보고서](docs/report/FINAL_REPORT_20261214.md)와 [보존된 RAG 결과](research/verified_originals/rag/evaluation_result.json)를 참고한다. 표본이 작은 실험 결과를 전체 상황에 일반화하지 않는다.
+검색 방식별 수치와 원본 순위는 [실험 보고서](docs/report/FINAL_REPORT_20261214.md)와 [보존된 RAG 결과](research/verified_originals/rag/evaluation_result.json)를 참고한다. 관련 질문 16개의 탐색적 질문별 비교에서 Adaptive−Sparse sign-flip p=0.125, Adaptive−Dense p=0.250, Adaptive−Hybrid p=1.000이었다. 표본이 작고 독립 시험군이 아니므로 통계적 우월성을 입증한 결과로 해석하지 않는다.
 
 ## 공개 데이터와 재현 범위 — 반드시 확인
 
