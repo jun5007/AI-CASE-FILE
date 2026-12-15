@@ -67,7 +67,25 @@ flowchart TD
 
 ## 작성자 기여 및 AI 도구 활용
 
-작성자는 프로젝트 기획, 데이터 활용 및 모델 학습 전략, 시스템 요구사항 결정, 실험 결과 검토와 개선 방향, 최종 결과물 구성을 담당했다. ChatGPT는 기획·기술 조사·전략 검토·문제 해결·문서 작성을 보조했고, Codex는 코드 구현·디버깅·전처리·학습 및 평가 코드·GitHub 관리·문서 작성을 보조했다. AI 도구와 공동 개발한 범위를 숨기거나 모든 코드를 단독 작성했다고 주장하지 않는다.
+작성자는 프로젝트 기획과 시스템·데이터·모델 방향 결정, 모델·시스템 평가 결과 검토 및 개선 방향 결정, 발표 PPT·최종 결과보고서·프로젝트 문서의 구성·작성·편집과 최종 검토를 담당했다. ChatGPT는 기술 조사, 모델·실험 전략 검토, 문제 해결, 평가 결과 해석, PPT·보고서·문서의 초안 및 문장 수정을 보조했다. Codex는 코드 구현·디버깅, 데이터 전처리, 학습·평가 스크립트, 테스트 실행, GitHub 관리 및 기술 문서 수정을 보조했다. 세부 역할과 협업 원칙은 [작성자 기여 및 AI 도구 활용 문서](docs/AI_USAGE_AND_CONTRIBUTIONS.md)를 참고한다.
+
+### 재현 목적에 따른 모델 필요 여부
+
+| 확인·실행 목적 | 기반 모델 설치 |
+|---|---|
+| GitHub 소스·보고서·PPT 열람 | 필요 없음 |
+| 메타데이터·파일 점검 | 필요 없음 |
+| CPU 규칙 기반 게임 체험 | 필요 없음. 실제 LLM/VLM 추론은 수행하지 않음 |
+| 전체 AI 기능 실행 | 기능별 실제 모델 필요 |
+| QLoRA 재학습 | 전체 기반 모델, 승인된 학습 데이터와 GPU 환경 필요 |
+
+전체 LLM·RAG·VLM 기능을 실제 모델로 실행하려면 다음 기반 모델을 별도로 준비한다. 기반 모델 가중치는 GitHub에 포함하지 않으며, 학습된 V1/V2/V3 LoRA 어댑터와 변환본은 Git LFS로 제공한다.
+
+- **Qwen3-8B Q4_K_M GGUF:** 약 5.03GB — 용의자 대화 생성
+- **Qwen3-Embedding-0.6B Q8_0 GGUF:** 약 0.64GB — 의미 기반 증거 검색
+- **Qwen3-VL-2B-Instruct:** 약 4.26GB — 이미지 관찰
+
+모델의 고정 리비전·파일 크기·SHA-256은 [기반 모델 다운로드 스크립트](reproducibility/download_base_models.py)에 기록되어 있다. 실행 준비는 [모델 안내](models/README.md)를 따른다. 이미 학습된 어댑터로 게임을 실행할 때는 재학습할 필요가 없다. 재학습에는 별도의 전체 Qwen3-8B 학습 가중치와 승인된 데이터가 필요하며, V3 역사적 학습 입력은 AI Hub 이용 승인 및 기존 매핑 확보가 필요하다.
 
 ## 문서와 실행 안내
 
@@ -77,6 +95,7 @@ flowchart TD
 - [데이터 출처 및 품질 검토](datasets/DATA_CARD.md)
 - [모델 구성 및 출처](models/MODEL_CARD.md)
 - [PPT 구성 및 공개본 차이](presentation/README.md)
+- [작성자 기여 및 AI 도구 활용](docs/AI_USAGE_AND_CONTRIBUTIONS.md)
 - [최종 제출 안전성 감사](docs/PUBLIC_RELEASE_AUDIT_20261215.md)
 
 ---
@@ -317,9 +336,9 @@ AI Hub 원본 ZIP, 전처리된 대화 원문, 토큰화 데이터 및 복원 �
 
 플레이어의 질문과 증거 탐색은 FastAPI 세션으로 들어간다. 규칙 코드가 사건 상태와 공개 가능한 증거를 관리하고, 검색·대화 메모리·페르소나 어댑터가 생성 모델의 답변을 보조한다. VLM의 이미지 관찰은 확정 증거와 구분하며, 보고서 판정에는 결정론적 검증과 LLM Judge를 별도로 사용한다. [모듈별 구조](docs/ARCHITECTURE.md)와 [개발 이력](docs/DEVELOPMENT_HISTORY.md)을 참고한다.
 
-작성자는 프로젝트 주제와 서비스 방향을 정하고, 데이터 활용 및 모델 학습 전략, 시스템 요구사항을 결정했다. AI 도구와 함께 코드 개발·개선을 진행하고 실험 결과와 개선 방향을 검토했으며, 최종 결과물과 제출 자료를 구성했다. 저장소에는 게임 API·UI, 증거 및 대화 정책, 검색·평가, 데이터 생성·전처리, QLoRA 학습 코드가 포함된다. 이는 작성자가 모든 코드를 직접 작성했다는 뜻이 아니다. 외부 기반 모델은 Qwen3-8B, Qwen3-Embedding-0.6B, Qwen3-VL-2B-Instruct이고 주요 라이브러리는 FastAPI, PyTorch, Transformers, PEFT, BitsAndBytes다. 버전은 [실행 의존성](source/requirements.txt)과 [학습 환경](reproducibility/environment/training_requirements.txt)에 기록했다.
+저장소에는 게임 API·UI, 증거 및 대화 정책, 검색·평가, 데이터 생성·전처리, QLoRA 학습 코드가 포함된다. 외부 기반 모델은 Qwen3-8B, Qwen3-Embedding-0.6B, Qwen3-VL-2B-Instruct이며, 기반 가중치 다운로드와 실행 조건은 [모델 안내](models/README.md) 및 [시작 가이드](GETTING_STARTED.md)에 기록했다. 주요 라이브러리는 FastAPI, PyTorch, Transformers, PEFT, BitsAndBytes다. 버전은 [실행 의존성](source/requirements.txt)과 [학습 환경](reproducibility/environment/training_requirements.txt)에 기록했다.
 
-AI 도구를 활용한 공동 개발 방식이다. 작성자 진술에 따르면 ChatGPT는 프로젝트 기획, 기술 조사, 모델링 전략 검토, 문제 해결 및 보고서 작성을 보조했다. Codex는 코드 구현, 디버깅, 데이터 전처리, 모델 학습·평가 코드 개발, GitHub 관리와 문서 작성을 보조했다. 개별 파일의 사람·도구별 기여율은 커밋 기록만으로 산정할 수 없다. 게임의 실제 AI 모델 사용 기록은 위 연구 실험 기록과 구분한다.
+작성자와 AI 도구의 역할은 [작성자 기여 및 AI 도구 활용](docs/AI_USAGE_AND_CONTRIBUTIONS.md)에 통합해 기록했다.
 
 공개 권리 확인이 되지 않은 게임 배경·인물 이미지와 발표·보고서 임베디드 이미지·영상은 이 공개 제출본에서 대체 화면으로 교체했다. 원래 실험 결과와 수치는 역사적 기록이며, 대체 화면으로 VLM 의미 품질을 재측정한 결과가 아니다. V1/V2 데이터의 생성 코드와 출처 검토 결과 및 남은 한계는 [Data Card](datasets/DATA_CARD.md)에 기록한다.
 
