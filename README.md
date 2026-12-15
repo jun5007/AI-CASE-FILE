@@ -13,7 +13,9 @@ LLM · VLM · RAG 기반 대화형 추리 시스템
 
 **[LLMfinal — 교수님 검토용 전체 제출 폴더](LLMfinal/)**
 
-[최신 결과보고서 PDF · 10쪽](LLMfinal/docs/report/AI_CASE_FILE_Report_20261214_Public_Final.pdf) · [Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261214_Public_Final.docx) · [Markdown](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [최종 PPT · 49장](LLMfinal/presentation/AI_CASE_FILE_Final_Presentation.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
+[결과보고서 PDF · 10쪽 (12/14 편집본)](LLMfinal/docs/report/AI_CASE_FILE_Report_20261214_Public_Final.pdf) · [Word (12/14 편집본)](LLMfinal/docs/report/AI_CASE_FILE_Report_20261214_Public_Final.docx) · [Markdown (12/15 업데이트)](LLMfinal/docs/report/FINAL_REPORT_20261214.md) · [최종 PPT · 49장 (12/13 공개본)](LLMfinal/presentation/AI_CASE_FILE_Final_Presentation.pptx) · [실행 방법](LLMfinal/GETTING_STARTED.md) · [학습 재현](LLMfinal/training/TRAINING_REPRODUCTION.md)
+
+작성자 기여와 AI 활용의 상세 구분은 [별도 문서](LLMfinal/docs/AI_USAGE_AND_CONTRIBUTIONS.md)를 참고한다. 12/15 수정은 Markdown·안내 문서에 반영했으며, PDF·Word·PPTX 바이너리는 이전 공개본이다.
 
 ## 프로젝트 개요
 
@@ -142,9 +144,9 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 
 ### CPU 체험 및 실제 GPU 실행
 
-- GPU 없는 체험: [CPU 규칙 기반 데모 및 독립 설치 검사](LLMfinal/GETTING_STARTED.md). 실제 LLM/VLM 추론은 하지 않는다.
-- 게임 실행: [시작 가이드](LLMfinal/GETTING_STARTED.md) 참조. 이미 학습한 어댑터를 사용하며 재학습은 필요하지 않다.
-- GPU 재학습: [학습 재현 가이드](LLMfinal/training/TRAINING_REPRODUCTION.md) 참조.
+- GPU 없는 체험: [CPU 규칙 기반 데모 및 독립 설치 검사](LLMfinal/GETTING_STARTED.md). 기반 모델 설치 없이 실행할 수 있지만 실제 LLM/VLM 추론은 하지 않는다.
+- 실제 AI 게임 실행: Qwen3-8B, Qwen3-Embedding-0.6B, Qwen3-VL-2B-Instruct 기반 모델을 별도로 준비한다. 학습 어댑터는 Git LFS로 제공되며, 기존 어댑터를 사용할 때 재학습은 필요하지 않다.
+- GPU 재학습: 전체 기반 모델, 승인된 학습 데이터 및 GPU 환경이 필요하다. [학습 재현 가이드](LLMfinal/training/TRAINING_REPRODUCTION.md) 참조.
 
 파일 검사는 새 모델 추론이 아니다. 독립 Linux GPU 설치 및 전체 재실행은 미검증이다. 외부 기반 모델과 원본 데이터는 공식 다운로드 경로를 안내한다. AI Hub 원본 및 유래 토큰화 데이터·매핑은 제출 트리와 공개 Git 이력에서 제외했다. AI Hub 데이터는 신청 자격과 이용 승인이 필요하므로 교수님이 비로그인 상태에서 V3 전체 학습 데이터를 즉시 받을 수 없다. 이력 정리의 원격 반영 상태와 남은 공개 위험은 [공개 감사 기록](LLMfinal/docs/PUBLIC_RELEASE_AUDIT_20261215.md)을 참고한다.
 
