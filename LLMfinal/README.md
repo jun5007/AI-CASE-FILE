@@ -10,8 +10,8 @@
 
 | 확인 순서 | 자료 | 무엇을 볼 수 있나 |
 |---|---|---|
-| 1. 프로젝트 결과 | [최종 결과보고서 PDF · 10쪽](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.pdf) · [Word](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.docx) · [Markdown](docs/report/FINAL_REPORT_20261214.md) | 목적, 구현, 실험, 실패 사례와 한계 |
-| 2. 발표 | [최종 PPT · 49장 고화질](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [49장 경량본](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx) | 발표 본문 28장과 숨김 부록 21장 |
+| 1. 프로젝트 결과 | [결과보고서 PDF · 10쪽 (12/14 편집본)](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.pdf) · [Word (12/14 편집본)](docs/report/AI_CASE_FILE_Report_20261214_Public_Final.docx) · [Markdown (12/15 업데이트)](docs/report/FINAL_REPORT_20261214.md) | 목적, 구현, 실험, 실패 사례와 한계 |
+| 2. 발표 | [최종 PPT · 49장 고화질 (12/13 공개본)](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [49장 경량본](presentation/AI_CASE_FILE_Final_Presentation_compact.pptx) | 발표 본문 28장과 숨김 부록 21장 |
 | 3. 실행 | [시작 가이드](GETTING_STARTED.md) | 파일 점검, CPU 규칙 기반 체험, 실제 GPU 게임 실행 경로 |
 | 4. 코드 | [게임 소스](source/) · [최종 런타임](private/) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
 | 5. 데이터·모델 | [Data Card](datasets/DATA_CARD.md) · [모델 카드](models/MODEL_CARD.md) · [모델 해시](models/trained_model_manifest.json) | 데이터 출처·공개 범위, 어댑터 구성과 무결성 |
