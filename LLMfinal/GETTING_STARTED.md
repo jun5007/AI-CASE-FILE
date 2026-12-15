@@ -1,6 +1,6 @@
 # 시작하기 — AI CASE FILE 최종 제출본
 
-2026-12-14 기준. 최신 제출 자료는 `LLMfinal/`을 기준으로 검토한다.
+2026-12-16 기준으로 문서·검사기 안내를 갱신했다. 최신 제출 자료는 LLMfinal/을 기준으로 검토한다.
 [전체 제출 안내](README.md) · [최종 발표자료](presentation/AI_CASE_FILE_최종.pptx) · [학습 재현 가이드](training/TRAINING_REPRODUCTION.md)
 
 ## 1. 무엇을 먼저 확인할까?
