@@ -86,7 +86,7 @@ flowchart TD
 
 Adaptive는 Sparse보다 Recall@3가 21.875%p 높았고 Hybrid보다 평균 검색 구성요소 시간이 약 77.5% 짧았다. 작은 표본에서 관측한 결과이며 일반적인 우월성이나 전체 응답 속도를 입증하지 않는다.
 
-질문별 차이도 보존된 16개 관련 질문에서 탐색적으로 비교했다: Adaptive−Sparse는 평균 +21.875%p(개선 4·동일 12·악화 0, 양측 sign-flip p=0.125), Adaptive−Dense는 +15.625%p(4·11·1, p=0.250), Adaptive−Hybrid는 +3.125%p(1·14·1, p=1.000)였다. 표본이 작고 독립 시험군이 아니므로 통계적 우월성을 입증한 결과로 해석하지 않는다. [질문별 분석](LLMfinal/docs/report/FINAL_REPORT_20261214.md).
+질문별 차이도 보존된 16개 관련 질문에서 탐색적으로 비교했다: Adaptive−Sparse는 평균 +21.875%p(개선 4·동일 12·악화 0, 양측 sign-flip p=0.125), Adaptive−Dense는 +15.625%p(4·11·1, p=0.250), Adaptive−Hybrid는 +3.125%p(1·14·1, p=1.000)였다. 표본이 작고 독립 시험군이 아니므로 통계적 우월성을 입증한 결과로 해석하지 않는다. [질문별 분석](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx).
 
 [원본 검색 결과](LLMfinal/research/verified_originals/rag/evaluation_result.json) · [기존 실험 재계산 코드](LLMfinal/reproducibility/evaluate_archived.py)
 

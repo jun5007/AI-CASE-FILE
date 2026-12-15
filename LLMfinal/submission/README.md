@@ -1,19 +1,20 @@
-# LLMfinal 기말 제출 점검 (2026-12-12)
+# LLMfinal 제출 자료 및 과거 복구 기록
 
-## Current submission status (2026-12-13)
+## 현재 제출 상태 (2026-12-16)
 
-The 2026-12-13 recovery added the original trained adapters,
-V1/V2 tokenized datasets, runtime source files,
-reproduction scripts and original experiment evidence.
+최신 제출본의 기준은 이 폴더가 아니라 상위 [LLMfinal README](../README.md)와 [시작 가이드](../GETTING_STARTED.md)다.
 
-The school server pytest result was 434 passed.
-Previously missing test resources were recovered.
-The original source ZIP is a historical snapshot.
+- 최종 결과보고서: [Word](../docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) 한 개
+- 최종 발표자료: [48장 PPTX](../presentation/AI_CASE_FILE_최종.pptx) 한 개
+- 재현성 검사: [제출 검사기](../reproducibility/check_submission.py) 및 [Markdown 링크 검사기](../reproducibility/check_markdown_links.py)
+- V3 AI Hub 원본·가공 데이터·토큰화 파일·복원 매핑은 이용 승인과 재배포 조건 때문에 공개하지 않는다.
+- 아래 내용은 2026-12-12 전후 복구 과정의 역사적 기록이다. 당시의 파일 누락, 45장 발표본, 비공개 제출 상태 및 재현 결과를 현재 상태로 해석하지 않는다.
 
-See [current submission guide](../README.md)
-for the latest submission inventory and remaining limitations.
+---
 
 > The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+
+---
 
 ---
 
@@ -39,7 +40,7 @@ for the latest submission inventory and remaining limitations.
 
 ## 수정 발표자료
 
-[45장 PPTX 경량 사본](../presentation/AI_CASE_FILE_Final_Presentation_compact.pptx)을 등록했다. 슬라이드 본문과 25초 시연 영상은 포함하고 미디어 압축을 적용했다. 고화질 원본과 재생 검증은 별도 보존/확인한다.
+2026-12-12 당시 45장 PPTX 경량 사본을 사용했다는 역사적 기록이다. 현재 제출용 PPTX는 [48장 최종 발표자료](../presentation/AI_CASE_FILE_최종.pptx)이며, 과거 경량본 링크는 현재 제출 자료를 가리키지 않는다.
 
 ## 원본 백업 재확인 (2026-12-12)
 

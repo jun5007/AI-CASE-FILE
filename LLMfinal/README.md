@@ -6,6 +6,8 @@
 
 이 저장소는 플레이어가 자연어로 용의자를 심문하고 증거를 조사하는 추리 게임 프로젝트의 코드, 공개 가능한 데이터, 학습 어댑터, 실험 기록, 보고서와 발표자료를 제공한다.
 
+> **공개 폴더 안내:** private/는 개발 당시 사용한 경로명일 뿐 비공개 영역이 아니다. 저장소가 Public이므로 이 폴더의 코드도 누구나 열람할 수 있다. 이 폴더에 비밀키·개인정보·재배포 제한 데이터가 있다고 가정하거나 추가하지 않는다.
+
 ## 교수님 빠른 검토
 
 | 확인 순서 | 자료 | 무엇을 볼 수 있나 |
@@ -13,7 +15,7 @@
 | 1. 프로젝트 결과 | [최종 결과보고서 Word](docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) | 목적, 구현, 실험, 실패 사례와 한계 |
 | 2. 발표 | [최종 발표자료 · 48장](presentation/AI_CASE_FILE_최종.pptx) | 시연 페이지를 제외한 최종 발표자료 48장 |
 | 3. 실행 | [시작 가이드](GETTING_STARTED.md) | 파일 점검, CPU 규칙 기반 체험, 실제 GPU 게임 실행 경로 |
-| 4. 코드 | [게임 소스](source/) · [최종 런타임](private/) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
+| 4. 코드 | [게임 소스](source/) · [최종 런타임·개발 이력](private/) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
 | 5. 데이터·모델 | [Data Card](datasets/DATA_CARD.md) · [모델 카드](models/MODEL_CARD.md) · [모델 해시](models/trained_model_manifest.json) | 데이터 출처·공개 범위, 어댑터 구성과 무결성 |
 | 6. 검증 근거 | [원본 실험 기록](research/verified_originals/) · [공개 감사 기록](docs/PUBLIC_RELEASE_AUDIT_20261215.md) | 보존된 실험 근거, 공개 범위와 미검증 항목 |
 

@@ -1,21 +1,21 @@
-# 재현성 및 공개 점검
+# 공개 저장소 상태 및 과거 공개 검토 기록
 
-## Current submission status (2026-12-14)
+## 현재 GitHub 상태 (2026-12-16)
 
-The V3 tokenized data and maps were added in commit f16ef73 and removed from the current submission tree on 2026-12-14. The old private history still contains them. This does not establish redistribution permission. The provider's official FAQ restricts redistribution of original and simply processed data: https://aihub.or.kr/aihubnews/faq/list.do . A separate permission review for tokenized data and maps is required. Do not make the repository public before this review and review of personal information, images, private source and all Git history. Deleting files in a new commit alone does not remove them from history.
+- 저장소 jun5007/AI-CASE-FILE의 기본 브랜치 main은 **Public**이다. 따라서 저장소의 모든 추적 파일은 공개 열람 대상이다.
+- GitHub의 Public 상태는 모든 데이터·모델·이미지의 재배포 권리가 법적으로 승인되었다는 뜻은 아니다.
+- 최신 제출 자료는 [LLMfinal 안내](../README.md), [48장 최종 PPT](../presentation/AI_CASE_FILE_최종.pptx), [2026-12-15 Word 보고서](report/AI_CASE_FILE_Report_20261215_Public_Final.docx)를 기준으로 한다.
+- V3 AI Hub 원본·가공 대화·토큰화 데이터·복원 매핑은 이용 승인 및 재배포 조건 때문에 현재 제출 트리에 포함하지 않는다. V3 전체 학습 입력의 독립 재현은 미완료다.
+- private/는 과거 내부 경로명이며 비공개 영역이 아니다. 폴더 내용도 Public 저장소에 공개되어 있다.
+- V1/V2 최종 검수 문장의 전수 출처 확인, 모델 출력의 원문 누출 가능성, 독립 Linux GPU 전체 실행 및 모든 외부 시각 자산의 권리 확인은 완료되었다고 주장하지 않는다.
 
-This document preserves historical release review records.
-The private submission now contains recovered source,
-fictional case resources, trained adapters, V1/V2 datasets,
-and original experiment evidence.
+## 과거 검토 기록을 읽는 방법
 
-Public release is not approved.
-See [current submission guide](../README.md).
+아래 내용은 2026-12-14 이전에 작성된 공개 전 검토·복구 기록을 보존한 것이다. 당시의 “비공개”, “Public release is not approved”, 45장·49장 PPT, 데이터·파일 누락 등의 표현은 **그 문서가 작성되던 시점의 상태**다. 현재 저장소의 공개 여부나 48장 최종 제출 구성을 설명하는 문구로 해석하면 안 된다.
 
-> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+현재 공개 상태와 남은 재현·권리 제한은 [공개 제출 안전성 감사](PUBLIC_RELEASE_AUDIT_20261215.md)를 함께 참고한다.
 
 ---
-
 
 - 원본 백업 분류: PRIVATE_RESEARCH_BACKUP. `public_release_approved=false`, 모델 가중치 미포함.
 - ZIP 5개 SHA256과 CRC 재검증 통과. 424개 ZIP 항목(디렉터리 포함 가능), 총 10,284,016 bytes.

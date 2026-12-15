@@ -1,24 +1,35 @@
-# 연구 재현 안내 (2026-12-11)
+# 재현 안내
 
-## Current submission status (2026-12-15)
+## 현재 검사 기준 (2026-12-16)
 
-Quick file-only inspection: `python reproducibility/check_submission.py --metadata-only` from LLMfinal. The full submission checker passed 236 checks in an anonymous fresh clone of the original public tree and in the locally redacted candidate. It does not execute models. V3 inputs and maps are excluded from the candidate history. V1/V2 verification defaults resolve submitted datasets/ directories; for authorized historical V3 input use `verify_dataset.py v3_tokenized --directory /path/to/authorized/tokenized`. A new map-free pipeline is available in prepare_v3_from_aihub.py. See the main guide and GETTING_STARTED.md for scope.
+현재 제출본에 맞춰 검사 기준을 동기화했다.
 
-Current reproduction entry points:
-- prepare_runtime.py
-- setup_linux_runtime.sh
-- launch_final_game.sh
-- download_base_models.py
-- download_training_model.py
-- prepare_training.py
-- reproduce_v3_dataset.py
+저장소 루트에서 실행:
 
-Windows runtime preparation and training data checks passed.
-Both shell scripts passed Bash syntax checks.
-Independent Linux installation and GPU execution remain unverified.
-See [current submission guide](../README.md).
+    python LLMfinal/reproducibility/check_submission.py --metadata-only
 
-> The sections below preserve earlier research and recovery records. Where historical statements differ, the current status above takes precedence.
+LLMfinal 폴더 안에서 실행:
+
+    python reproducibility/check_submission.py --metadata-only
+
+이 검사는 필수 파일, Python 문법, 공개 Markdown 내부 링크, 등록된 V1/V2 데이터 해시·행 수, 보존된 실험 지표, 기록된 테스트 결과, 최종 Word 구조 및 48장 PPTX 구조를 확인한다.
+
+- --metadata-only: Git LFS 모델 파일의 포인터와 매니페스트를 검사한다. 실제 가중치 바이트를 검증하지 않는다.
+- 옵션 생략: 내려받은 모델·어댑터 파일의 실제 바이트와 해시를 검사한다. 필요한 Git LFS 파일이 로컬에 있어야 한다.
+- V3 AI Hub 데이터는 승인된 별도 로컬 경로를 제공한 경우에만 선택적으로 검사한다.
+- 검사기는 새 모델 추론, GPU 학습, 게임 플레이, 의미 품질 평가 또는 데이터 재배포 권한을 검증하지 않는다.
+
+Markdown 링크만 별도로 검사하려면 다음을 실행한다.
+
+    python LLMfinal/reproducibility/check_markdown_links.py
+
+2026-12-14 Windows CPU 체험·테스트 기록은 그 당시 커밋의 결과다. 2026-12-16 문서와 검사기 수정 이후의 검사 통과를 뜻하지 않으므로, 현재 커밋을 받은 뒤 위 명령을 다시 실행해야 한다.
+
+독립 Linux GPU 전체 게임 실행과 GPU 재학습은 여전히 별도 검증이 필요하다. V3 전체 학습 입력의 재현은 AI Hub 이용 승인과 해당 원본 확보에 달려 있다.
+
+> 아래는 과거 연구·복구 기록이다. 현재 제출 상태와 다른 내용이 있으면 위의 2026-12-16 기준을 우선한다.
+
+---
 
 ---
 

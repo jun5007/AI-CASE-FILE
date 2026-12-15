@@ -51,9 +51,9 @@ def main():
 
     print("=== Required submission files ===")
     required = [
-        "README.md", "GETTING_STARTED.md", "docs/report/FINAL_REPORT_20261214.md",
-        "docs/report/AI_CASE_FILE_Final_Report.pdf",
-        "docs/report/AI_CASE_FILE_Final_Report.docx",
+        "README.md", "GETTING_STARTED.md",
+        "docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx",
+        "presentation/AI_CASE_FILE_최종.pptx", "presentation/README.md",
         "training/TRAINING_REPRODUCTION.md",
         "training/v1/train_qwen3_8b_persona.py",
         "training/v2/train_qwen3_8b_persona_v2_r1.py",
@@ -64,6 +64,7 @@ def main():
         "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_final_recovery_game_app.py",
         "reproducibility/prepare_runtime.py", "reproducibility/setup_linux_runtime.sh",
         "reproducibility/launch_final_game.sh", "reproducibility/reproduce_v3_dataset.py",
+        "reproducibility/check_markdown_links.py",
         "reproducibility/verified_originals/rebuild_v3_preprocessing.py",
         "reproducibility/verified_originals/rebuild_v3_tokenization.py",
     ]
@@ -157,28 +158,44 @@ def main():
         check(f"{method}: Recall@3={recall:.5f}, MRR@3={mrr:.5f}",
               abs(recall - want_recall) < 1e-9 and abs(mrr - want_mrr) < 1e-9)
 
+    print("=== Markdown internal links ===")
+    link_result = subprocess.run(
+        [sys.executable, str(ROOT / "reproducibility/check_markdown_links.py")],
+        cwd=ROOT.parent, capture_output=True, text=True, check=False)
+    if link_result.stdout:
+        print(link_result.stdout, end="")
+    if link_result.stderr:
+        print(link_result.stderr, file=sys.stderr, end="")
+    check("Repository Markdown internal links", link_result.returncode == 0)
+
     print("=== Presentation and report structure ===")
-    slidesets = []
-    for name, sha in {
-        "AI_CASE_FILE_Final_Presentation.pptx": "0955d81e786f8721186e5f683115864a28e09cfed89fd8f1df06324741484b92",
-        "AI_CASE_FILE_Final_Presentation_compact.pptx": "59e0d53a8926f810c09ad2c5bdabb94b536578f389ba373eaf78350a3e5992dd",
-    }.items():
-        path = ROOT / "presentation" / name
-        with zipfile.ZipFile(path) as archive:
-            slides = {n: archive.read(n) for n in archive.namelist()
-                      if re.fullmatch(r"ppt/slides/slide\d+\.xml", n)}
-            hidden = sum(b'show="0"' in raw for raw in slides.values())
-            videos = sum(n.lower().endswith(".mp4") for n in archive.namelist())
-            ok = archive.testzip() is None and len(slides) == 49 and hidden == 21 and videos == 1
-            slidesets.append(slides)
-        check(name, ok and digest(path) == sha)
-    check("Both PPTs have identical slide XML", slidesets[0] == slidesets[1])
-    report = ROOT / "docs/report"
-    with (report / "AI_CASE_FILE_Final_Report.pdf").open("rb") as stream:
-        check("Historical PDF signature", stream.read(5) == b"%PDF-")
-    with zipfile.ZipFile(report / "AI_CASE_FILE_Final_Report.docx") as archive:
-        check("Historical DOCX structure", archive.testzip() is None
-              and "word/document.xml" in archive.namelist())
+    presentation = ROOT / "presentation" / "AI_CASE_FILE_최종.pptx"
+    try:
+        with zipfile.ZipFile(presentation) as archive:
+            names = archive.namelist()
+            slides = [n for n in names
+                      if re.fullmatch(r"ppt/slides/slide\d+\.xml", n)]
+            video_exts = (".mp4", ".mov", ".avi", ".wmv", ".m4v")
+            media_files = [n for n in names if n.lower().endswith(video_exts)]
+            video_relationships = [
+                n for n in names if n.endswith(".rels")
+                and any(ext.encode("ascii") in archive.read(n).lower()
+                        for ext in video_exts)
+            ]
+            ppt_ok = (archive.testzip() is None and len(slides) == 48
+                      and not media_files and not video_relationships)
+        check("AI_CASE_FILE_최종.pptx: 48 slides, no embedded video", ppt_ok)
+    except (OSError, zipfile.BadZipFile):
+        check("AI_CASE_FILE_최종.pptx: readable PPTX", False)
+
+    report = ROOT / "docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx"
+    try:
+        with zipfile.ZipFile(report) as archive:
+            report_ok = (archive.testzip() is None
+                         and "word/document.xml" in archive.namelist())
+        check("2026-12-15 final DOCX structure", report_ok)
+    except (OSError, zipfile.BadZipFile):
+        check("2026-12-15 final DOCX structure", False)
 
     print("Scope: file integrity, syntax and archived metrics only.")
     print("No new game execution, GPU training, semantic evaluation or media playback.")

@@ -1,14 +1,14 @@
 # 시작하기 — AI CASE FILE 최종 제출본
 
 2026-12-14 기준. 최신 제출 자료는 `LLMfinal/`을 기준으로 검토한다.
-[전체 제출 안내](README.md) · [최종 발표자료](presentation/AI_CASE_FILE_Final_Presentation.pptx) · [학습 재현 가이드](training/TRAINING_REPRODUCTION.md)
+[전체 제출 안내](README.md) · [최종 발표자료](presentation/AI_CASE_FILE_최종.pptx) · [학습 재현 가이드](training/TRAINING_REPRODUCTION.md)
 
 ## 1. 무엇을 먼저 확인할까?
 
 - 게임 소스: `source/`, 최종 런타임: `private/`
 - 실제 학습 데이터: `datasets/`, V1/V2/V3 학습 모델: `models/` (Git LFS)
 - 실험 원본 증빙: `research/verified_originals/`
-- 최신 발표자료: 49장 고화질 및 경량본
+- 최신 발표자료: 48장 단일 최종본 (presentation/AI_CASE_FILE_최종.pptx)
 
 AI Hub 원본 ZIP, 전처리된 대화, V3 토큰화 데이터와 매핑은 최신 트리에 포함하지 않는다. 공식 다운로드 링크 및 코드만 제공한다. 이미 학습한 모델로 게임을 실행할 때는 이 외부 학습 데이터가 필요하지 않다.
 
@@ -22,7 +22,7 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 
 `LLMfinal` 폴더 안이라면 `python reproducibility/check_submission.py --metadata-only`를 사용한다. 모델의 Git LFS 포인터·해시 매니페스트, 필수 소스·문법, 등록된 V1/V2 입력, 보존된 RAG 원시 순위에서 재계산한 지표, JUnit 기록, PPT 구조를 점검한다. `--metadata-only` 없이 실행하면 실제 모델 파일 바이트를 검사하므로 Git LFS 다운로드가 필요하다. V3 역사적 입력은 기본 검사에서 제외하며, 승인된 외부 로컬 토큰화 경로를 이용해 별도로 검증한다.
 
-`SUBMISSION_FILE_CHECK: PASS`는 위 파일 및 기록 확인의 성공이며, 새 게임 실행이나 GPU 학습, 내용 품질 및 미디어 재생 검증을 의미하지 않는다. 12월 14일 Windows 로컬 저장소에서 통합 검사기와 보존 실험 재계산을 실행하여 모두 종료 코드 0을 확인했고 Git LFS fsck도 통과했다. 이는 당시 커밋 5271c6a의 결과이다.
+`SUBMISSION_FILE_CHECK: PASS`는 위 파일 및 기록 확인의 성공이며, 새 게임 실행이나 GPU 학습, 내용 품질 및 미디어 재생 검증을 의미하지 않는다. 12월 14일 Windows 로컬 저장소에서 당시 검사기와 보존 실험 재계산을 실행하여 종료 코드 0 및 Git LFS fsck 통과를 확인했다. 이는 당시 커밋 5271c6a의 과거 결과이며, 2026-12-16 저장소 정리 후의 검사 결과를 의미하지 않는다. 현재 커밋을 받은 뒤 제출 검사기를 다시 실행한다.
 
 ## CPU 전용 체험 및 독립 환경 검사 (Windows/Linux)
 
