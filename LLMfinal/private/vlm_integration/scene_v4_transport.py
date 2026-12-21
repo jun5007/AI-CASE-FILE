@@ -52,6 +52,7 @@ class SceneV4Transport(Qwen3VLTransport):
             "scene_calls": self.scene_calls,
             "accepted_calls": self.accepted_calls,
             "verified_evidence": False,
+            "resident_worker": get_default_client().status(),
         }
 
     def run_worker(
