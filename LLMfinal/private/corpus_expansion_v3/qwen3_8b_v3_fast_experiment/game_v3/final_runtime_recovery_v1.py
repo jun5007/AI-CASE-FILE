@@ -2,10 +2,12 @@
 from pathlib import Path
 
 import qwen3_vl_transport_v3 as original_vlm
+import qwen3_vl_transport as legacy_vlm
 import qwen3_vl_transport_recovery_v1 as recovered_vlm
 import scene_v4_transport as scene_vlm
 
 from evidence_ocr_transport_v3 import EvidenceOCRTransport
+from evidence_ocr_transport import EvidenceOCRTransport as LegacyEvidenceOCRTransport
 
 from ai_case_file.detective_dialogue import (
     DetectiveDialogueService,
@@ -217,7 +219,17 @@ def install():
         recovered_vlm.Qwen3VLTransport.run_worker
     )
 
+    # The final app imports EvidenceOCRTransport from the legacy module.
+    # Patch that original base class too, or its requests would keep launching
+    # one-shot model processes outside the resident queue.
+    legacy_vlm.Qwen3VLTransport.run_worker = (
+        recovered_vlm.Qwen3VLTransport.run_worker
+    )
+
     EvidenceOCRTransport.run_ocr_worker = (
+        recovered_ocr_worker
+    )
+    LegacyEvidenceOCRTransport.run_ocr_worker = (
         recovered_ocr_worker
     )
 
