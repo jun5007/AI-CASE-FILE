@@ -41,9 +41,9 @@ from .vlm import VisualAnalyzer
 # Private final-runtime VLM deployments provide a bounded resident-worker
 # queue. The public CPU package remains importable without private runtime files.
 try:
-    from resident_vlm_client import VLMQueueFullError
+    from resident_vlm_client import VLMRetryableBusyError
 except ModuleNotFoundError:
-    VLMQueueFullError = None
+    VLMRetryableBusyError = None
 
 
 def _make_engine() -> InvestigationEngine:
@@ -182,8 +182,8 @@ async def inspect(session_id: str, request: InspectRequest) -> dict:
             )
         except Exception as exc:
             if (
-                VLMQueueFullError is not None
-                and isinstance(exc, VLMQueueFullError)
+                VLMRetryableBusyError is not None
+                and isinstance(exc, VLMRetryableBusyError)
             ):
                 raise HTTPException(
                     status_code=503,
