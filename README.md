@@ -123,6 +123,8 @@ Base/V1/V2 인물 판별 결과는 5/15, 4/15, 6/15로, 학습만으로 충분�
 
 | 확인할 내용 | 자료 |
 |---|---|
+| 실제 실행 구조와 신뢰 경계 | [아키텍처](LLMfinal/docs/ARCHITECTURE.md) · [기술 검토 가이드](LLMfinal/docs/REVIEWER_GUIDE.md) |
+|---|---|
 | 프로젝트 목적과 결과 | [최종 결과보고서 Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) |
 | 실제 학습·실험 근거 | [원본 기록](LLMfinal/research/verified_originals/) |
 | 데이터와 공개 범위 | [Data Card](LLMfinal/datasets/DATA_CARD.md) |
