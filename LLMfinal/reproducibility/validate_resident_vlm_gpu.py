@@ -17,6 +17,7 @@ import subprocess
 import sys
 import time
 import zlib
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 
@@ -107,6 +108,11 @@ def main() -> int:
         help="Prepared isolated Linux runtime root.",
     )
     parser.add_argument(
+        "--stress-queue",
+        action="store_true",
+        help="Send concurrent requests to verify bounded queue backpressure.",
+    )
+    parser.add_argument(
         "--report",
         type=Path,
         help="Optional JSON report destination. No images or model outputs are saved.",
@@ -177,7 +183,7 @@ def main() -> int:
     print(json.dumps(cuda, ensure_ascii=False, indent=2), flush=True)
 
     sys.path.insert(0, str(vlm_dir))
-    from resident_vlm_client import ResidentVLMClient  # noqa: E402
+    from resident_vlm_client import ResidentVLMClient, VLMQueueFullError  # noqa: E402
     from observation_validator import validate_observation  # noqa: E402
     from scene_quality_validator_v4 import validate_scene_quality  # noqa: E402
 
@@ -197,6 +203,7 @@ def main() -> int:
         "runtime_root": str(root),
         "cuda": cuda,
         "requests": [],
+        "queue_stress": None,
         "status_before_shutdown": None,
         "shutdown": None,
         "gpu_worker_lock_released": False,
@@ -270,6 +277,61 @@ def main() -> int:
             if raw.get("gpu_peak_reserved_mib", 0) < raw.get("gpu_peak_allocated_mib", 0):
                 raise RuntimeError("GPU memory metrics are inconsistent")
 
+        expected_completed = 3
+
+        if args.stress_queue:
+            # Start more requests than the active slot plus the bounded
+            # waiting queue can hold. A short admission wait makes saturation
+            # deterministic enough for a smoke check without changing the
+            # production default (2 seconds).
+            import threading
+
+            client.queue_wait_timeout = 0.05
+            request_count = 8
+            barrier = threading.Barrier(request_count)
+
+            def submit_stress_request(index: int):
+                barrier.wait(timeout=10.0)
+                return client.run_worker(
+                    image,
+                    "image/png",
+                    "evidence",
+                    profile="standard",
+                )
+
+            accepted = []
+            busy_count = 0
+            with ThreadPoolExecutor(max_workers=request_count) as pool:
+                futures = [
+                    pool.submit(submit_stress_request, index)
+                    for index in range(request_count)
+                ]
+                for future in as_completed(futures, timeout=900):
+                    try:
+                        raw = future.result()
+                    except VLMQueueFullError:
+                        busy_count += 1
+                        continue
+                    if raw.get("worker_pid") not in worker_pids:
+                        raise RuntimeError("Queue stress request used a second worker PID")
+                    if raw.get("verified_evidence") is not False:
+                        raise RuntimeError("Queue stress altered the VLM trust boundary")
+                    accepted.append(raw)
+
+            if busy_count < 1:
+                raise RuntimeError("Queue stress did not observe bounded-queue backpressure")
+            if not accepted:
+                raise RuntimeError("Queue stress did not complete any accepted request")
+
+            expected_completed += len(accepted)
+            report["queue_stress"] = {
+                "submitted": request_count,
+                "completed": len(accepted),
+                "retryable_busy": busy_count,
+                "queue_capacity": client.queue_capacity,
+                "admission_wait_seconds": client.queue_wait_timeout,
+            }
+
         status = client.status()
         report["status_before_shutdown"] = status
         report["total_wall_seconds"] = round(time.monotonic() - started, 3)
@@ -278,7 +340,7 @@ def main() -> int:
             raise RuntimeError("Scene/evidence/OCR did not share one worker PID")
         if status.get("worker_starts") != 1:
             raise RuntimeError("Resident worker was started more than once")
-        if status.get("requests_completed") != 3 or status.get("requests_failed") != 0:
+        if status.get("requests_completed") != expected_completed or status.get("requests_failed") != 0:
             raise RuntimeError("Unexpected resident worker request counters")
         if status.get("model_loaded") is not True or status.get("process_alive") is not True:
             raise RuntimeError("Resident worker/model is not alive and ready")
