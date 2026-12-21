@@ -38,6 +38,13 @@ from .suspect_dialogue import SuspectDialogueService
 from .truth_timeline import truth_timeline_payload
 from .vlm import VisualAnalyzer
 
+# Private final-runtime VLM deployments provide a bounded resident-worker
+# queue. The public CPU package remains importable without private runtime files.
+try:
+    from resident_vlm_client import VLMQueueFullError
+except ModuleNotFoundError:
+    VLMQueueFullError = None
+
 
 def _make_engine() -> InvestigationEngine:
     if os.environ.get("AI_CASE_SESSION_PERSISTENCE_ENABLED") != "1":
@@ -165,13 +172,25 @@ async def inspect(session_id: str, request: InspectRequest) -> dict:
         image_path, visual_evidence = _evidence_image_source(
             case, evidence
         )
-        visual_result = await run_in_threadpool(
-            vlm.observe_scene_crop,
-            image_path,
-            visual_evidence,
-            case=case,
-            request_scope=f"{session.id}:{evidence.id}",
-        )
+        try:
+            visual_result = await run_in_threadpool(
+                vlm.observe_scene_crop,
+                image_path,
+                visual_evidence,
+                case=case,
+                request_scope=f"{session.id}:{evidence.id}",
+            )
+        except Exception as exc:
+            if (
+                VLMQueueFullError is not None
+                and isinstance(exc, VLMQueueFullError)
+            ):
+                raise HTTPException(
+                    status_code=503,
+                    detail="AI 이미지 분석 요청이 많습니다. 잠시 후 다시 시도해 주세요.",
+                    headers={"Retry-After": "2"},
+                ) from exc
+            raise
         visual = visual_result.model_dump()
         visual["crop_url"] = (
             f"/api/sessions/{session.id}/scene-crops/{evidence.id}"
