@@ -10,6 +10,7 @@
 | 1 | [프로젝트 README](../README.md) | 문제 정의, 기술 구성, 실험 요약, 공개 범위 |
 | 2 | [아키텍처](ARCHITECTURE.md) | CPU 코어와 최종 LLM/VLM 런타임의 차이, 데이터·신뢰 경계 |
 | 2-1 | [최종 GPU 런타임 코드 감사](FINAL_RUNTIME_CODE_AUDIT_20261221.md) | 동시성, VLM 실행 구조, CI 공백, 운영 위험과 수정 순서 |
+| 2-2 | [상주 Qwen3-VL 워커 구현 메모](RESIDENT_VLM_WORKER_20261221.md) | 공유 모델 프로세스, bounded FIFO 큐, OCR 프로필, 종료·오류 처리와 검증 범위 |
 | 3 | [최종 결과보고서](report/AI_CASE_FILE_Report_20261215_Public_Final.docx) | 설계 선택, 실험 결과, 실패 사례와 한계 |
 | 4 | [실험 기록](EXPERIMENTS.md) | QLoRA, RAG, Memory, Judge 평가의 표본 및 해석 범위 |
 | 5 | [AI 도구 활용·기여 범위](AI_USAGE_AND_CONTRIBUTIONS.md) | 사용자 기여와 AI 도구 보조 범위 |
