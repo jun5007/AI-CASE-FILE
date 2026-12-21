@@ -224,3 +224,53 @@ def test_model_loading_is_outside_per_request_observe_function() -> None:
 
     assert "from_pretrained" in load_source
     assert "from_pretrained" not in observe_source
+
+
+
+def test_inspect_returns_http_503_when_vlm_queue_is_busy(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import httpx
+
+    import ai_case_file.main as main_module
+
+    class RetryableBusy(RuntimeError):
+        pass
+
+    monkeypatch.setattr(
+        main_module,
+        "VLMRetryableBusyError",
+        RetryableBusy,
+    )
+
+    def busy(*args, **kwargs):
+        raise RetryableBusy("queue full")
+
+    monkeypatch.setattr(
+        main_module.vlm,
+        "observe_scene_crop",
+        busy,
+    )
+
+    async def send_request():
+        transport = httpx.ASGITransport(app=main_module.app)
+        async with httpx.AsyncClient(
+            transport=transport,
+            base_url="http://testserver",
+        ) as client:
+            create = await client.post(
+                "/api/sessions",
+                json={"case_id": "ai-lab-secret"},
+            )
+            assert create.status_code == 200
+            session_id = create.json()["session"]["id"]
+            return await client.post(
+                f"/api/sessions/{session_id}/inspect",
+                json={"x": 0.10, "y": 0.70},
+            )
+
+    import asyncio
+
+    response = asyncio.run(send_request())
+    assert response.status_code == 503
+    assert response.headers["retry-after"] == "2"
