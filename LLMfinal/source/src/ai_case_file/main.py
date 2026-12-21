@@ -7,6 +7,7 @@ from pathlib import Path
 from uuid import uuid4
 
 from fastapi import FastAPI, HTTPException
+from starlette.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
 
@@ -164,10 +165,14 @@ async def inspect(session_id: str, request: InspectRequest) -> dict:
         image_path, visual_evidence = _evidence_image_source(
             case, evidence
         )
-        visual = vlm.observe_scene_crop(
-            image_path, visual_evidence, case=case,
+        visual_result = await run_in_threadpool(
+            vlm.observe_scene_crop,
+            image_path,
+            visual_evidence,
+            case=case,
             request_scope=f"{session.id}:{evidence.id}",
-        ).model_dump()
+        )
+        visual = visual_result.model_dump()
         visual["crop_url"] = (
             f"/api/sessions/{session.id}/scene-crops/{evidence.id}"
         )
@@ -210,7 +215,8 @@ async def chat(session_id: str, request: ChatRequest) -> dict:
         suspect = next((item for item in case.suspects if item.id == request.suspect_id), None)
         if suspect is None:
             raise HTTPException(400, "심문할 용의자를 선택하세요.")
-        response = suspect_dialogue.interrogate(
+        response = await run_in_threadpool(
+            suspect_dialogue.interrogate,
             session=session,
             case=case,
             bundle=load_case_v2(case.id),
@@ -222,7 +228,8 @@ async def chat(session_id: str, request: ChatRequest) -> dict:
         memory_recorded = True
     else:
         if request.target == "mentor":
-            response = detective_dialogue.respond(
+            response = await run_in_threadpool(
+                detective_dialogue.respond,
                 session=session,
                 case=case,
                 bundle=load_case_v2(case.id),
@@ -233,7 +240,9 @@ async def chat(session_id: str, request: ChatRequest) -> dict:
             agent_id = DETECTIVE_ID
             memory_recorded = True
         else:
-            response = assistant.reply(request.message, session, case)
+            response = await run_in_threadpool(
+                assistant.reply, request.message, session, case
+            )
             speaker = "AI 수사관"
             agent_id = "legacy-investigator"
     reply = response.reply
@@ -281,7 +290,8 @@ async def submit_report(
     verdict = engine.solve(
         session, case, request.culprit_id, request.evidence_ids
     )
-    feedback = feedback_service.generate_reasoning_feedback(
+    feedback = await run_in_threadpool(
+        feedback_service.generate_reasoning_feedback,
         request, session, case, evaluation
     )
     truth_timeline = truth_timeline_payload(case)
@@ -298,7 +308,9 @@ async def submit_report(
     }
     session.investigation_reports.append(record)
     try:
-        judge_analysis = judge_service.analyze(session, case)
+        judge_analysis = await run_in_threadpool(
+            judge_service.analyze, session, case
+        )
     except Exception:
         judge_analysis = judge_service.not_run_analysis().model_copy(
             update={
