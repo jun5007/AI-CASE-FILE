@@ -4,6 +4,7 @@ import argparse
 import contextlib
 import fcntl
 import json
+import os
 import sys
 import time
 
@@ -299,6 +300,7 @@ def serve() -> int:
                         request.get("scope", ""),
                         request.get("profile", "standard"),
                     )
+                result["worker_pid"] = os.getpid()
                 write_message({
                     "id": request_id,
                     "ok": True,
