@@ -49,7 +49,7 @@ The V4 runtime is layered on top of earlier modules and installs process-local r
 - `private/vlm_integration/scene_v4_transport.py:119-131`: the VLM call uses blocking `subprocess.run(..., timeout=180)`.
 - `source/src/ai_case_file/main.py:206-230`: the async chat endpoint calls suspect/detective service methods directly.
 - `source/src/ai_case_file/main.py:271-303`: the async report endpoint calls `judge_service.analyze(...)` directly.
-- `private/vlm_integration/finetuned_suspect_transport.py:111-114`: the inspected LLM transport uses blocking `urllib.request.urlopen` with a 90-second timeout.
+- `private/vlm_integration/persona_v2_transport.py:131-133`: the V2 transport used by the final release chain uses blocking `urlopen` with a 90-second timeout. The final detective/Qwen path also uses synchronous local HTTP requests.
 - `reproducibility/launch_final_game.sh:193-197`: Uvicorn is launched with `--workers 1`.
 
 **Impact**
