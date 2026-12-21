@@ -46,7 +46,7 @@ The V4 runtime is layered on top of earlier modules and installs process-local r
 **Evidence**
 
 - `source/src/ai_case_file/main.py:157-175`: the `async def inspect` endpoint calls `vlm.observe_scene_crop(...)` directly.
-- `private/vlm_integration/scene_v4_transport.py:119-131`: the VLM call uses blocking `subprocess.run(..., timeout=180)`.
+- `private/vlm_integration/qwen3_vl_transport_recovery_v1.py:107-119`: the evidence/object VLM transport used by the inspect path invokes blocking `subprocess.run(..., timeout=180)`. The separate full-scene path does the same in `private/vlm_integration/scene_v4_transport.py:119-131`.
 - `source/src/ai_case_file/main.py:206-230`: the async chat endpoint calls suspect/detective service methods directly.
 - `source/src/ai_case_file/main.py:271-303`: the async report endpoint calls `judge_service.analyze(...)` directly.
 - `private/vlm_integration/persona_v2_transport.py:131-133`: the V2 transport used by the final release chain uses blocking `urlopen` with a 90-second timeout. The final detective/Qwen path also uses synchronous local HTTP requests.
@@ -70,9 +70,9 @@ Move blocking inference calls out of async route handlers using `starlette.concu
 
 **Evidence**
 
-- `private/vlm_integration/scene_v4_transport.py:119-131`: launches a new Python subprocess for each scene inference request.
-- `private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py:88-99`: loads `AutoProcessor` and `Qwen3VLForConditionalGeneration` inside the worker's observation function.
-- `private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py:190-200`: obtains a non-blocking exclusive `flock`; if the lock is busy, the worker raises `VLM worker busy`.
+- `private/vlm_integration/qwen3_vl_transport_recovery_v1.py:107-119` and `private/vlm_integration/scene_v4_transport.py:119-131`: launch a new Python subprocess for each evidence/object or full-scene inference request.
+- `private/vlm_integration/qwen3_vl_worker_v3_headroom6000_mkyhg369.py:84-95` and `private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py:88-99`: load `AutoProcessor` and `Qwen3VLForConditionalGeneration` inside each worker's observation function.
+- `private/vlm_integration/qwen3_vl_worker_v3_headroom6000_mkyhg369.py:190-200` and `private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py:194-204`: obtain a non-blocking exclusive `flock`; if the lock is busy, the worker raises `VLM worker busy`.
 
 **Impact**
 
