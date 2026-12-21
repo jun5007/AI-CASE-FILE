@@ -9,7 +9,7 @@ from fastapi import HTTPException
 from starlette.concurrency import run_in_threadpool
 
 from qwen3_vl_transport import Qwen3VLTransport
-from resident_vlm_client import VLMQueueFullError
+from resident_vlm_client import VLMRetryableBusyError
 
 
 def install_scene_api(game, transport=None):
@@ -110,7 +110,7 @@ def install_scene_api(game, transport=None):
                     result
                 )
 
-            except VLMQueueFullError:
+            except VLMRetryableBusyError:
                 return {
                     "status": "OBSERVATION_BUSY",
                     "actual_model": False,
