@@ -1,7 +1,3 @@
-import json
-import os
-import subprocess
-import tempfile
 import time
 
 from pathlib import Path
@@ -77,71 +73,19 @@ class Qwen3VLTransport:
         if len(image_bytes) > 10 * 1024**2:
             raise ValueError("Image exceeds size limit")
 
+        profile = (
+            "ocr_v2"
+            if worker_path.resolve() == ocr_worker
+            else "standard"
+        )
+
         start = time.monotonic()
-
-        if worker_path.resolve() == WORKER.resolve():
-            # Scene and object observations share one process and one loaded
-            # model. The validator and evidence-authority boundary remain
-            # in this transport, outside the model worker.
-            data = get_default_client().run_worker(
-                image_bytes=image_bytes,
-                mime_type=mime_type,
-                scope=scope,
-            )
-        else:
-            # The OCR adapter is a separate, legacy worker with its own
-            # request contract. Keep it isolated from the shared Qwen worker.
-            suffix = (
-                ".png"
-                if mime_type == "image/png"
-                else ".jpg"
-            )
-
-            env = os.environ.copy()
-            env.update({
-                "PYTHONPATH": str(
-                    ROOT / "private/vlm_runtime_deps"
-                ),
-                "HF_HOME": str(
-                    ROOT / "private/hf_home"
-                ),
-                "XDG_CACHE_HOME": str(
-                    ROOT / "private/cache"
-                ),
-                "HF_HUB_OFFLINE": "1",
-                "TRANSFORMERS_OFFLINE": "1",
-                "TOKENIZERS_PARALLELISM": "false",
-                "CUDA_VISIBLE_DEVICES": "0",
-            })
-
-            with tempfile.TemporaryDirectory(
-                prefix="vlm_request_",
-                dir=BASE,
-            ) as temp:
-                image = Path(temp) / ("input" + suffix)
-                image.write_bytes(image_bytes)
-
-                result = subprocess.run(
-                    [
-                        str(PYTHON),
-                        str(worker_path),
-                        "--image", str(image),
-                        "--scope", scope,
-                    ],
-                    cwd=ROOT,
-                    env=env,
-                    capture_output=True,
-                    text=True,
-                    timeout=180,
-                    check=False,
-                )
-
-                if result.returncode != 0:
-                    raise RuntimeError(
-                        "Local OCR worker failed"
-                    )
-
-                data = json.loads(result.stdout)
+        data = get_default_client().run_worker(
+            image_bytes=image_bytes,
+            mime_type=mime_type,
+            scope=scope,
+            profile=profile,
+        )
 
         validation = validate_observation(
             data,
