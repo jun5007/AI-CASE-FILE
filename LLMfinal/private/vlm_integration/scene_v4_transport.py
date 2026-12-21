@@ -16,6 +16,8 @@ from scene_quality_validator_v4 import (
     validate_scene_quality,
 )
 
+from resident_vlm_client import get_default_client
+
 
 ROOT = Path(__file__).resolve().parents[2]
 BASE = Path(__file__).resolve().parent
@@ -79,64 +81,16 @@ class SceneV4Transport(Qwen3VLTransport):
         if len(image_bytes) > 10 * 1024**2:
             raise ValueError("Image too large")
 
-        suffix = (
-            ".png"
-            if mime_type == "image/png"
-            else ".jpg"
-        )
-
-        env = os.environ.copy()
-
-        env.update({
-            "PYTHONPATH": str(
-                ROOT / "private/vlm_runtime_deps"
-            ),
-            "HF_HOME": str(
-                ROOT / "private/hf_home"
-            ),
-            "XDG_CACHE_HOME": str(
-                ROOT / "private/cache"
-            ),
-            "HF_HUB_OFFLINE": "1",
-            "TRANSFORMERS_OFFLINE": "1",
-            "TOKENIZERS_PARALLELISM": "false",
-            "CUDA_VISIBLE_DEVICES": "0",
-        })
-
         started = time.monotonic()
-
         self.scene_calls += 1
 
-        with tempfile.TemporaryDirectory(
-            prefix="scene_v4_request_",
-            dir=BASE,
-        ) as temp:
-
-            image = Path(temp) / ("input" + suffix)
-
-            image.write_bytes(image_bytes)
-
-            process = subprocess.run(
-                [
-                    str(PYTHON),
-                    str(WORKER),
-                    "--image", str(image),
-                    "--scope", "scene",
-                ],
-                cwd=ROOT,
-                env=env,
-                capture_output=True,
-                text=True,
-                timeout=180,
-                check=False,
-            )
-
-            if process.returncode != 0:
-                raise RuntimeError(
-                    "Scene VLM failed or safety blocked"
-                )
-
-            raw = json.loads(process.stdout)
+        # The shared worker applies the same V4 scene prompt and output
+        # contract while reusing the already-loaded Qwen3-VL model.
+        raw = get_default_client().run_worker(
+            image_bytes=image_bytes,
+            mime_type=mime_type,
+            scope="scene",
+        )
 
         validation = validate_scene_quality(raw)
 
