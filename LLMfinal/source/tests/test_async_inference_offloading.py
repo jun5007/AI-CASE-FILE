@@ -185,6 +185,21 @@ def test_detective_response_does_not_block_health(monkeypatch):
     )
 
 
+
+def test_legacy_assistant_reply_does_not_block_health(monkeypatch):
+    session_id = create_session()
+    assert_health_is_responsive_while_blocked(
+        monkeypatch,
+        main_module.assistant,
+        "reply",
+        f"/api/sessions/{session_id}/chat",
+        {
+            "target": "investigator",
+            "message": "현재까지 확인한 내용을 요약해 주세요.",
+        },
+    )
+
+
 def test_report_feedback_does_not_block_health(monkeypatch):
     session_id = create_session()
     discover_all(session_id)
