@@ -224,7 +224,23 @@ def write_message(payload: dict) -> None:
     sys.stdout.flush()
 
 
+def set_parent_death_signal() -> None:
+    """Exit the GPU worker if the API process that spawned it disappears."""
+    import ctypes
+    import os
+    import signal
+
+    libc = ctypes.CDLL(None, use_errno=True)
+    if libc.prctl(1, signal.SIGTERM, 0, 0, 0) != 0:
+        error_number = ctypes.get_errno()
+        raise OSError(error_number, "prctl(PR_SET_PDEATHSIG) failed")
+    # Close the small race where the parent exits just before prctl is set.
+    if os.getppid() == 1:
+        raise RuntimeError("Parent API process already exited")
+
+
 def serve() -> int:
+    set_parent_death_signal()
     with LOCK.open("a") as lock:
         try:
             fcntl.flock(
