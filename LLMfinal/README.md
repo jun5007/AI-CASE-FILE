@@ -18,7 +18,7 @@
 | 4. 코드 | [게임 소스](source/) · [런타임 코드 구성표](private/RUNTIME_FILE_MAP.md) · [학습 코드](training/) | 서비스, 전처리, 학습 및 평가 구현 |
 | 5. 데이터·모델 | [Data Card](datasets/DATA_CARD.md) · [모델 카드](models/MODEL_CARD.md) · [모델 해시](models/trained_model_manifest.json) | 데이터 출처·공개 범위, 어댑터 구성과 무결성 |
 | 6. 검증 근거 | [원본 실험 기록](research/verified_originals/) · [공개 감사 기록](docs/PUBLIC_RELEASE_AUDIT_20261215.md) | 보존된 실험 근거, 공개 범위와 미검증 항목 |
-| 7. 기술 검토 | [아키텍처](docs/ARCHITECTURE.md) · [기술 검토 가이드](docs/REVIEWER_GUIDE.md) | 실제 런타임 진입점, 코드 위치, 실행 가능한 범위와 남은 과제 |
+| 7. 기술 검토 | [아키텍처](docs/ARCHITECTURE.md) · [기술 검토 가이드](docs/REVIEWER_GUIDE.md) · [최종 GPU 런타임 코드 감사](docs/FINAL_RUNTIME_CODE_AUDIT_20261221.md) | 실제 런타임 진입점, 코드 위치, 실행 가능한 범위, 코드 감사와 남은 과제 |
 
 문서와 발표자료는 설치 없이 GitHub에서 열람할 수 있다. 실제 게임 실행은 별도 환경 구성이 필요하다.
 
