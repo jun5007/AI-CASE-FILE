@@ -235,13 +235,7 @@ def test_inspect_returns_http_503_when_vlm_queue_is_busy(
     import ai_case_file.main as main_module
 
     class RetryableBusy(RuntimeError):
-        pass
-
-    monkeypatch.setattr(
-        main_module,
-        "VLMRetryableBusyError",
-        RetryableBusy,
-    )
+        retryable = True
 
     def busy(*args, **kwargs):
         raise RetryableBusy("queue full")
