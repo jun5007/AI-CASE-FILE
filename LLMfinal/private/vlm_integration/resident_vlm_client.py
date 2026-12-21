@@ -174,6 +174,7 @@ class ResidentVLMClient:
                 "worker_state": self._state,
                 "model_loaded": bool(self._model_loaded and process_alive),
                 "process_alive": process_alive,
+                "worker_pid": self._process.pid if process_alive else None,
                 "active_request": self._active,
                 "queue_depth": self._queue.qsize(),
                 "queue_capacity": self.queue_capacity,
