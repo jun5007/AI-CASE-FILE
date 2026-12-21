@@ -53,7 +53,8 @@ The script exits with code 0 only when all of the following are true:
 - Real Qwen3-VL inference returns a non-empty observation for all three profiles.
 - All outputs identify the expected model and keep verified_evidence=false.
 - All three requests report the same worker PID.
-- Client status reports worker_starts=1, requests_completed=3, requests_failed=0, queue_depth=0 and model_loaded=true.
+- Without `--stress-queue`, client status reports worker_starts=1, requests_completed=3, requests_failed=0, queue_depth=0 and model_loaded=true.
+- With `--stress-queue`, all accepted requests must complete on the same worker, at least one request must receive retryable queue-full backpressure, and the completed counter must equal the number accepted.
 - Per-request model load_seconds is zero; model loading is recorded once at worker startup.
 - GPU allocation/reservation metrics are present and consistent.
 - Closing the client terminates the worker and releases the GPU inference lock.
