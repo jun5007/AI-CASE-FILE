@@ -29,6 +29,14 @@ FAKE_WORKER = textwrap.dedent(
     import time
     from pathlib import Path
 
+    if os.getenv("FAKE_WORKER_BUSY") == "1":
+        print(json.dumps({
+            "type": "startup_error",
+            "model_loaded": False,
+            "error_type": "VLMWorkerBusy",
+        }), flush=True)
+        sys.exit(2)
+
     print(json.dumps({
         "type": "ready",
         "model_loaded": True,
