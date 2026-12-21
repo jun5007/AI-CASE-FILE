@@ -316,3 +316,72 @@ def test_final_runtime_patches_legacy_and_v3_transport_classes() -> None:
     assert "legacy_vlm.Qwen3VLTransport.run_worker" in dotted_assignments
     assert "LegacyEvidenceOCRTransport.run_ocr_worker" in dotted_assignments
     assert "EvidenceOCRTransport.run_ocr_worker" in dotted_assignments
+
+
+
+def test_gpu_smoke_script_builds_a_valid_synthetic_png() -> None:
+    import importlib.util
+    import struct
+    import zlib
+
+    script_path = (
+        LLM_ROOT / "reproducibility/validate_resident_vlm_gpu.py"
+    )
+    source = script_path.read_text(encoding="utf-8")
+    ast.parse(source)
+
+    spec = importlib.util.spec_from_file_location(
+        "validate_resident_vlm_gpu_test",
+        script_path,
+    )
+    assert spec is not None and spec.loader is not None
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+
+    payload = module.make_fixture_png(32, 24)
+    assert payload.startswith(b"\x89PNG\r\n\x1a\n")
+
+    cursor = 8
+    chunks: dict[bytes, bytes] = {}
+    while cursor < len(payload):
+        size = struct.unpack(">I", payload[cursor:cursor + 4])[0]
+        kind = payload[cursor + 4:cursor + 8]
+        body = payload[cursor + 8:cursor + 8 + size]
+        crc = struct.unpack(
+            ">I",
+            payload[cursor + 8 + size:cursor + 12 + size],
+        )[0]
+        assert crc == zlib.crc32(kind + body) & 0xFFFFFFFF
+        chunks[kind] = chunks.get(kind, b"") + body
+        cursor += 12 + size
+        if kind == b"IEND":
+            break
+
+    width, height, bit_depth, color_type, *_ = struct.unpack(
+        ">IIBBBBB", chunks[b"IHDR"]
+    )
+    assert (width, height, bit_depth, color_type) == (32, 24, 8, 2)
+    assert len(zlib.decompress(chunks[b"IDAT"])) == (width * 3 + 1) * height
+    assert b"IEND" in chunks
+
+
+def test_resident_worker_reports_the_same_pid_as_client_status() -> None:
+    client_path = (
+        LLM_ROOT / "private/vlm_integration/resident_vlm_client.py"
+    )
+    client_source = client_path.read_text(encoding="utf-8")
+    tree = ast.parse(client_source)
+    status_function = next(
+        node
+        for node in ast.walk(tree)
+        if isinstance(node, ast.FunctionDef)
+        and node.name == "status"
+    )
+    status_source = ast.get_source_segment(client_source, status_function)
+    assert '"worker_pid"' in status_source
+
+    worker_path = (
+        LLM_ROOT / "private/vlm_integration/qwen3_vl_resident_worker.py"
+    )
+    worker_source = worker_path.read_text(encoding="utf-8")
+    assert 'result["worker_pid"] = os.getpid()' in worker_source
