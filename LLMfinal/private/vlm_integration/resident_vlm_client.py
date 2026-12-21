@@ -106,7 +106,11 @@ class ResidentVLMClient:
             dir=str(self.base_dir),
         ))
         image_path = request_dir / ("input" + suffix)
-        image_path.write_bytes(image_bytes)
+        try:
+            image_path.write_bytes(image_bytes)
+        except Exception:
+            shutil.rmtree(request_dir, ignore_errors=True)
+            raise
 
         future: Future[dict[str, Any]] = Future()
         item = {
@@ -263,10 +267,15 @@ class ResidentVLMClient:
             "scope": item["scope"],
             "profile": item["profile"],
         }
-        process.stdin.write(json.dumps(request, ensure_ascii=False) + "\n")
-        process.stdin.flush()
-
-        response = self._read_json_line(process, self.request_timeout)
+        try:
+            process.stdin.write(json.dumps(request, ensure_ascii=False) + "\n")
+            process.stdin.flush()
+            response = self._read_json_line(process, self.request_timeout)
+        except Exception:
+            # A broken pipe, timeout, or truncated response leaves the JSONL
+            # stream out of sync. Discard the process before serving next item.
+            self._terminate_process()
+            raise
         if response.get("id") != item["id"]:
             self._terminate_process()
             raise RuntimeError("Resident VLM protocol response ID mismatch")
