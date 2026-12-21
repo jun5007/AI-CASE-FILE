@@ -74,7 +74,7 @@ jobs:
             args+=(--stress-queue)
           fi
 
-          python3 LLMfinal/reproducibility/validate_resident_vlm_gpu.py \
+          "$RUNTIME_ROOT/.venv-train/bin/python" LLMfinal/reproducibility/validate_resident_vlm_gpu.py \
             "${args[@]}" 2>&1 | tee "$LOG"
 
       - name: Upload GPU smoke-test evidence
