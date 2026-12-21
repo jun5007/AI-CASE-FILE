@@ -1,5 +1,5 @@
 {
-  "tracked_private_files": 161,
+  "tracked_private_files": 163,
   "hash_basis": "Current redacted Git file bytes; original bytes remain in local restricted backup",
   "files": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/final_runtime_recovery_v1.py",
-      "bytes": 4550,
-      "sha256": "a458de6b8d52dde399b8178d5bf3c5a8c2f1142b720782c9c707e0d529775b1a"
+      "bytes": 5160,
+      "sha256": "8c8fdb39c2f143f734de6dfce0a3f7243bf1d9d8695c94d9ba08fb73c9b8b080"
     },
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/persona_actor_v3.py",
@@ -43,11 +43,6 @@
       "sha256": "c30c2a232bf6a1f090f97ed06413fd896b98af288c661c3287c22e966de1b5ce"
     },
     {
-      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4.py",
-      "bytes": 20672,
-      "sha256": "c6496cda7e54ec4d75a2ac05f3c6f4e7725b72005774ae354e76c60a16fe9940"
-    },
-    {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4_before_r1.py",
       "bytes": 19825,
       "sha256": "6d85d4b3d1873394afac8a203ee68181b9eb670604632c90bb4553b63cfc6228"
@@ -61,6 +56,11 @@
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4_r3.py",
       "bytes": 9419,
       "sha256": "c8d5bcf49c1a4342250a304253f81c29eebbc2d6f3177b7d2811b3c7577e7caa"
+    },
+    {
+      "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/unified_persona_v4.py",
+      "bytes": 20672,
+      "sha256": "c6496cda7e54ec4d75a2ac05f3c6f4e7725b72005774ae354e76c60a16fe9940"
     },
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v3_game_app.py",
@@ -94,8 +94,8 @@
     },
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_final_recovery_game_app.py",
-      "bytes": 797,
-      "sha256": "1be0888e0f63469719d400736d3c22ce6d02f8ea38405aa8e69d1c07e4eaf877"
+      "bytes": 910,
+      "sha256": "56e5be6520a2141c150752d71f977c7283b0da176690e006eaaac0cc12ddb678"
     },
     {
       "path": "LLMfinal/private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment/game_v3/v4_unified_game_app.py",
@@ -148,14 +148,14 @@
       "sha256": "40f0441048a99925ce704bb004a79da5c2c9d549acdd0f38064d77d6af0b8cf2"
     },
     {
-      "path": "LLMfinal/private/persona_sft_v2/prepare_tokens.py",
-      "bytes": 8217,
-      "sha256": "e324cea5edb9542f1a57eb115080d7a9fb4c464082776a5626dcd93c1e16dd32"
-    },
-    {
       "path": "LLMfinal/private/persona_sft_v2/prepare_tokens_8b.py",
       "bytes": 8218,
       "sha256": "8991f09719d2676d9d2b6a968dd352794dff12861a1e6eb51da29f2024b1d208"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v2/prepare_tokens.py",
+      "bytes": 8217,
+      "sha256": "e324cea5edb9542f1a57eb115080d7a9fb4c464082776a5626dcd93c1e16dd32"
     },
     {
       "path": "LLMfinal/private/persona_sft_v2/train_qwen3_8b_persona.py",
@@ -193,14 +193,14 @@
       "sha256": "598a8638532eba42d0d56fb5d21de3a6adf7fa10b0f93b9c40fe96678fb3b6ec"
     },
     {
-      "path": "LLMfinal/private/persona_sft_v3/dataset/persona_seed.py",
-      "bytes": 6852,
-      "sha256": "ccdb032841bb9ead35a504c3da80065a93f22221e2ed970194c687fd657ae54b"
-    },
-    {
       "path": "LLMfinal/private/persona_sft_v3/dataset/persona_seed_extended.py",
       "bytes": 10134,
       "sha256": "709b0e0a7336da6ccc2e39273a7dd5b956f1332d9440509c74a24cdcc4ceba89"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/dataset/persona_seed.py",
+      "bytes": 6852,
+      "sha256": "ccdb032841bb9ead35a504c3da80065a93f22221e2ed970194c687fd657ae54b"
     },
     {
       "path": "LLMfinal/private/persona_sft_v3/dataset/prepare_split_v1.py",
@@ -228,14 +228,14 @@
       "sha256": "39e5cdc0b39e22f5ad9ca02d4205f116a07c9003ef5e3328ac24a1f06b87ab08"
     },
     {
-      "path": "LLMfinal/private/persona_sft_v3/train_qwen3_8b_persona_v2.py",
-      "bytes": 14247,
-      "sha256": "1fe2dcc0837fbd8a6b23304d615d21161c7f282c20aa22a6ce415b7c74bdd9d6"
-    },
-    {
       "path": "LLMfinal/private/persona_sft_v3/train_qwen3_8b_persona_v2_r1.py",
       "bytes": 16151,
       "sha256": "68bfd37a0f8338584097ce8f4c39eed583b43eedd87df0f897b8105eab6724d0"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/train_qwen3_8b_persona_v2.py",
+      "bytes": 14247,
+      "sha256": "1fe2dcc0837fbd8a6b23304d615d21161c7f282c20aa22a6ce415b7c74bdd9d6"
     },
     {
       "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_cctv_final.py",
@@ -253,14 +253,14 @@
       "sha256": "6b2b35f17c2592262be81390426144c05638c9a7db1b1bfb70050a3615c76fff"
     },
     {
-      "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_two_stage.py",
-      "bytes": 16484,
-      "sha256": "02378c74766e777730d1ef8749848c422c51095833daf0cc2388bb2dac0040d5"
-    },
-    {
       "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_two_stage_r1.py",
       "bytes": 21545,
       "sha256": "e3458278d38f6406050e39add9915a8960321f40f357aa61111981cb1ea69818"
+    },
+    {
+      "path": "LLMfinal/private/persona_sft_v3/two_stage_persona/evaluate_two_stage.py",
+      "bytes": 16484,
+      "sha256": "02378c74766e777730d1ef8749848c422c51095833daf0cc2388bb2dac0040d5"
     },
     {
       "path": "LLMfinal/private/vlm_integration/adaptive_rag.py",
@@ -333,11 +333,6 @@
       "sha256": "e971d95ea5a27c3e25d224b389e0d4dfecea6a8789bf86b952b5ba6b19e0030d"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/evidence_ocr_transport.py",
-      "bytes": 3543,
-      "sha256": "0068d848bf8b8996d060470a7b0c7c783e9b4c199788559977e3090af1e10dd1"
-    },
-    {
       "path": "LLMfinal/private/vlm_integration/evidence_ocr_transport_backup_20261201_185826.py",
       "bytes": 4029,
       "sha256": "9fc1f7b19596f3f3346806e53759c63ebe71aefa5a96c0719a91542e7d5b3752"
@@ -346,6 +341,11 @@
       "path": "LLMfinal/private/vlm_integration/evidence_ocr_transport_v3.py",
       "bytes": 3549,
       "sha256": "28b5597266b9f7b919b17051f6e2d13fe4ede21197f3aaa1355cac1f9668880b"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/evidence_ocr_transport.py",
+      "bytes": 3543,
+      "sha256": "0068d848bf8b8996d060470a7b0c7c783e9b4c199788559977e3090af1e10dd1"
     },
     {
       "path": "LLMfinal/private/vlm_integration/evidence_safe_fallback.py",
@@ -413,21 +413,6 @@
       "sha256": "a3559fedc5d06d2a711948254d39f288455afc715647e8925c863d0baffb4d0a"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/frontend/app.js",
-      "bytes": 33705,
-      "sha256": "58d8ad63021bc9308dd4b62430066b0b2b123b7f2618adf15b2a3656ca347028"
-    },
-    {
-      "path": "LLMfinal/private/vlm_integration/frontend/index.html",
-      "bytes": 9986,
-      "sha256": "36af9788669c1ebe6bb440dc7a5e2af54ef87113b4f560eda3e1253fac811f1a"
-    },
-    {
-      "path": "LLMfinal/private/vlm_integration/frontend/styles.css",
-      "bytes": 18901,
-      "sha256": "84887be6555029a0249fcf9a63e0f6a3ce2518ce4a39473f42e6861f3891adb5"
-    },
-    {
       "path": "LLMfinal/private/vlm_integration/frontend_final/app.js",
       "bytes": 37088,
       "sha256": "660f3526b460419b71780b475d26bca1eede6d61b83fc40ba8d8222b3c14d55c"
@@ -456,6 +441,21 @@
       "path": "LLMfinal/private/vlm_integration/frontend_release/styles.css",
       "bytes": 21800,
       "sha256": "207d753e8182a21d8e70779af0fd24f4a3507c005e92e592721712ff8da28672"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend/app.js",
+      "bytes": 33705,
+      "sha256": "58d8ad63021bc9308dd4b62430066b0b2b123b7f2618adf15b2a3656ca347028"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend/index.html",
+      "bytes": 9986,
+      "sha256": "36af9788669c1ebe6bb440dc7a5e2af54ef87113b4f560eda3e1253fac811f1a"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/frontend/styles.css",
+      "bytes": 18901,
+      "sha256": "84887be6555029a0249fcf9a63e0f6a3ce2518ce4a39473f42e6861f3891adb5"
     },
     {
       "path": "LLMfinal/private/vlm_integration/grounded_judge_game_app.py",
@@ -518,24 +518,24 @@
       "sha256": "0b17701b5d2a25fa8aaa5916ae951f5e2105f099b7335be878ed963b8e872edd"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/integrated_game_app.py",
-      "bytes": 2057,
-      "sha256": "b144e74cd6851caee543b3d7c46db2b62a3a99719136cd1f6457163857816e6f"
-    },
-    {
       "path": "LLMfinal/private/vlm_integration/integrated_game_app_backup_20261201_185826.py",
       "bytes": 2041,
       "sha256": "b2c2e032da77df949f65f0649a193c70685b5d7f5ed5e28b1bfdb89388097c5c"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/investigation_memory.py",
-      "bytes": 5985,
-      "sha256": "0394fdddb596ff4d2ce94fb42d37f176ba60a8c66b0ff42307dcc5b372fd32ff"
+      "path": "LLMfinal/private/vlm_integration/integrated_game_app.py",
+      "bytes": 2057,
+      "sha256": "b144e74cd6851caee543b3d7c46db2b62a3a99719136cd1f6457163857816e6f"
     },
     {
       "path": "LLMfinal/private/vlm_integration/investigation_memory_api.py",
       "bytes": 4631,
       "sha256": "100deeb5627e302ebb92f80d91fb3a186951260c84a63855787452247634f46c"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/investigation_memory.py",
+      "bytes": 5985,
+      "sha256": "0394fdddb596ff4d2ce94fb42d37f176ba60a8c66b0ff42307dcc5b372fd32ff"
     },
     {
       "path": "LLMfinal/private/vlm_integration/judge_prompt_budget_v1.py",
@@ -593,11 +593,6 @@
       "sha256": "1d4737a90f0aa06cc75e1404de00989095e7602ee8d2489c0a4003d6c24407c6"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/persona_v5.py",
-      "bytes": 10243,
-      "sha256": "46763fab5e342a1c98b5e759bec68362919fe267184a6bf98131a6d9e0eaffa0"
-    },
-    {
       "path": "LLMfinal/private/vlm_integration/persona_v5_game_app.py",
       "bytes": 2746,
       "sha256": "fab228e3d5bc77febbecb0a190ba62b0626f3e2370e577807e38c2f6b41f53a3"
@@ -606,6 +601,11 @@
       "path": "LLMfinal/private/vlm_integration/persona_v5_improved_game_app.py",
       "bytes": 807,
       "sha256": "61897fd9feb7c00b0dbeb2d36f0e2db6247e219a3bbafae7144ff2f299aeb6d0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/persona_v5.py",
+      "bytes": 10243,
+      "sha256": "46763fab5e342a1c98b5e759bec68362919fe267184a6bf98131a6d9e0eaffa0"
     },
     {
       "path": "LLMfinal/private/vlm_integration/persona_validation_v2.py",
@@ -633,9 +633,9 @@
       "sha256": "7724c4c184abbcb4321d257c13827468c077d2702e9b6a1f16c2f59ef3f228cc"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport.py",
-      "bytes": 6359,
-      "sha256": "e1af4b825257d026329e6cdd5d0bf88ec675995654584c198af2f5e18bc7ce4c"
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_resident_worker.py",
+      "bytes": 11050,
+      "sha256": "27e6558210a558813810cc9a493182ebd8953d1550a418c20218eb330d14b1f7"
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_backup_20261201_182348.py",
@@ -649,18 +649,18 @@
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_recovery_v1.py",
-      "bytes": 6406,
-      "sha256": "fd7951a61f9bf992b31e0f9d71c7f3bc35aa12b3cb9840299d10aecea383d25f"
+      "bytes": 5405,
+      "sha256": "faa37758aa7bfdb9c69d9f2c94261bb93030e1f0b15b4a039e51db2c6b4430a2"
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_v3.py",
-      "bytes": 6362,
-      "sha256": "c765f14dbb9e194694cdc2c319013876884af2c7a221ada69eecacc53eb93299"
+      "bytes": 6475,
+      "sha256": "560bf84f63ee604ff94d625067e3206fb491e483a12f302b93e53078c306e814"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker.py",
-      "bytes": 5946,
-      "sha256": "7c47f2d66c51d849dbd40fd604dea16afd166aadf8c364c0f36f871ee49bc5c0"
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport.py",
+      "bytes": 6359,
+      "sha256": "e1af4b825257d026329e6cdd5d0bf88ec675995654584c198af2f5e18bc7ce4c"
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_backup_20261201_182006.py",
@@ -668,19 +668,14 @@
       "sha256": "8529be2de8e87687d961da17043f78d37d00bfc46fa940c8251ba4631f9f9d38"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_ocr_v2.py",
-      "bytes": 5949,
-      "sha256": "985692f96fc4f62201bb95444be3fe5cfb3bece15e2ccc679997ec000cdda5a3"
-    },
-    {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_ocr_v2_headroom6000_zzwn66v_.py",
       "bytes": 5949,
       "sha256": "a490e3ab369f022696b5218cee7ec22f8fda4f694329609913af6921b0510102"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v3.py",
-      "bytes": 6011,
-      "sha256": "c9147b23785b517bfc619f26b2981bc8255e06f0c0a32f6178bb4e784990e75f"
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_ocr_v2.py",
+      "bytes": 5949,
+      "sha256": "985692f96fc4f62201bb95444be3fe5cfb3bece15e2ccc679997ec000cdda5a3"
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v3_headroom6000_mkyhg369.py",
@@ -688,14 +683,24 @@
       "sha256": "878d185cbba9fb27049bc013a5889ad2139f22ef24e457c18aafec6baf8e93ce"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v4.py",
-      "bytes": 6391,
-      "sha256": "eea89ceed72b824d38fbe1c45ab109e0d270c87306b07d3ef964866d9e2d952f"
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v3.py",
+      "bytes": 6011,
+      "sha256": "c9147b23785b517bfc619f26b2981bc8255e06f0c0a32f6178bb4e784990e75f"
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py",
       "bytes": 6391,
       "sha256": "d491f8feb409c0cc455af390018722dc963066f0d92c622ee49e124d3c834e39"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker_v4.py",
+      "bytes": 6391,
+      "sha256": "eea89ceed72b824d38fbe1c45ab109e0d270c87306b07d3ef964866d9e2d952f"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/qwen3_vl_worker.py",
+      "bytes": 5946,
+      "sha256": "7c47f2d66c51d849dbd40fd604dea16afd166aadf8c364c0f36f871ee49bc5c0"
     },
     {
       "path": "LLMfinal/private/vlm_integration/rag_benchmark_ut974MBF/benchmark.py",
@@ -718,19 +723,24 @@
       "sha256": "851d140f0ee5d87013e67a1034d2af67f9163d7939138de237525e08e072fb08"
     },
     {
+      "path": "LLMfinal/private/vlm_integration/resident_vlm_client.py",
+      "bytes": 15712,
+      "sha256": "c4a1405f192c23bedcfeec2bb0463653c15a62a07a1f97fa720b83e27a8608f4"
+    },
+    {
       "path": "LLMfinal/private/vlm_integration/scene_final_game_app.py",
       "bytes": 1221,
       "sha256": "1c8df8d5a1a4cb4d100af2714996a8dba0e85a0291b4a8a3b7af39fa75225734"
     },
     {
-      "path": "LLMfinal/private/vlm_integration/scene_observation_api.py",
-      "bytes": 3613,
-      "sha256": "caf791db95454501273789b31ad831c82458b348f7199b5d76c87926c45d6a37"
-    },
-    {
       "path": "LLMfinal/private/vlm_integration/scene_observation_api_backup_20261201_183341.py",
       "bytes": 3410,
       "sha256": "58ea0e8402333ade5ade707067fe51f28c5a626f5824134847e99b17417e5ed0"
+    },
+    {
+      "path": "LLMfinal/private/vlm_integration/scene_observation_api.py",
+      "bytes": 4159,
+      "sha256": "4b9eb5ad9605dd5be4e65f62a949c9edecb139b8c99858f1062eb68585a32b23"
     },
     {
       "path": "LLMfinal/private/vlm_integration/scene_quality_validator_v4.py",
@@ -739,8 +749,8 @@
     },
     {
       "path": "LLMfinal/private/vlm_integration/scene_v4_transport.py",
-      "bytes": 4303,
-      "sha256": "e8b24b29c84c2b70d15202449aea5557ba12ab7240aa760a1757a0821f45a34f"
+      "bytes": 3212,
+      "sha256": "92e21adbff4af9e40b63fae393c605f6432642d489ba2d1f1140cbe51953114b"
     },
     {
       "path": "LLMfinal/private/vlm_integration/secure_report_game_app.py",
