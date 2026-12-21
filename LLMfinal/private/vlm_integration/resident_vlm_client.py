@@ -20,6 +20,8 @@ from typing import Any
 class VLMRetryableBusyError(RuntimeError):
     """Base class for temporary VLM backpressure that clients may retry."""
 
+    retryable = True
+
 
 class VLMQueueFullError(VLMRetryableBusyError):
     """Raised when the bounded VLM waiting queue cannot accept a request."""
