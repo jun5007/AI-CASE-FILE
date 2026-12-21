@@ -45,6 +45,29 @@ To additionally verify a real GPU queue saturation and retryable backpressure re
 
 The script sets CUDA_VISIBLE_DEVICES=0 and HF_HUB_OFFLINE=1 / TRANSFORMERS_OFFLINE=1 for its worker. It does not download packages or model weights.
 
+## Optional GitHub Actions execution
+
+The repository also includes .github/workflows/gpu-resident-vlm-smoke.yml. It is a manual workflow and deliberately requires a self-hosted runner with these labels:
+
+- self-hosted
+- linux
+- x64
+- gpu
+
+A standard GitHub-hosted runner is not used because this workflow must access the real NVIDIA device and the prepared local model files.
+
+To use it:
+
+1. Register a Linux/NVIDIA machine as a repository self-hosted Actions runner using GitHub repository Settings → Actions → Runners. Keep the runner service account restricted to the prepared runtime directory.
+2. Add the custom label gpu to that runner. Confirm nvidia-smi works under the runner service account.
+3. Merge this workflow into the repository's default branch. GitHub only exposes workflow_dispatch workflows from the default branch.
+4. Open Actions → Resident VLM GPU smoke test → Run workflow. Supply the absolute runtime_root on that runner and optionally enable stress_queue.
+5. Download the resident-vlm-gpu-smoke artifact. It contains the JSON report when the test completes and the execution log.
+
+The self-hosted runner is not registered or controlled by this change. The workflow cannot run until the repository owner registers a suitable runner and the workflow is present on the default branch.
+
+For a direct local run, use the command in the previous section; no GitHub runner is required.
+
 ## PASS criteria
 
 The script exits with code 0 only when all of the following are true:
