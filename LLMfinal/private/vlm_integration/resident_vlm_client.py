@@ -232,15 +232,15 @@ class ResidentVLMClient:
             try:
                 if future.set_running_or_notify_cancel():
                     result = self._execute(item)
-                    future.set_result(result)
                     with self._lock:
                         self._requests_completed += 1
+                    future.set_result(result)
             except Exception as exc:
-                if not future.done():
-                    future.set_exception(exc)
                 with self._lock:
                     self._requests_failed += 1
                     self._last_error_type = type(exc).__name__
+                if not future.done():
+                    future.set_exception(exc)
             finally:
                 shutil.rmtree(item["request_dir"], ignore_errors=True)
                 with self._lock:
