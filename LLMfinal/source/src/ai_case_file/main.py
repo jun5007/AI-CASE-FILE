@@ -38,12 +38,6 @@ from .suspect_dialogue import SuspectDialogueService
 from .truth_timeline import truth_timeline_payload
 from .vlm import VisualAnalyzer
 
-# Private final-runtime VLM deployments provide a bounded resident-worker
-# queue. The public CPU package remains importable without private runtime files.
-try:
-    from resident_vlm_client import VLMRetryableBusyError
-except ModuleNotFoundError:
-    VLMRetryableBusyError = None
 
 
 def _make_engine() -> InvestigationEngine:
@@ -181,10 +175,10 @@ async def inspect(session_id: str, request: InspectRequest) -> dict:
                 request_scope=f"{session.id}:{evidence.id}",
             )
         except Exception as exc:
-            if (
-                VLMRetryableBusyError is not None
-                and isinstance(exc, VLMRetryableBusyError)
-            ):
+            if getattr(exc, "retryable", False):
+                # engine.inspect has already recorded the discovery in memory.
+                # Persist it before asking the client to retry the VLM request.
+                engine.save_session(session)
                 raise HTTPException(
                     status_code=503,
                     detail="AI 이미지 분석 요청이 많습니다. 잠시 후 다시 시도해 주세요.",
