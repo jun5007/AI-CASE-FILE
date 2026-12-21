@@ -210,6 +210,11 @@ class VisualAnalyzer:
                     diagnostics=output.diagnostics,
                 )
             except Exception as exc:
+                # Temporary GPU queue backpressure is an API control-flow
+                # signal, not a model-quality failure. Let the route return
+                # a retryable response instead of silently using metadata.
+                if getattr(exc, "retryable", False):
+                    raise
                 provider_diagnostics = {
                     **dict(getattr(exc, "diagnostics", {})),
                     "error_category": getattr(exc, "category", exc.__class__.__name__),
