@@ -17,6 +17,7 @@ sys.path.insert(0, str(LLM_ROOT / "private/vlm_integration"))
 from resident_vlm_client import (  # noqa: E402
     ResidentVLMClient,
     VLMQueueFullError,
+    VLMRetryableBusyError,
 )
 
 
@@ -268,3 +269,42 @@ def test_inspect_returns_http_503_when_vlm_queue_is_busy(
     response = asyncio.run(send_request())
     assert response.status_code == 503
     assert response.headers["retry-after"] == "2"
+
+
+def test_gpu_lock_contention_is_a_retryable_busy_condition(
+    tmp_path: Path,
+) -> None:
+    environment = os.environ.copy()
+    environment["FAKE_WORKER_BUSY"] = "1"
+    client = make_client(tmp_path, environment=environment)
+
+    try:
+        with pytest.raises(VLMRetryableBusyError):
+            client.run_worker(
+                b"busy",
+                "image/png",
+                "scene",
+            )
+    finally:
+        client.close()
+
+
+def test_final_runtime_patches_legacy_and_v3_transport_classes() -> None:
+    recovery_path = (
+        LLM_ROOT
+        / "private/corpus_expansion_v3/qwen3_8b_v3_fast_experiment"
+        / "game_v3/final_runtime_recovery_v1.py"
+    )
+    source = recovery_path.read_text(encoding="utf-8")
+    tree = ast.parse(source)
+    dotted_assignments = {
+        ast.unparse(target)
+        for node in ast.walk(tree)
+        if isinstance(node, ast.Assign)
+        for target in node.targets
+    }
+
+    assert "original_vlm.Qwen3VLTransport.run_worker" in dotted_assignments
+    assert "legacy_vlm.Qwen3VLTransport.run_worker" in dotted_assignments
+    assert "LegacyEvidenceOCRTransport.run_ocr_worker" in dotted_assignments
+    assert "EvidenceOCRTransport.run_ocr_worker" in dotted_assignments
