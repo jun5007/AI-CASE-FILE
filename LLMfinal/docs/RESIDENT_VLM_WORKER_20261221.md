@@ -22,6 +22,8 @@ The updated path uses one lazily started, long-lived process:
 
 The resident process is shared through a module-level client singleton, so scene and evidence transports do not start separate copies of the same model.
 
+The final release import chain includes both legacy and V3 transport classes. The recovery installer explicitly routes both base transport classes and both OCR adapter classes to the same resident client; otherwise, requests through the legacy import path could continue to start one-shot workers.
+
 ## Preserved request profiles and trust boundaries
 
 | Request profile | Scope | Prompt behavior |
@@ -41,6 +43,7 @@ The worker returns observations as **unverified**. It cannot create canonical ev
 - Requests are processed sequentially by the single GPU worker.
 - A full queue or an already-held GPU worker lock raises a retryable busy exception.
 - The inspect API maps that backpressure to HTTP 503 with Retry-After: 2.
+- The visual analyzer re-raises only exceptions marked retryable; ordinary model and validation failures retain the existing metadata fallback. Before returning HTTP 503, the inspect API persists the deterministic evidence discovery already recorded in the session.
 - Default worker startup and per-request timeouts are 180 seconds.
 - Environment overrides:
   - AI_CASE_VLM_QUEUE_CAPACITY
