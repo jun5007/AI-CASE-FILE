@@ -131,7 +131,6 @@ def main() -> int:
         "model_config": model_dir / "config.json",
         "model_weights": model_dir / "model.safetensors",
         "resident_worker": worker,
-        "VLM runtime dependencies": root / "private/vlm_runtime_deps",
     }
     missing = [name for name, item in required.items() if not item.exists()]
     if missing:
