@@ -19,6 +19,7 @@ BASE = Path(
 SCENE_WORKER = BASE / 'qwen3_vl_worker_v4_headroom6000_wha6ygx6.py'
 OBJECT_WORKER = BASE / 'qwen3_vl_worker_v3_headroom6000_mkyhg369.py'
 OCR_WORKER = BASE / 'qwen3_vl_worker_ocr_v2_headroom6000_zzwn66v_.py'
+RESIDENT_WORKER = BASE / 'qwen3_vl_resident_worker.py'
 
 INSTALLED = False
 
@@ -200,7 +201,8 @@ def install():
         for path in [
             SCENE_WORKER,
             OBJECT_WORKER,
-            OCR_WORKER
+            OCR_WORKER,
+            RESIDENT_WORKER
         ]
     )
 
