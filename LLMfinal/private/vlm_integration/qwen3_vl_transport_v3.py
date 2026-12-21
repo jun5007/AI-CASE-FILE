@@ -7,6 +7,7 @@ import time
 from pathlib import Path
 
 from observation_validator import validate_observation
+from resident_vlm_client import get_default_client
 
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -35,6 +36,7 @@ class Qwen3VLTransport:
             "ready": ready,
             "mode": "configured",
             "actual_model": False,
+            "resident_worker": get_default_client().status(),
         }
 
     def run_worker(
