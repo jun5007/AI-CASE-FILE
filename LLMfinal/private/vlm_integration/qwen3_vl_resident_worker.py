@@ -59,7 +59,12 @@ def load_runtime():
     }
 
 
-def observe(runtime, image_path: str, scope: str) -> dict:
+def observe(
+    runtime,
+    image_path: str,
+    scope: str,
+    profile: str = "standard",
+) -> dict:
     torch = runtime["torch"]
     Image = runtime["Image"]
     processor = runtime["processor"]
@@ -67,6 +72,10 @@ def observe(runtime, image_path: str, scope: str) -> dict:
 
     if scope not in {"scene", "evidence"}:
         raise ValueError("Invalid analysis scope")
+    if profile not in {"standard", "ocr_v2"}:
+        raise ValueError("Invalid VLM request profile")
+    if profile == "ocr_v2" and scope != "evidence":
+        raise ValueError("OCR profile is evidence-only")
 
     resolved_path = Path(image_path).resolve()
     if not resolved_path.is_relative_to(ROOT):
@@ -105,18 +114,33 @@ def observe(runtime, image_path: str, scope: str) -> dict:
         max_new_tokens = 96
     else:
         image.thumbnail((1024, 1024))
-        prompt = (
-            "이미지에 보이는 물체의 외형을 관찰하세요. "
-            "실제로 보이는 형태, 색상, 표면과 상태만 "
-            "한국어로 최대 세 문장으로 기록하세요. "
-            "읽기 어려운 글자와 숫자는 추측하지 마세요. "
-            "명확하게 보이는 글자가 없다면 "
-            "문자에 관한 설명을 생략하세요. "
-            "날짜와 시간 항목을 억지로 작성하지 마세요. "
-            "물체의 용도나 이전 상태를 추측하지 마세요. "
-            "사건 원인과 범인을 판단하지 마세요."
-        )
-        max_new_tokens = 192
+        if profile == "ocr_v2":
+            prompt = (
+                "이미지 속 기록 화면 또는 문서에서 "
+                "실제로 읽을 수 있는 문자만 추출하세요. "
+                "시간, 식별번호, 계정, 작업 또는 인증 결과를 "
+                "우선 기록하세요. "
+                "이름은 명확하게 읽히는 경우에만 기록하세요. "
+                "보이지 않는 날짜나 정보는 추측하지 마세요. "
+                "주변 물체는 설명하지 마세요. "
+                "최대 네 줄로 작성하고 종료하세요. "
+                "판독하기 어려운 정보는 생략하세요. "
+                "범인이나 사건 원인을 판단하지 마세요."
+            )
+            max_new_tokens = 128
+        else:
+            prompt = (
+                "이미지에 보이는 물체의 외형을 관찰하세요. "
+                "실제로 보이는 형태, 색상, 표면과 상태만 "
+                "한국어로 최대 세 문장으로 기록하세요. "
+                "읽기 어려운 글자와 숫자는 추측하지 마세요. "
+                "명확하게 보이는 글자가 없다면 "
+                "문자에 관한 설명을 생략하세요. "
+                "날짜와 시간 항목을 억지로 작성하지 마세요. "
+                "물체의 용도나 이전 상태를 추측하지 마세요. "
+                "사건 원인과 범인을 판단하지 마세요."
+            )
+            max_new_tokens = 192
 
     messages = [{
         "role": "user",
@@ -177,8 +201,6 @@ def observe(runtime, image_path: str, scope: str) -> dict:
         "verified_evidence": False,
         "certainty": "unverified",
         "image_size": list(image.size),
-        # Model loading is a one-time worker-startup cost. No model load
-        # is performed for an individual request.
         "load_seconds": 0.0,
         "model_load_seconds": round(
             runtime["model_load_seconds"], 3
@@ -254,11 +276,13 @@ def serve() -> int:
             try:
                 if not isinstance(request_id, str) or len(request_id) != 32:
                     raise ValueError("Invalid request ID")
-                result = observe(
-                    runtime,
-                    request.get("image_path", ""),
-                    request.get("scope", ""),
-                )
+                with contextlib.redirect_stdout(sys.stderr):
+                    result = observe(
+                        runtime,
+                        request.get("image_path", ""),
+                        request.get("scope", ""),
+                        request.get("profile", "standard"),
+                    )
                 write_message({
                     "id": request_id,
                     "ok": True,
