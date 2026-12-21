@@ -17,7 +17,11 @@ from pathlib import Path
 from typing import Any
 
 
-class VLMQueueFullError(RuntimeError):
+class VLMRetryableBusyError(RuntimeError):
+    """Base class for temporary VLM backpressure that clients may retry."""
+
+
+class VLMQueueFullError(VLMRetryableBusyError):
     """Raised when the bounded VLM waiting queue cannot accept a request."""
 
 
@@ -318,6 +322,13 @@ class ResidentVLMClient:
 
         try:
             ready = self._read_json_line(process, self.startup_timeout)
+            if (
+                ready.get("type") == "startup_error"
+                and ready.get("error_type") == "VLMWorkerBusy"
+            ):
+                raise VLMRetryableBusyError(
+                    "The VLM GPU worker is already active; retry shortly"
+                )
             if (
                 ready.get("type") != "ready"
                 or ready.get("model_loaded") is not True
