@@ -85,9 +85,14 @@ class ResidentVLMClient:
         image_bytes: bytes,
         mime_type: str,
         scope: str,
+        profile: str = "standard",
     ) -> dict[str, Any]:
         if scope not in {"scene", "evidence"}:
             raise ValueError("Invalid analysis scope")
+        if profile not in {"standard", "ocr_v2"}:
+            raise ValueError("Invalid VLM request profile")
+        if profile == "ocr_v2" and scope != "evidence":
+            raise ValueError("OCR profile is evidence-only")
         if mime_type not in {"image/png", "image/jpeg"}:
             raise ValueError("Unsupported image format")
         if not isinstance(image_bytes, bytes) or not image_bytes:
@@ -107,6 +112,7 @@ class ResidentVLMClient:
         item = {
             "id": uuid.uuid4().hex,
             "scope": scope,
+            "profile": profile,
             "image_path": str(image_path),
             "request_dir": str(request_dir),
             "future": future,
@@ -255,6 +261,7 @@ class ResidentVLMClient:
             "id": item["id"],
             "image_path": item["image_path"],
             "scope": item["scope"],
+            "profile": item["profile"],
         }
         process.stdin.write(json.dumps(request, ensure_ascii=False) + "\n")
         process.stdin.flush()
