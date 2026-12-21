@@ -634,8 +634,8 @@
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_resident_worker.py",
-      "bytes": 11050,
-      "sha256": "27e6558210a558813810cc9a493182ebd8953d1550a418c20218eb330d14b1f7"
+      "bytes": 11111,
+      "sha256": "143aafabb3b50e10a38a4201444a1de128549d6ddd6087c8e421ce16d87f7323"
     },
     {
       "path": "LLMfinal/private/vlm_integration/qwen3_vl_transport_backup_20261201_182348.py",
@@ -724,8 +724,8 @@
     },
     {
       "path": "LLMfinal/private/vlm_integration/resident_vlm_client.py",
-      "bytes": 15712,
-      "sha256": "c4a1405f192c23bedcfeec2bb0463653c15a62a07a1f97fa720b83e27a8608f4"
+      "bytes": 15788,
+      "sha256": "1ace170740e51aa4fb5006ba61d8fce0d42b31224d5fae8be878a8002f49995b"
     },
     {
       "path": "LLMfinal/private/vlm_integration/scene_final_game_app.py",
