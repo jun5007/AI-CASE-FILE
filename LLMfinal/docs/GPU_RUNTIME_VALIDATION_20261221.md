@@ -36,6 +36,13 @@ From the repository root:
       --runtime-root /absolute/path/to/prepared-runtime \
       --report /absolute/path/to/resident-vlm-gpu-report.json
 
+To additionally verify a real GPU queue saturation and retryable backpressure response, append `--stress-queue`:
+
+    python3.12 LLMfinal/reproducibility/validate_resident_vlm_gpu.py \
+      --runtime-root /absolute/path/to/prepared-runtime \
+      --stress-queue \
+      --report /absolute/path/to/resident-vlm-gpu-report.json
+
 The script sets CUDA_VISIBLE_DEVICES=0 and HF_HUB_OFFLINE=1 / TRANSFORMERS_OFFLINE=1 for its worker. It does not download packages or model weights.
 
 ## PASS criteria
