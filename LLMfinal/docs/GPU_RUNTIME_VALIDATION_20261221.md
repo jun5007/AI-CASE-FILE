@@ -22,7 +22,6 @@ The script reports the worker PID, model-load time, inference time, generated to
 - Linux with a working NVIDIA driver and nvidia-smi.
 - Runtime Python at .venv-train/bin/python with the pinned CUDA-enabled PyTorch and required Transformers/Pillow dependencies.
 - Qwen3-VL-2B-Instruct files under private/models/Qwen3-VL-2B-Instruct, including config.json and model.safetensors.
-- private/vlm_runtime_deps present.
 - At least 6000 MiB free GPU memory on visible GPU 0.
 - No other process using the same project's private/vlm_integration/gpu_inference.lock.
 
