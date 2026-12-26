@@ -222,3 +222,40 @@ def test_judge_analysis_does_not_block_health(monkeypatch):
         f"/api/sessions/{session_id}/report",
         report_payload(),
     )
+
+
+def test_concurrent_reports_are_accepted_only_once(monkeypatch):
+    session_id = create_session()
+    discover_all(session_id)
+    original = main_module.feedback_service.generate_reasoning_feedback
+
+    def slow_feedback(*args, **kwargs):
+        time.sleep(0.2)
+        return original(*args, **kwargs)
+
+    monkeypatch.setattr(
+        main_module.feedback_service,
+        "generate_reasoning_feedback",
+        slow_feedback,
+    )
+
+    async def submit_twice():
+        transport = httpx.ASGITransport(app=main_module.app)
+        async with httpx.AsyncClient(
+            transport=transport,
+            base_url="http://testserver",
+        ) as client:
+            return await asyncio.gather(*(
+                client.post(
+                    f"/api/sessions/{session_id}/report",
+                    json=report_payload(),
+                )
+                for _ in range(2)
+            ))
+
+    responses = asyncio.run(submit_twice())
+
+    assert sorted(item.status_code for item in responses) == [200, 409]
+    session, _ = main_module.session_and_case(session_id)
+    assert len(session.investigation_reports) == 1
+    assert session.attempts == 1

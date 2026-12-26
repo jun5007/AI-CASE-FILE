@@ -1,5 +1,9 @@
 # AI CASE FILE
 
+[Portfolio / 포트폴리오](https://jun5007.github.io/ko/) · [GitHub profile](https://github.com/jun5007)
+
+**Quick links / 빠른 탐색:** [제출 자료](#기말-제출-자료) · [시스템](#시스템-구성) · [실험](#실험으로-확인한-것) · [실행](#실행-및-재현-방법)
+
 **증거를 찾고, 용의자에게 직접 질문하며, 진술의 모순을 추리하는 한국어 AI 게임**
 
 LLM · VLM · RAG 기반 대화형 추리 시스템  

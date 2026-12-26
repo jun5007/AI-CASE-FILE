@@ -1,12 +1,15 @@
 from __future__ import annotations
 
+import asyncio
 import os
 
+from collections.abc import AsyncIterator
 from datetime import UTC, datetime
 from pathlib import Path
 from uuid import uuid4
+from weakref import WeakValueDictionary
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, HTTPException
 from starlette.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -71,6 +74,20 @@ detective_dialogue = DetectiveDialogueService()
 judge_service = IndependentJudgeService()
 static_dir = PROJECT_ROOT / "static"
 app.mount("/static", StaticFiles(directory=static_dir), name="static")
+
+# Unused locks are dropped automatically once no request holds them.
+_session_locks: WeakValueDictionary[str, asyncio.Lock] = WeakValueDictionary()
+
+
+async def serialize_session(session_id: str) -> AsyncIterator[None]:
+    """Run state-changing requests for one session one at a time.
+
+    shortcut: in-process lock, use a shared lock if the API runs with
+    several worker processes.
+    """
+    lock = _session_locks.setdefault(session_id, asyncio.Lock())
+    async with lock:
+        yield
 
 
 @app.get("/", include_in_schema=False)
@@ -155,7 +172,10 @@ async def get_agent_memory(session_id: str, agent_id: str) -> dict:
     }
 
 
-@app.post("/api/sessions/{session_id}/inspect")
+@app.post(
+    "/api/sessions/{session_id}/inspect",
+    dependencies=[Depends(serialize_session)],
+)
 async def inspect(session_id: str, request: InspectRequest) -> dict:
     session, case = session_and_case(session_id)
     result = engine.inspect(session, case, request.x, request.y)
@@ -220,7 +240,10 @@ async def scene_crop(session_id: str, evidence_id: str) -> Response:
     )
 
 
-@app.post("/api/sessions/{session_id}/chat")
+@app.post(
+    "/api/sessions/{session_id}/chat",
+    dependencies=[Depends(serialize_session)],
+)
 async def chat(session_id: str, request: ChatRequest) -> dict:
     session, case = session_and_case(session_id)
     memory_recorded = False
@@ -279,7 +302,10 @@ async def chat(session_id: str, request: ChatRequest) -> dict:
     return {"speaker": speaker, **response.model_dump()}
 
 
-@app.post("/api/sessions/{session_id}/solve")
+@app.post(
+    "/api/sessions/{session_id}/solve",
+    dependencies=[Depends(serialize_session)],
+)
 async def solve(session_id: str, request: SolveRequest) -> dict:
     session, case = session_and_case(session_id)
     result = engine.solve(
@@ -289,7 +315,10 @@ async def solve(session_id: str, request: SolveRequest) -> dict:
     return result.model_dump()
 
 
-@app.post("/api/sessions/{session_id}/report")
+@app.post(
+    "/api/sessions/{session_id}/report",
+    dependencies=[Depends(serialize_session)],
+)
 async def submit_report(
     session_id: str, request: InvestigationReportRequest
 ) -> dict:
