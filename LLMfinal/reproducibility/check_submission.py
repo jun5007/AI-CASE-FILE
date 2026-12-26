@@ -65,6 +65,7 @@ def main():
         "reproducibility/prepare_runtime.py", "reproducibility/setup_linux_runtime.sh",
         "reproducibility/launch_final_game.sh", "reproducibility/reproduce_v3_dataset.py",
         "reproducibility/check_markdown_links.py",
+        "reproducibility/validate_resident_vlm_gpu.py",
         "reproducibility/verified_originals/rebuild_v3_preprocessing.py",
         "reproducibility/verified_originals/rebuild_v3_tokenization.py",
     ]

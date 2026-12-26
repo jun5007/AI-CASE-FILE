@@ -21,10 +21,11 @@
 | Scene worker | `private/vlm_integration/qwen3_vl_worker_v4_headroom6000_wha6ygx6.py` |
 | Object worker | `private/vlm_integration/qwen3_vl_worker_v3_headroom6000_mkyhg369.py` |
 | OCR worker | `private/vlm_integration/qwen3_vl_worker_ocr_v2_headroom6000_zzwn66v_.py` |
+| Resident VLM client/worker | `private/vlm_integration/resident_vlm_client.py`, `private/vlm_integration/qwen3_vl_resident_worker.py` |
 | Python 게임 코어 | `source/src/ai_case_file/` |
 | 실행용 어댑터 | `models/v1`, `models/v2`, `models/v3`의 GGUF 변환본 |
 
-위 표는 실행 스크립트와 최종 진입점에서 확인한 주요 경로다. 전체 transitive import 및 런타임 동적 참조를 완전히 나열한 파일별 폐쇄 목록은 아니다.
+위 표는 실행 스크립트와 최종 진입점에서 확인한 주요 경로다. Scene·Object/Evidence·OCR 요청은 현재 상주 Qwen3-VL 프로세스와 제한된 FIFO 큐를 공유하며, 최초 요청에서 모델을 로드하고 이후 요청은 같은 프로세스를 재사용한다. 전체 transitive import 및 런타임 동적 참조를 완전히 나열한 파일별 폐쇄 목록은 아니다.
 
 ## 실행에는 필요하지 않은 것으로 구분되는 연구 자료
 

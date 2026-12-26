@@ -1,0 +1,89 @@
+name: Resident VLM GPU smoke test
+
+on:
+  workflow_dispatch:
+    inputs:
+      runtime_root:
+        description: Absolute path to an already prepared Linux/NVIDIA runtime on the self-hosted GPU runner
+        required: true
+        type: string
+      stress_queue:
+        description: Also submit concurrent requests to exercise queue saturation and retryable backpressure
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  resident-vlm-gpu-smoke:
+    name: Real Qwen3-VL GPU smoke test
+    runs-on: [self-hosted, linux, x64, gpu]
+    timeout-minutes: 45
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate self-hosted GPU runtime
+        shell: bash
+        env:
+          RUNTIME_ROOT: ${{ inputs.runtime_root }}
+        run: |
+          set -euo pipefail
+
+          if [[ "$RUNTIME_ROOT" != /* ]]; then
+            echo "runtime_root must be an absolute path."
+            exit 2
+          fi
+
+          if [[ ! -d "$RUNTIME_ROOT" ]]; then
+            echo "Prepared runtime directory does not exist."
+            exit 2
+          fi
+
+          command -v nvidia-smi
+          nvidia-smi --query-gpu=name,memory.total,memory.free --format=csv
+
+          test -x "$RUNTIME_ROOT/.venv-train/bin/python"
+          test -s "$RUNTIME_ROOT/private/models/Qwen3-VL-2B-Instruct/config.json"
+          test -s "$RUNTIME_ROOT/private/models/Qwen3-VL-2B-Instruct/model.safetensors"
+          test -f "$RUNTIME_ROOT/private/vlm_integration/resident_vlm_client.py"
+          test -f "$RUNTIME_ROOT/private/vlm_integration/qwen3_vl_resident_worker.py"
+
+          echo "GPU runner and prepared runtime preflight: PASS"
+
+      - name: Run real Qwen3-VL inference smoke test
+        shell: bash
+        env:
+          RUNTIME_ROOT: ${{ inputs.runtime_root }}
+          STRESS_QUEUE: ${{ inputs.stress_queue }}
+        run: |
+          set -euo pipefail
+
+          REPORT="$RUNNER_TEMP/resident-vlm-gpu-report.json"
+          LOG="$RUNNER_TEMP/resident-vlm-gpu-smoke.log"
+
+          args=(
+            --runtime-root "$RUNTIME_ROOT"
+            --report "$REPORT"
+          )
+
+          if [[ "$STRESS_QUEUE" == "true" ]]; then
+            args+=(--stress-queue)
+          fi
+
+          "$RUNTIME_ROOT/.venv-train/bin/python" LLMfinal/reproducibility/validate_resident_vlm_gpu.py \
+            "${args[@]}" 2>&1 | tee "$LOG"
+
+      - name: Upload GPU smoke-test evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: resident-vlm-gpu-smoke-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/resident-vlm-gpu-report.json
+            ${{ runner.temp }}/resident-vlm-gpu-smoke.log
+          if-no-files-found: warn
+          retention-days: 14

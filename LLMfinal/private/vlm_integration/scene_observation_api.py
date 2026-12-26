@@ -9,6 +9,7 @@ from fastapi import HTTPException
 from starlette.concurrency import run_in_threadpool
 
 from qwen3_vl_transport import Qwen3VLTransport
+from resident_vlm_client import VLMRetryableBusyError
 
 
 def install_scene_api(game, transport=None):
@@ -108,6 +109,19 @@ def install_scene_api(game, transport=None):
                 output = transport.to_transport_output(
                     result
                 )
+
+            except VLMRetryableBusyError:
+                return {
+                    "status": "OBSERVATION_BUSY",
+                    "actual_model": False,
+                    "verified_evidence": False,
+                    "cached": False,
+                    "retryable": True,
+                    "message": (
+                        "AI 현장 분석 요청이 많습니다. "
+                        "잠시 후 다시 시도해 주세요."
+                    ),
+                }
 
             except Exception:
                 return {
