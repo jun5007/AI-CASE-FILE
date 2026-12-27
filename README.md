@@ -128,7 +128,6 @@ Base/V1/V2 인물 판별 결과는 5/15, 4/15, 6/15로, 학습만으로 충분�
 | 확인할 내용 | 자료 |
 |---|---|
 | 실제 실행 구조와 신뢰 경계 | [아키텍처](LLMfinal/docs/ARCHITECTURE.md) · [기술 검토 가이드](LLMfinal/docs/REVIEWER_GUIDE.md) |
-|---|---|
 | 프로젝트 목적과 결과 | [최종 결과보고서 Word](LLMfinal/docs/report/AI_CASE_FILE_Report_20261215_Public_Final.docx) |
 | 실제 학습·실험 근거 | [원본 기록](LLMfinal/research/verified_originals/) |
 | 데이터와 공개 범위 | [Data Card](LLMfinal/datasets/DATA_CARD.md) |
@@ -173,5 +172,15 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 ## 작성자 기여 및 AI 도구 활용
 
 작성자는 프로젝트 기획과 주요 의사결정, 모델·시스템 평가 결과 검토 및 개선 방향 결정, 최종 PPT·보고서·프로젝트 문서의 구성·작성·편집을 담당했다. ChatGPT는 기술 조사·전략 검토·평가 결과 해석·문서 초안 및 문장 수정을, Codex는 코드 구현·디버깅·전처리·학습 및 평가 스크립트·테스트·GitHub 관리를 보조했다. [기여 범위와 AI 활용 상세](LLMfinal/docs/AI_USAGE_AND_CONTRIBUTIONS.md).
+
+## 권리와 이용 조건
+
+프로젝트 전체에 적용되는 오픈소스 라이선스는 지정하지 않았다. 코드를 다시 쓰려면 먼저 문의가 필요하다.
+
+- 기반 모델 Qwen3-8B와 Qwen3-VL-2B-Instruct: Apache-2.0 ([출처 기록](LLMfinal/models/base_model_license_sources.json)). 가중치는 포함하지 않는다.
+- AI Hub 데이터: 재배포하지 않으며 이용 승인을 받아 직접 확보해야 한다.
+- 데이터별 출처와 공개 범위: [Data Card](LLMfinal/datasets/DATA_CARD.md)
+
+---
 
 기존 루트 자료와 이전 개발 기록은 보존한다. 채점 기준 경로는 **LLMfinal/**이다.
