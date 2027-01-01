@@ -1,3 +1,5 @@
+**한국어 / Original** · [English overview](README_EN.md)
+
 # AI CASE FILE
 
 [Portfolio / 포트폴리오](https://jun5007.github.io/ko/) · [GitHub profile](https://github.com/jun5007)
@@ -184,3 +186,5 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 ---
 
 기존 루트 자료와 이전 개발 기록은 보존한다. 채점 기준 경로는 **LLMfinal/**이다.
+
+[실행 경로 및 보존 구조 / Repository layout](REPOSITORY_LAYOUT.md)
