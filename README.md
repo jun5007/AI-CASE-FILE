@@ -186,3 +186,5 @@ python LLMfinal/reproducibility/check_submission.py --metadata-only
 ---
 
 기존 루트 자료와 이전 개발 기록은 보존한다. 채점 기준 경로는 **LLMfinal/**이다.
+
+[실행 경로 및 보존 구조 / Repository layout](REPOSITORY_LAYOUT.md)
