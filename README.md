@@ -1,3 +1,5 @@
+**한국어 / Original** · [English overview](README_EN.md)
+
 # AI CASE FILE
 
 [Portfolio / 포트폴리오](https://jun5007.github.io/ko/) · [GitHub profile](https://github.com/jun5007)
