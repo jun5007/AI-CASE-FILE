@@ -19,3 +19,5 @@ I chose the project direction, reviewed experiments and errors, decided improvem
 
 ## Further details
 The original README remains the canonical full documentation; this concise English companion preserves the verified scope and limitations. [Portfolio](https://jun5007.github.io/) · [GitHub profile](https://github.com/jun5007)
+
+[실행 경로 및 보존 구조 / Repository layout](REPOSITORY_LAYOUT.md)
